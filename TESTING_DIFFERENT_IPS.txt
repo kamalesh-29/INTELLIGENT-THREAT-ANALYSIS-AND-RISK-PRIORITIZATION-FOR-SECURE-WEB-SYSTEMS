@@ -1,0 +1,434 @@
+================================================================================
+                    TESTING GUIDE - DIFFERENT IP BLOCKING
+           How to Test Blocking Different IPs on a Single Machine
+================================================================================
+
+OVERVIEW
+────────
+You're running everything on localhost (127.0.0.1), but the system now includes
+5 new TEST ENDPOINTS that let you simulate attacks from different IP addresses!
+
+This allows you to:
+✓ Block different IPs without needing multiple machines
+✓ Test the blocking system with various attack types
+✓ Simulate real attack scenarios
+✓ Verify the dashboard displays different blocked IPs correctly
+
+================================================================================
+                        TEST ENDPOINTS ADDED
+================================================================================
+
+The backend now includes 5 test endpoints:
+
+1. POST /test/block-specific-ip
+   → Manually block any IP address
+
+2. GET /test/simulate-attack/<attack_type>/<ip>
+   → Simulate an attack from a specific IP
+
+3. GET /test/list-blocked
+   → List all blocked IPs with details
+
+4. POST /test/clear-test-blocks
+   → Remove all test IP blocks
+
+5. GET /test/guide
+   → Show this complete guide
+
+================================================================================
+                    STEP-BY-STEP TESTING EXAMPLES
+================================================================================
+
+BEFORE YOU START:
+- Backend running: python app.py (in WEB 1/backend folder)
+- Port 5000 available
+- Curl or Postman for testing (or any HTTP client)
+
+────────────────────────────────────────────────────────────────────────────
+
+EXAMPLE 1: Block a Single IP
+────────────────────────────
+
+Step 1: Block an IP address for SQL Injection
+Command:
+  curl -X POST http://localhost:5000/test/block-specific-ip \
+    -H "Content-Type: application/json" \
+    -d '{"ip": "192.168.1.100", "reason": "SQL Injection", "block_seconds": 3600}'
+
+Expected Response:
+  {
+    "success": true,
+    "ip": "192.168.1.100",
+    "reason": "SQL Injection",
+    "message": "Test: IP 192.168.1.100 blocked for 3600 seconds"
+  }
+
+Step 2: Verify IP is blocked by checking status
+Command:
+  curl http://localhost:5000/check-ip-status -H "X-Forwarded-For: 192.168.1.100"
+
+Expected Response:
+  {
+    "ip": "192.168.1.100",
+    "is_localhost": false,
+    "development_mode": true,
+    "blocked": true,
+    "message": "Your IP is blocked due to suspicious activity..."
+  }
+
+Step 3: View all blocked IPs
+Command:
+  curl http://localhost:5000/test/list-blocked
+
+Expected Response:
+  {
+    "total_blocked": 1,
+    "blocked_ips": [
+      {
+        "ip": "192.168.1.100",
+        "reason": "[TEST] SQL Injection",
+        "block_count": 1,
+        "time_remaining_seconds": 3545,
+        "is_test": true,
+        "is_expired": false
+      }
+    ]
+  }
+
+Step 4: View in Dashboard
+- Open http://localhost:5173 (Threat Attack Dashboard)
+- Go to "Blocked IPs" page
+- Should see 192.168.1.100 listed with "SQL Injection" reason
+
+Step 5: Unblock the IP
+Command:
+  curl -X POST http://localhost:5000/unblock_ip \
+    -H "Content-Type: application/json" \
+    -d '{"ip": "192.168.1.100"}'
+
+Expected Response:
+  {
+    "success": true,
+    "ip": "192.168.1.100"
+  }
+
+Step 6: Verify it's unblocked
+Command:
+  curl http://localhost:5000/check-ip-status -H "X-Forwarded-For: 192.168.1.100"
+
+Expected Response:
+  {
+    "blocked": false,
+    "message": "Your IP is not blocked."
+  }
+
+────────────────────────────────────────────────────────────────────────────
+
+EXAMPLE 2: Simulate Multiple Different Attacks
+──────────────────────────────────────────────
+
+Test all 8 attack types by simulating attacks from different IPs:
+
+Attack 1: SQL Injection
+$ curl http://localhost:5000/test/simulate-attack/sql-injection/10.0.0.1
+
+Attack 2: CSRF
+$ curl http://localhost:5000/test/simulate-attack/csrf/10.0.0.2
+
+Attack 3: Brute Force
+$ curl http://localhost:5000/test/simulate-attack/brute-force/10.0.0.3
+
+Attack 4: XSS
+$ curl http://localhost:5000/test/simulate-attack/xss/10.0.0.4
+
+Attack 5: DoS
+$ curl http://localhost:5000/test/simulate-attack/dos/10.0.0.5
+
+Attack 6: Command Injection
+$ curl http://localhost:5000/test/simulate-attack/command-injection/10.0.0.6
+
+Attack 7: Directory Traversal
+$ curl http://localhost:5000/test/simulate-attack/directory-traversal/10.0.0.7
+
+Attack 8: Payment Anomaly
+$ curl http://localhost:5000/test/simulate-attack/payment-anomaly/10.0.0.8
+
+Step 2: View all blocked IPs
+$ curl http://localhost:5000/test/list-blocked
+
+You should see 8 different IPs (10.0.0.1 through 10.0.0.8), each with different
+attack reasons and severity levels.
+
+Step 3: Open Dashboard
+- Visit http://localhost:5173
+- Go to "Blocked IPs" page
+- Should see all 8 IPs with their attack reasons and colors
+  - Red: SQL Injection, CSRF, Command Injection, Directory Traversal, Payment Anomaly
+  - Orange: XSS, DoS
+  - Yellow: Brute Force
+
+Step 4: Test auto-refresh
+- Dashboard automatically updates every 5 seconds
+- Add another test IP while watching the dashboard
+- Should appear automatically
+
+Step 5: Test unblocking
+- Click "Unblock" button for any IP in dashboard
+- IP disappears from list immediately
+- Dashboard refreshes automatically
+
+Step 6: Clean up all test IPs
+$ curl -X POST http://localhost:5000/test/clear-test-blocks
+
+Response:
+  {
+    "success": true,
+    "message": "Cleared 8 test IP blocks",
+    "test_blocks_deleted": 8
+  }
+
+────────────────────────────────────────────────────────────────────────────
+
+EXAMPLE 3: Verify X-Forwarded-For Header Works (Proxy Simulation)
+─────────────────────────────────────────────────────────────────
+
+This test verifies that the IP detection properly handles proxy headers,
+which is important for real production deployments.
+
+Step 1: Block an IP via test endpoint
+$ curl -X POST http://localhost:5000/test/block-specific-ip \
+  -H "Content-Type: application/json" \
+  -d '{"ip": "203.0.113.50", "reason": "Proxy Test", "block_seconds": 600}'
+
+Step 2: Check status with X-Forwarded-For header (simulates proxy)
+$ curl http://localhost:5000/check-ip-status -H "X-Forwarded-For: 203.0.113.50"
+
+Expected Response:
+  {
+    "ip": "203.0.113.50",    ← Should match your X-Forwarded-For header
+    "blocked": true
+  }
+
+This confirms that the system correctly extracts IP from proxy headers!
+
+================================================================================
+                    COMPLETE TESTING WORKFLOW
+================================================================================
+
+Fresh Start - Testing All Features:
+
+1. CLEAR OLD TEST DATA
+   $ curl -X POST http://localhost:5000/test/clear-test-blocks
+
+2. VERIFY CLEAN STATE
+   $ curl http://localhost:5000/test/list-blocked
+   Expected: "total_blocked": 0
+
+3. SIMULATE FIRST ATTACK
+   $ curl http://localhost:5000/test/simulate-attack/sql-injection/172.16.0.10
+
+4. VIEW IN LIST
+   $ curl http://localhost:5000/test/list-blocked
+   Expected: See 1 blocked IP with "[TEST] SQL Injection"
+
+5. CHECK IP STATUS
+   $ curl http://localhost:5000/check-ip-status \
+     -H "X-Forwarded-For: 172.16.0.10"
+   Expected: "blocked": true
+
+6. OPEN DASHBOARD
+   Visit: http://localhost:5173
+   → Go to "Blocked IPs"
+   → Should show 172.16.0.10 with SQL Injection reason
+
+7. ADD MORE TEST IPs (one from each attack type)
+   $ for attack in sql-injection csrf brute-force xss dos command-injection directory-traversal payment-anomaly; do
+       IP="10.$((RANDOM % 256)).0.$((RANDOM % 256))"
+       curl "http://localhost:5000/test/simulate-attack/$attack/$IP"
+     done
+
+8. VERIFY ALL IN LIST
+   $ curl http://localhost:5000/test/list-blocked
+   Expected: See 9 different IPs
+
+9. WATCH DASHBOARD AUTO-REFRESH
+   → Leave dashboard open
+   → Run a test command
+   → New IP appears within 5 seconds (auto-refresh interval)
+
+10. TEST UNBLOCK FROM DASHBOARD
+    → Click any "Unblock" button
+    → IP disappears immediately
+    → Verify with list: $ curl http://localhost:5000/test/list-blocked
+
+11. CLEAN UP
+    $ curl -X POST http://localhost:5000/test/clear-test-blocks
+    $ curl http://localhost:5000/test/list-blocked
+    Expected: "total_blocked": 0
+
+================================================================================
+                    TEST ENDPOINT REFERENCE
+================================================================================
+
+1. BLOCK A SPECIFIC IP
+   ────────────────────
+   Endpoint: POST /test/block-specific-ip
+   Method: POST
+   Content-Type: application/json
+   
+   Parameters:
+   {
+     "ip": "192.168.1.100",      // Required: IP to block
+     "reason": "SQL Injection",  // Optional: why it's blocked
+     "block_seconds": 3600       // Optional: block duration (default: 3600)
+   }
+   
+   Example:
+   $ curl -X POST http://localhost:5000/test/block-specific-ip \
+     -H "Content-Type: application/json" \
+     -d '{"ip": "10.20.30.40", "reason": "Test", "block_seconds": 600}'
+
+
+2. SIMULATE ATTACK FROM IP
+   ────────────────────────
+   Endpoint: GET /test/simulate-attack/<attack_type>/<ip>
+   Method: GET
+   
+   Supported Attack Types:
+   - sql-injection
+   - csrf
+   - brute-force
+   - xss
+   - dos
+   - command-injection
+   - directory-traversal
+   - payment-anomaly
+   
+   Example:
+   $ curl http://localhost:5000/test/simulate-attack/sql-injection/192.168.1.100
+   $ curl http://localhost:5000/test/simulate-attack/brute-force/10.0.0.50
+
+
+3. LIST ALL BLOCKED IPs
+   ────────────────────
+   Endpoint: GET /test/list-blocked
+   Method: GET
+   
+   Response includes:
+   - ip: The blocked IP address
+   - reason: Why it was blocked ([TEST] prefix for test blocks)
+   - time_remaining_seconds: How long until auto-unblock
+   - is_test: Whether it's a test block (true/false)
+   - is_expired: Whether the block time has expired
+   - block_count: How many times this IP was blocked
+   
+   Example:
+   $ curl http://localhost:5000/test/list-blocked
+
+
+4. CLEAR TEST BLOCKS
+   ──────────────────
+   Endpoint: POST /test/clear-test-blocks
+   Method: POST
+   
+   Deletes all IPs marked with [TEST] prefix
+   Preserves any production blocks
+   
+   Example:
+   $ curl -X POST http://localhost:5000/test/clear-test-blocks
+
+
+5. VIEW GUIDE
+   ──────────
+   Endpoint: GET /test/guide
+   Method: GET
+   
+   Displays this complete guide in text format
+   
+   Example:
+   $ curl http://localhost:5000/test/guide
+
+================================================================================
+                    COMMON ISSUES & SOLUTIONS
+================================================================================
+
+Issue: Blocked IP expires after duration
+Solution:
+  This is correct behavior! Blocks auto-expire after the set time.
+  Use /test/list-blocked to check time_remaining_seconds.
+
+Issue: "Cannot connect to server" in dashboard
+Solution:
+  ├─ Ensure backend is running: python app.py
+  ├─ Check port 5000 is available
+  ├─ Check no firewall blocking port 5000
+  └─ Restart backend
+
+Issue: Test IP not showing in dashboard immediately
+Solution:
+  The dashboard auto-refreshes every 5 seconds.
+  Wait up to 5 seconds for new IPs to appear.
+  Or click the browser refresh button.
+
+Issue: Dashboard shows "Access Blocked" for localhost
+Solution:
+  This shouldn't happen because DEVELOPMENT_MODE=True (default)
+  Localhost (127.0.0.1) is exempt in development mode.
+  Check: $ curl http://localhost:5000/api/config
+
+Issue: Need to test from actual different IP addresses
+Solution:
+  Use X-Forwarded-For header to simulate different IPs:
+  $ curl http://localhost:5000/check-ip-status \
+    -H "X-Forwarded-For: 203.0.113.50"
+
+================================================================================
+                    PRODUCTION NOTE
+================================================================================
+
+These test endpoints are for DEVELOPMENT ONLY!
+
+In production:
+✓ Disable development mode: DEVELOPMENT_MODE=False
+✓ All IP blocking is enforced (no localhost exemption)
+✓ Real attack detection from ML model
+✓ Optional: Disable /test/* endpoints for security
+
+To disable test endpoints in production:
+1. Set DEVELOPMENT_MODE=False
+2. Consider removing or restricting test endpoints
+3. Use only real attack detection
+
+================================================================================
+                    VERIFYING THE FIX
+================================================================================
+
+Problem: "All blocked IPs are the same (127.0.0.1)"
+Solution: ✓ Fixed!
+
+How to verify:
+
+1. Run multiple test attacks with different IPs:
+   $ curl http://localhost:5000/test/simulate-attack/sql-injection/10.0.0.1
+   $ curl http://localhost:5000/test/simulate-attack/brute-force/10.0.0.2
+   $ curl http://localhost:5000/test/simulate-attack/xss/10.0.0.3
+
+2. Check they're all different:
+   $ curl http://localhost:5000/test/list-blocked
+   
+   Response should show:
+   {
+     "total_blocked": 3,
+     "blocked_ips": [
+       {"ip": "10.0.0.1", "reason": "[TEST] SQL Injection"},
+       {"ip": "10.0.0.2", "reason": "[TEST] Brute Force"},
+       {"ip": "10.0.0.3", "reason": "[TEST] XSS"}
+     ]
+   }
+
+3. Open dashboard and see all 3 different IPs:
+   http://localhost:5173 → Blocked IPs page
+
+✓ Issue is fixed! You can now test blocking different IP addresses!
+
+================================================================================

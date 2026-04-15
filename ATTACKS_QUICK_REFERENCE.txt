@@ -1,0 +1,360 @@
+================================================================================
+                    ATTACKS QUICK REFERENCE GUIDE
+================================================================================
+
+ATTACK DETECTION SUMMARY
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ATTACK TYPE         │ LOCATION (File & Line)    │ SEVERITY │ BLOCK TIME    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 1. SQL INJECTION    │ app.py:750-770            │ CRITICAL │ 3600 sec      │
+│    Target Endpoint: /login, /search               [Red] 🔴   (1 hour)      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 2. CSRF             │ app.py:140-195            │ CRITICAL │ 3600 sec      │
+│    Target Endpoint: All POST requests              [Red] 🔴   (1 hour)      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 3. BRUTE FORCE      │ app.py:500-580            │ LOW      │ 900 sec       │
+│    Target Endpoint: /login                        [Yellow] 🟡 (15 min)     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 4. COMMAND INJ.     │ app.py:700-800            │ CRITICAL │ 3600 sec      │
+│    Target Endpoint: /predict (ML model)           [Red] 🔴   (1 hour)      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 5. DIR TRAVERSAL    │ app.py:700-800            │ CRITICAL │ 3600 sec      │
+│    Target Endpoint: /predict (ML model)           [Red] 🔴   (1 hour)      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 6. XSS              │ app.py:700-800            │ MEDIUM   │ 1800 sec      │
+│    Target Endpoint: /predict (ML model)           [Orange] 🟠 (30 min)     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 7. DoS              │ app.py:700-800            │ MEDIUM   │ 1800 sec      │
+│    Target Endpoint: /predict (ML model)           [Orange] 🟠 (30 min)     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 8. PAYMENT ANOMALY  │ app.py:1050-1150          │ CRITICAL │ 3600 sec      │
+│    Target Endpoint: /payment                      [Red] 🔴   (1 hour)      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+                        WHERE ATTACKS ARE DETECTED
+================================================================================
+
+📄 BACKEND (WEB 1/backend/app.py)
+   ├─ Line 140-180    → _is_csrf_attempt() - CSRF Detection
+   ├─ Line 195        → global_request_protections() - Global enforcement
+   ├─ Line 500-520    → login() - Brute Force (IP-based)
+   ├─ Line 560-580    → login() - Brute Force (Email-based)
+   ├─ Line 750-770    → has_high_confidence_sql() - SQL Injection
+   ├─ Line 700-800    → predict() - ML-Based (Command Inj, Dir Traversal, XSS, DoS)
+   └─ Line 1050-1150  → payment() - Payment Anomalies
+
+🗄️  DATABASE (attack_logs.db)
+   ├─ blocked_ips table      → All currently blocked IPs
+   ├─ logs table            → Main attack records
+   ├─ log_details table     → Payloads and metadata
+   ├─ failed_logins table   → Per-IP failed attempts
+   └─ failed_logins_user    → Per-email failed attempts
+
+🤖 MACHINE LEARNING (models/)
+   ├─ attack_model.pkl      → Classifier for 7+ attack types
+   ├─ scaler.pkl            → Feature normalization
+   ├─ label_encoder.pkl     → Attack type encoding
+   └─ attack_dataset.csv    → Training data (1000+ samples)
+
+📊 DASHBOARD (Threat_attack/src/pages/BlockedIPs.jsx)
+   └─ Real-time display of blocked IPs with reasons
+
+================================================================================
+                    ATTACK DETECTION TECHNIQUES
+================================================================================
+
+SQL INJECTION
+├─ Regex patterns for SQL keywords (DROP, INSERT, DELETE, etc.)
+├─ Comment detection (-- , /* */)
+├─ Bypass patterns (' OR '1'='1)
+└─ High-confidence scoring system
+
+CSRF
+├─ User-Agent analysis (bot detection)
+├─ Origin/Referer header validation
+├─ Content-Type verification
+└─ CSRF token checking
+
+BRUTE FORCE
+├─ IP-based attempt counting (5 attempts = block)
+├─ Email-based attempt counting (10 attempts = lock)
+├─ 15-minute rolling window
+└─ Auto-unblock after timeout
+
+COMMAND INJECTION
+├─ Shell metacharacter detection (; && || `)
+├─ System command keyword search
+├─ Payload pattern analysis
+└─ ML model classification
+
+DIRECTORY TRAVERSAL
+├─ Path traversal sequence detection (../ ..\ %252f)
+├─ Null byte injection detection (%00)
+├─ Sensitive file path detection
+└─ ML model classification
+
+XSS (Cross-Site Scripting)
+├─ Script tag detection (<script>, <iframe>)
+├─ Event handler detection (onclick, onerror)
+├─ Encoded payload detection (&#x, %3c)
+└─ ML model classification
+
+DoS (Denial of Service)
+├─ Request rate limiting per IP
+├─ Abnormal pattern detection
+├─ Payload size analysis
+└─ ML model classification
+
+PAYMENT ANOMALY
+├─ Amount validation (too high/low/zero)
+├─ Card pattern analysis
+├─ Geographic inconsistencies
+├─ Transaction velocity checking
+└─ ML model classification
+
+================================================================================
+                    KEY FUNCTIONS & THEIR ROLES
+================================================================================
+
+get_client_ip()
+  ├─ Extracts real client IP from request
+  ├─ Checks X-Forwarded-For header (proxies)
+  └─ Falls back to remote_addr
+
+is_ip_blocked(ip)
+  ├─ Checks if IP is in blocked_ips table
+  ├─ Validates block expiration time
+  └─ Returns True/False
+
+add_or_update_blocked_ip(ip, reason, block_seconds)
+  ├─ Adds new IP to blocked_ips table
+  ├─ Updates existing entries
+  └─ Sets block duration
+
+login()
+  ├─ Detects brute force attempts
+  ├─ Checks brute force per IP
+  ├─ Checks brute force per email
+  ├─ Validates SQL injection patterns
+  └─ Records blocked events
+
+predict()
+  ├─ Classifies attacks using ML model
+  ├─ Detects 7+ attack types
+  ├─ Records predictions to database
+  └─ Returns feature analysis
+
+payment()
+  ├─ Validates payment data
+  ├─ Detects anomalies
+  └─ Blocks suspicious transactions
+
+_is_csrf_attempt(request)
+  ├─ Analyzes User-Agent
+  ├─ Validates Origin header
+  ├─ Checks Content-Type
+  └─ Returns True if suspicious
+
+================================================================================
+                    IP BLOCKING CONFIG
+================================================================================
+
+Default Configuration (DEVELOPMENT MODE ON):
+  ✓ Localhost (127.0.0.1) is EXEMPT
+  ✓ All other IPs follow normal blocking rules
+
+To Disable Development Mode (Production):
+  $ set DEVELOPMENT_MODE=False
+  $ python app.py
+
+Blocked IP States:
+  - Fresh block: Not yet expired
+  - Expired: Auto-unblocked after duration
+  - Manual: Admin-unblocked via /unblock_ip
+
+Block Duration per Attack Type:
+  🔴 CRITICAL:  3600 seconds (1 hour)
+  🟠 MEDIUM:    1800 seconds (30 minutes)
+  🟡 LOW:       900 seconds (15 minutes)
+
+================================================================================
+                    API ENDPOINTS FOR BLOCKING
+================================================================================
+
+GET /check-ip-status
+  └─ Check if your IP is blocked
+     Response: {"ip": "...", "blocked": true/false, "message": "..."}
+
+GET /blocked
+  └─ Get list of all currently blocked IPs
+     Response: [{"ip": "...", "reason": "...", "blocked_until": 123}]
+
+GET /api/config
+  └─ Get server configuration and development mode status
+     Response: {"development_mode": true, "client_ip": "..."}
+
+POST /block_ip
+  ├─ Manually block an IP
+  └─ Body: {"ip": "192.168.1.100", "reason": "SQL Injection", "block_seconds": 3600}
+
+POST /unblock_ip
+  ├─ Manually unblock an IP
+  └─ Body: {"ip": "192.168.1.100"}
+
+GET /check-health
+  └─ Server health check
+     Response: {"status": "healthy", "database": "connected"}
+
+================================================================================
+                    TESTING ATTACK DETECTION
+================================================================================
+
+To simulate each attack type and see blocking in action:
+
+1. SQL INJECTION TEST:
+   curl -X POST http://localhost:5000/login \
+     -H "Content-Type: application/json" \
+     -d '{"email": "admin'\'' OR '\''1'\''='\''1", "password": "test"}'
+
+2. CSRF TEST:
+   curl -X POST http://localhost:5000/login \
+     -H "Content-Type: application/x-www-form-urlencoded" \
+     -H "User-Agent: python-requests" \
+     -d "email=test@test.com&password=test"
+
+3. BRUTE FORCE TEST:
+   # Repeat 5+ times from same IP:
+   curl -X POST http://localhost:5000/login \
+     -H "Content-Type: application/json" \
+     -d '{"email": "test@test.com", "password": "wrongpassword"}'
+
+4. XSS TEST:
+   curl -X POST http://localhost:5000/predict \
+     -H "Content-Type: application/json" \
+     -d '{"payload": "<script>alert(1)</script>"}'
+
+5. COMMAND INJECTION TEST:
+   curl -X POST http://localhost:5000/predict \
+     -H "Content-Type: application/json" \
+     -d '{"payload": "; rm -rf /"}'
+
+6. DIRECTORY TRAVERSAL TEST:
+   curl -X POST http://localhost:5000/predict \
+     -H "Content-Type: application/json" \
+     -d '{"payload": "../../etc/passwd"}'
+
+7. DoS TEST:
+   # Send many requests rapidly:
+   for i in {1..100}; do
+     curl http://localhost:5000/logs
+   done
+
+8. PAYMENT ANOMALY TEST:
+   curl -X POST http://localhost:5000/payment \
+     -H "Content-Type: application/json" \
+     -d '{"amount": 999999, "card": "4111111111111111"}'
+
+================================================================================
+                    REAL-TIME MONITORING
+================================================================================
+
+View Blocked IPs in Real-Time:
+  1. Open Threat Attack Dashboard
+  2. Go to "Blocked IPs" page
+  3. See live list with:
+     ├─ IP Address
+     ├─ Attack Reason
+     ├─ Block Count
+     ├─ Last Seen Timestamp
+     └─ Unblock Button
+
+Dashboard Auto-Refreshes:
+  - Every 5 seconds for block list
+  - Every 2 seconds for e-commerce check-ip-status
+  - Real-time WebSocket updates for new attacks
+
+E-Commerce Site Status:
+  1. Open E-commerce app at http://localhost:5173
+  2. If your IP is blocked:
+     - See "Access Blocked" modal
+     - Shows blocking reason
+     - Auto-checks for unblock every 3 seconds
+     - Auto-reloads when unblocked
+  3. If server is down:
+     - See "Cannot Connect to Server" message
+     - Provides "Retry" button
+
+================================================================================
+                    SECURITY BEST PRACTICES
+================================================================================
+
+✓ Never disable IP blocking in production
+✓ Regularly review blocked IPs for false positives
+✓ Monitor logs for attack patterns
+✓ Keep blocklist updated with new threat IPs
+✓ Retrain ML model with new attack samples
+✓ Use HTTPS in production
+✓ Implement rate limiting on all endpoints
+✓ Use strong CSRF tokens
+✓ Validate all user input server-side
+✓ Use parameterized SQL queries
+✓ Sanitize output to prevent XSS
+✓ Keep dependencies updated
+✓ Monitor resource usage for DoS patterns
+
+================================================================================
+                    TROUBLESHOOTING
+================================================================================
+
+Problem: IP keeps getting re-blocked
+Solution:
+  ├─ Check if attack pattern is ongoing
+  ├─ Review logs for repeated attack signatures
+  └─ May need to increase block duration or fix vulnerability
+
+Problem: False positive blocks
+Solution:
+  ├─ Check /check-ip-status if unsure
+  ├─ Review attack reason in blocked list
+  └─ If legitimate, admin can manually unblock
+
+Problem: Localhost blocked in development
+Solution:
+  ├─ Ensure DEVELOPMENT_MODE=True (default)
+  ├─ Restart backend server
+  └─ Localhost (127.0.0.1) should be exempt
+
+Problem: Cannot connect to backend
+Solution:
+  ├─ Check backend is running: python app.py
+  ├─ Check port 5000 is available
+  ├─ Check CORS configuration in app.py
+  └─ Frontend calls /check-health endpoint
+
+Problem: Attacks not being detected
+Solution:
+  ├─ Check ML model files exist in models/
+  ├─ Verify attack_model.pkl is valid
+  ├─ Check predict() endpoint is receiving data
+  └─ Review logs for parsing errors
+
+================================================================================
+                    SUPPORT & DOCUMENTATION
+================================================================================
+
+Full Documentation:
+  - ATTACKS_README.txt (this file)
+  - IP_BLOCKING_CONFIG.md
+  - Backend comments in app.py
+
+Quick Links:
+  - Threat Attack Dashboard: http://localhost:5173
+  - E-commerce Site: http://localhost:5173 (different port)
+  - API Status: http://localhost:5000/check-health
+
+For help:
+  Email: support@example.com
+  Docs: See main README files
+
+================================================================================

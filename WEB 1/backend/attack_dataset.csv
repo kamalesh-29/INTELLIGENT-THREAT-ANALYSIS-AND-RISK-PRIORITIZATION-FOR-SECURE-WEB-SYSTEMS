@@ -1,0 +1,5001 @@
+request_length,num_special_chars,num_params,failed_logins,is_attack,attack_type
+665,5,3,1,0,Normal
+1589,11,5,3,1,Command Injection
+2236,16,7,2,1,XSS
+156,1,2,24,1,Brute Force
+1900,15,5,2,1,XSS
+776,3,3,2,0,Normal
+419,1,1,0,0,Normal
+574,4,3,2,0,Normal
+755,5,2,1,0,Normal
+452,17,4,2,1,Command Injection
+481,33,7,0,1,XSS
+626,4,1,2,0,Normal
+629,21,4,1,1,Command Injection
+473,1,2,12,1,Brute Force
+644,35,4,2,1,XSS
+936,12,2,1,1,Directory Traversal
+4154,1,3,1,1,DoS
+558,42,8,0,1,XSS
+440,0,2,2,0,Normal
+691,5,1,1,0,Normal
+591,5,3,0,0,Normal
+490,16,4,3,1,SQL Injection
+1033,7,1,0,1,DoS
+706,4,3,2,0,Normal
+4875,8,2,0,1,DoS
+1460,43,2,1,1,XSS
+356,12,3,1,1,Command Injection
+488,5,3,2,0,Normal
+390,2,2,2,0,Normal
+1418,11,3,1,1,SQL Injection
+431,3,2,14,1,Brute Force
+120,5,2,0,0,Normal
+4721,7,1,0,1,DoS
+379,0,2,2,0,Normal
+1948,39,2,0,1,SQL Injection
+180,1,1,2,0,Normal
+807,6,7,0,1,CSRF
+323,0,1,2,0,Normal
+396,15,5,0,1,Command Injection
+403,4,4,1,1,CSRF
+796,2,2,0,0,Normal
+856,7,7,0,1,CSRF
+201,5,1,16,1,Brute Force
+398,11,3,2,1,Directory Traversal
+837,29,3,3,1,SQL Injection
+219,20,2,0,1,Directory Traversal
+1802,34,2,0,1,XSS
+1842,3,2,1,1,DoS
+259,3,1,24,1,Brute Force
+4334,9,1,0,1,DoS
+277,6,6,0,1,CSRF
+1258,5,2,1,1,Directory Traversal
+855,44,2,1,1,XSS
+307,3,3,1,0,Normal
+4675,6,1,1,1,DoS
+237,3,1,0,0,Normal
+341,10,4,1,1,CSRF
+1463,15,3,0,1,Directory Traversal
+2587,4,1,0,1,DoS
+177,3,2,2,0,Normal
+4494,10,3,1,1,DoS
+271,4,2,0,0,Normal
+436,28,2,0,1,Command Injection
+625,26,5,1,1,XSS
+460,0,3,0,0,Normal
+1090,15,5,2,1,XSS
+809,8,3,1,1,CSRF
+781,43,6,0,1,XSS
+1240,18,2,0,1,Directory Traversal
+293,9,4,1,1,CSRF
+690,4,3,2,0,Normal
+194,20,3,1,1,Directory Traversal
+801,19,4,2,1,Directory Traversal
+586,2,3,1,0,Normal
+496,0,1,0,0,Normal
+918,19,5,2,1,SQL Injection
+967,8,8,0,1,CSRF
+777,4,1,1,0,Normal
+949,7,3,1,1,CSRF
+1330,10,2,1,1,DoS
+1370,15,1,0,1,Directory Traversal
+624,18,4,0,1,Directory Traversal
+730,8,7,1,1,CSRF
+815,30,5,1,1,SQL Injection
+369,28,2,1,1,SQL Injection
+1791,18,4,1,1,Command Injection
+681,5,2,1,0,Normal
+943,12,5,2,1,Command Injection
+114,0,2,2,0,Normal
+846,3,8,1,1,CSRF
+600,10,3,0,1,CSRF
+1520,35,4,0,1,XSS
+1646,33,2,1,1,SQL Injection
+1100,36,4,3,1,SQL Injection
+1188,33,2,0,1,Command Injection
+1346,24,2,0,1,XSS
+639,4,3,0,0,Normal
+1746,16,6,2,1,XSS
+531,0,1,0,0,Normal
+352,1,1,2,0,Normal
+1856,34,3,0,1,SQL Injection
+732,1,2,1,0,Normal
+493,16,7,2,1,XSS
+574,4,2,2,0,Normal
+279,2,1,18,1,Brute Force
+148,5,2,14,1,Brute Force
+2657,3,2,1,1,DoS
+234,5,2,17,1,Brute Force
+1100,36,6,2,1,SQL Injection
+680,1,2,1,0,Normal
+389,3,2,17,1,Brute Force
+147,4,2,12,1,Brute Force
+598,45,8,2,1,XSS
+216,5,3,1,0,Normal
+700,2,1,0,0,Normal
+1632,16,4,0,1,Command Injection
+1377,18,6,0,1,SQL Injection
+1639,28,3,2,1,XSS
+1689,26,4,3,1,Command Injection
+677,16,2,0,1,Command Injection
+298,5,2,2,0,Normal
+225,2,1,2,0,Normal
+260,4,1,19,1,Brute Force
+1572,20,6,3,1,SQL Injection
+529,5,3,2,0,Normal
+665,1,2,2,0,Normal
+103,4,2,2,0,Normal
+649,3,2,2,0,Normal
+255,3,2,2,0,Normal
+666,3,2,2,0,Normal
+670,4,1,1,0,Normal
+1033,14,3,3,1,Command Injection
+311,3,5,1,1,CSRF
+1778,8,3,0,1,DoS
+438,5,1,18,1,Brute Force
+715,4,7,1,1,CSRF
+1011,22,4,1,1,Command Injection
+1134,36,4,3,1,SQL Injection
+702,3,2,2,0,Normal
+468,25,3,3,1,Command Injection
+715,7,5,1,1,CSRF
+1554,18,4,3,1,Command Injection
+1757,21,2,2,1,Command Injection
+418,2,2,10,1,Brute Force
+1657,20,4,0,1,XSS
+301,30,2,2,1,SQL Injection
+466,2,2,18,1,Brute Force
+566,35,3,0,1,XSS
+746,32,3,0,1,Command Injection
+747,2,3,0,0,Normal
+788,37,4,1,1,SQL Injection
+969,5,5,0,1,CSRF
+2315,7,3,1,1,DoS
+1804,5,3,1,1,DoS
+528,10,6,1,1,CSRF
+1604,19,4,2,1,Command Injection
+406,5,3,0,0,Normal
+362,37,5,2,1,SQL Injection
+391,5,1,19,1,Brute Force
+834,34,5,0,1,Command Injection
+400,4,1,1,0,Normal
+775,17,5,2,1,SQL Injection
+219,1,2,17,1,Brute Force
+2665,3,2,0,1,DoS
+542,39,4,0,1,SQL Injection
+236,5,1,1,0,Normal
+1516,32,4,2,1,Command Injection
+147,0,1,24,1,Brute Force
+1847,39,5,1,1,SQL Injection
+4438,1,1,1,1,DoS
+796,5,1,2,0,Normal
+521,29,4,0,1,Command Injection
+2733,6,1,0,1,DoS
+155,4,1,10,1,Brute Force
+315,5,2,0,0,Normal
+399,4,3,2,0,Normal
+2293,0,3,1,1,DoS
+1662,26,3,1,1,SQL Injection
+665,1,1,0,0,Normal
+552,43,5,1,1,XSS
+104,5,2,2,0,Normal
+461,0,1,0,0,Normal
+389,4,2,1,0,Normal
+459,2,1,23,1,Brute Force
+1678,26,5,1,1,SQL Injection
+797,4,1,1,0,Normal
+4434,3,3,1,1,DoS
+1829,27,5,0,1,XSS
+1057,12,2,2,1,Directory Traversal
+301,3,2,1,0,Normal
+505,15,3,2,1,Command Injection
+1310,0,3,1,1,DoS
+113,1,2,1,0,Normal
+1019,4,3,1,1,DoS
+458,4,1,21,1,Brute Force
+596,1,2,0,0,Normal
+2210,4,2,0,1,DoS
+640,22,8,2,1,XSS
+4695,5,2,0,1,DoS
+4898,1,2,1,1,DoS
+4048,0,3,0,1,DoS
+429,5,3,1,0,Normal
+640,2,3,1,0,Normal
+339,6,7,0,1,CSRF
+712,3,3,2,0,Normal
+1576,10,2,1,1,DoS
+1743,32,6,2,1,SQL Injection
+184,1,2,1,0,Normal
+237,1,1,0,0,Normal
+135,5,3,2,0,Normal
+559,4,2,1,0,Normal
+910,16,6,1,1,XSS
+177,2,1,0,0,Normal
+150,1,1,23,1,Brute Force
+717,6,8,0,1,CSRF
+1484,19,4,0,1,Directory Traversal
+1701,10,5,2,1,Command Injection
+484,0,1,21,1,Brute Force
+146,5,2,17,1,Brute Force
+135,1,1,24,1,Brute Force
+666,25,3,2,1,XSS
+1636,28,4,0,1,Command Injection
+230,4,3,0,0,Normal
+1611,35,4,1,1,XSS
+623,4,1,2,0,Normal
+1308,10,2,2,1,Directory Traversal
+282,3,3,1,1,CSRF
+1609,37,6,1,1,SQL Injection
+558,19,4,3,1,Command Injection
+700,23,4,2,1,Command Injection
+1104,20,4,1,1,Directory Traversal
+457,2,1,1,0,Normal
+2463,8,2,1,1,DoS
+483,1,1,10,1,Brute Force
+3457,4,2,1,1,DoS
+966,10,8,1,1,CSRF
+2578,0,1,1,1,DoS
+1378,17,5,1,1,SQL Injection
+1351,13,4,0,1,Command Injection
+321,5,2,2,0,Normal
+780,37,5,0,1,XSS
+476,4,1,2,0,Normal
+963,13,2,3,1,SQL Injection
+861,9,1,2,1,Directory Traversal
+1159,19,2,3,1,Command Injection
+942,2,4,0,1,CSRF
+749,19,4,0,1,Directory Traversal
+2119,8,3,0,1,DoS
+2215,9,3,1,1,DoS
+1091,36,5,2,1,XSS
+1086,40,6,2,1,SQL Injection
+617,4,2,1,0,Normal
+268,5,2,2,0,Normal
+1813,7,2,0,1,DoS
+363,3,3,2,0,Normal
+609,3,1,0,0,Normal
+497,3,1,17,1,Brute Force
+790,1,3,0,0,Normal
+342,0,2,0,0,Normal
+1714,12,6,1,1,SQL Injection
+545,34,2,1,1,Command Injection
+1366,31,5,2,1,Command Injection
+615,6,3,1,1,CSRF
+202,5,1,13,1,Brute Force
+4054,10,2,1,1,DoS
+413,22,2,1,1,SQL Injection
+463,1,1,16,1,Brute Force
+622,4,3,0,0,Normal
+499,5,2,0,0,Normal
+789,10,5,0,1,Command Injection
+333,14,3,1,1,Directory Traversal
+215,0,2,25,1,Brute Force
+796,31,5,1,1,SQL Injection
+166,2,2,22,1,Brute Force
+366,38,5,1,1,XSS
+1204,38,4,3,1,SQL Injection
+536,1,2,2,0,Normal
+400,1,1,18,1,Brute Force
+117,5,3,1,0,Normal
+660,37,4,3,1,SQL Injection
+1789,5,2,1,1,DoS
+941,5,6,0,1,CSRF
+211,5,2,0,0,Normal
+3194,2,3,0,1,DoS
+1378,26,5,3,1,Command Injection
+649,31,4,2,1,Command Injection
+137,4,3,0,0,Normal
+704,5,7,0,1,CSRF
+350,3,2,0,0,Normal
+1002,41,6,2,1,XSS
+693,19,3,0,1,Directory Traversal
+633,5,1,1,0,Normal
+1589,31,4,0,1,Command Injection
+2455,9,1,0,1,DoS
+324,2,1,1,0,Normal
+511,4,1,0,0,Normal
+459,3,3,2,0,Normal
+714,7,3,0,1,Directory Traversal
+1059,18,2,0,1,Directory Traversal
+335,21,2,0,1,XSS
+430,3,1,13,1,Brute Force
+1139,10,4,0,1,SQL Injection
+4251,10,1,0,1,DoS
+792,2,1,0,0,Normal
+186,4,1,25,1,Brute Force
+454,2,8,0,1,CSRF
+999,26,8,0,1,XSS
+367,1,1,1,0,Normal
+416,9,5,1,1,CSRF
+653,1,1,1,0,Normal
+313,2,1,17,1,Brute Force
+578,3,1,2,0,Normal
+897,10,3,1,1,CSRF
+526,5,2,0,0,Normal
+377,0,1,14,1,Brute Force
+364,1,1,1,0,Normal
+3053,3,3,1,1,DoS
+405,9,8,0,1,CSRF
+1492,28,3,2,1,SQL Injection
+1207,17,2,1,1,SQL Injection
+578,22,4,3,1,Command Injection
+578,10,3,1,1,CSRF
+131,5,2,2,0,Normal
+797,13,4,3,1,SQL Injection
+1521,12,2,1,1,Command Injection
+445,1,1,1,0,Normal
+1287,7,4,2,1,Directory Traversal
+1496,20,4,2,1,SQL Injection
+483,16,2,2,1,Directory Traversal
+1206,24,6,0,1,SQL Injection
+691,5,1,0,0,Normal
+2005,29,8,0,1,XSS
+3679,5,3,1,1,DoS
+423,1,3,2,0,Normal
+654,16,4,1,1,Command Injection
+794,1,1,2,0,Normal
+324,9,3,2,1,Directory Traversal
+499,1,3,0,0,Normal
+1635,26,2,2,1,Command Injection
+1781,34,5,0,1,Command Injection
+705,2,2,1,0,Normal
+214,11,4,1,1,SQL Injection
+1184,36,2,3,1,SQL Injection
+147,4,1,1,0,Normal
+354,3,6,1,1,CSRF
+1912,32,5,1,1,XSS
+257,1,1,23,1,Brute Force
+521,4,3,1,0,Normal
+494,0,2,1,0,Normal
+871,31,6,3,1,SQL Injection
+2124,28,8,0,1,XSS
+377,3,2,1,0,Normal
+3535,10,1,0,1,DoS
+1361,35,4,2,1,Command Injection
+1085,14,6,1,1,SQL Injection
+540,4,1,0,0,Normal
+1041,35,4,0,1,Command Injection
+644,1,1,0,0,Normal
+174,1,2,13,1,Brute Force
+397,1,3,2,0,Normal
+1377,23,2,3,1,Command Injection
+452,4,3,0,0,Normal
+275,4,2,22,1,Brute Force
+2478,44,7,0,1,XSS
+332,40,6,3,1,SQL Injection
+791,6,5,0,1,CSRF
+1691,28,7,0,1,XSS
+202,1,2,19,1,Brute Force
+2279,30,6,0,1,XSS
+1684,11,2,2,1,Command Injection
+4780,7,1,0,1,DoS
+792,2,3,1,1,CSRF
+451,8,3,1,1,CSRF
+1084,18,1,0,1,Directory Traversal
+782,4,3,0,0,Normal
+1549,16,4,1,1,Command Injection
+2133,34,6,2,1,XSS
+1235,25,6,1,1,XSS
+100,10,7,0,1,CSRF
+511,2,2,0,0,Normal
+3856,4,2,1,1,DoS
+690,4,2,2,0,Normal
+1023,22,3,1,1,Command Injection
+173,5,8,0,1,CSRF
+491,7,8,1,1,CSRF
+386,25,3,2,1,XSS
+423,2,2,16,1,Brute Force
+165,5,3,1,0,Normal
+1032,27,6,2,1,SQL Injection
+2436,28,8,1,1,XSS
+759,4,3,0,0,Normal
+1193,40,4,2,1,XSS
+533,45,4,1,1,XSS
+344,3,2,11,1,Brute Force
+768,13,1,2,1,Directory Traversal
+365,1,1,0,0,Normal
+1254,13,4,0,1,Directory Traversal
+1216,5,4,1,1,Directory Traversal
+432,4,3,0,0,Normal
+704,8,7,1,1,CSRF
+356,31,5,1,1,XSS
+1265,40,2,1,1,SQL Injection
+997,13,4,1,1,Command Injection
+732,6,7,0,1,CSRF
+616,3,5,0,1,CSRF
+324,5,3,0,0,Normal
+368,0,1,1,0,Normal
+189,4,3,0,0,Normal
+632,15,4,3,1,SQL Injection
+2814,6,2,1,1,DoS
+489,5,2,12,1,Brute Force
+1471,15,3,1,1,SQL Injection
+628,5,3,1,1,CSRF
+412,3,4,1,1,CSRF
+4684,0,3,0,1,DoS
+974,16,6,2,1,XSS
+508,0,1,2,0,Normal
+418,1,2,1,0,Normal
+442,0,2,23,1,Brute Force
+1671,35,2,1,1,SQL Injection
+131,2,1,24,1,Brute Force
+701,21,3,3,1,Command Injection
+1137,17,1,2,1,Directory Traversal
+1026,10,2,1,1,Directory Traversal
+278,1,3,0,0,Normal
+165,1,3,0,0,Normal
+2789,1,2,1,1,DoS
+576,5,1,1,0,Normal
+1164,25,4,1,1,XSS
+2091,35,2,0,1,XSS
+2923,6,1,0,1,DoS
+1409,6,2,2,1,Directory Traversal
+465,0,3,1,0,Normal
+1198,38,3,0,1,XSS
+273,7,4,0,1,CSRF
+855,15,5,2,1,Command Injection
+600,15,3,0,1,Directory Traversal
+845,15,2,2,1,Command Injection
+180,9,3,0,1,CSRF
+4030,10,3,1,1,DoS
+548,5,3,2,0,Normal
+115,5,2,24,1,Brute Force
+421,1,2,1,0,Normal
+343,3,3,0,0,Normal
+871,17,1,1,1,Directory Traversal
+328,30,2,1,1,Command Injection
+364,13,1,2,1,Directory Traversal
+327,1,2,2,0,Normal
+795,13,4,3,1,Command Injection
+381,3,3,2,0,Normal
+771,20,3,0,1,XSS
+187,3,1,2,0,Normal
+475,1,1,1,0,Normal
+573,3,4,1,1,CSRF
+136,1,2,21,1,Brute Force
+1418,34,3,1,1,SQL Injection
+309,4,3,1,0,Normal
+656,5,2,0,0,Normal
+866,15,2,2,1,Directory Traversal
+850,18,1,0,1,Directory Traversal
+573,21,5,2,1,Command Injection
+616,7,5,0,1,CSRF
+738,40,3,0,1,SQL Injection
+613,6,6,1,1,CSRF
+344,18,6,0,1,SQL Injection
+538,17,2,0,1,SQL Injection
+1229,18,2,0,1,SQL Injection
+390,10,3,2,1,SQL Injection
+434,3,4,1,1,CSRF
+574,29,2,1,1,SQL Injection
+187,1,2,0,0,Normal
+484,4,2,14,1,Brute Force
+750,3,8,1,1,CSRF
+453,3,1,22,1,Brute Force
+746,0,3,2,0,Normal
+865,7,4,1,1,CSRF
+395,3,2,23,1,Brute Force
+646,4,3,0,0,Normal
+422,21,5,3,1,Command Injection
+1870,17,4,3,1,SQL Injection
+1490,20,5,1,1,Command Injection
+436,24,3,3,1,Command Injection
+4101,2,3,0,1,DoS
+258,1,1,20,1,Brute Force
+370,17,5,2,1,Command Injection
+1163,16,3,2,1,Directory Traversal
+379,3,1,0,0,Normal
+478,31,5,2,1,XSS
+382,24,2,3,1,Command Injection
+351,3,5,1,1,CSRF
+2361,43,8,2,1,XSS
+674,5,2,0,0,Normal
+564,10,7,1,1,CSRF
+269,2,1,2,0,Normal
+522,2,1,2,0,Normal
+904,3,3,1,1,CSRF
+519,3,1,1,0,Normal
+509,16,3,0,1,SQL Injection
+1980,22,6,1,1,SQL Injection
+1694,26,5,0,1,Command Injection
+651,4,2,0,0,Normal
+3826,2,3,0,1,DoS
+709,3,2,1,0,Normal
+343,0,1,1,0,Normal
+962,28,5,0,1,XSS
+270,0,2,1,0,Normal
+249,1,3,1,0,Normal
+691,4,3,0,0,Normal
+952,2,4,0,1,CSRF
+3764,9,2,0,1,DoS
+796,4,1,0,0,Normal
+562,5,2,0,0,Normal
+1186,31,3,2,1,XSS
+479,3,1,10,1,Brute Force
+116,1,1,17,1,Brute Force
+128,4,2,12,1,Brute Force
+2425,31,3,1,1,XSS
+145,2,2,2,0,Normal
+358,5,4,0,1,CSRF
+698,4,2,1,0,Normal
+758,0,2,0,0,Normal
+122,4,1,0,0,Normal
+3908,3,1,1,1,DoS
+1706,32,4,1,1,XSS
+622,27,2,0,1,SQL Injection
+584,26,2,0,1,SQL Injection
+183,5,3,2,0,Normal
+240,19,4,2,1,Directory Traversal
+194,5,3,0,0,Normal
+494,3,3,2,0,Normal
+672,5,2,2,0,Normal
+101,5,1,12,1,Brute Force
+771,2,3,1,0,Normal
+213,5,2,14,1,Brute Force
+2321,20,4,0,1,XSS
+462,4,2,2,0,Normal
+765,1,3,0,0,Normal
+4488,10,2,1,1,DoS
+484,10,5,1,1,SQL Injection
+172,2,1,25,1,Brute Force
+2041,43,4,2,1,XSS
+3511,2,3,1,1,DoS
+1768,18,7,1,1,XSS
+601,7,8,0,1,CSRF
+482,4,8,0,1,CSRF
+672,0,2,0,0,Normal
+1349,8,1,0,1,Directory Traversal
+442,3,1,0,0,Normal
+1437,25,2,0,1,Command Injection
+372,14,2,2,1,Directory Traversal
+514,17,2,1,1,Directory Traversal
+1845,17,3,0,1,XSS
+1364,14,3,1,1,Directory Traversal
+586,1,1,1,0,Normal
+319,5,1,0,0,Normal
+140,0,1,25,1,Brute Force
+727,5,2,2,0,Normal
+731,1,1,2,0,Normal
+1770,31,5,2,1,Command Injection
+1102,12,3,2,1,Directory Traversal
+380,0,2,11,1,Brute Force
+3398,0,2,0,1,DoS
+691,2,3,0,0,Normal
+1407,11,4,1,1,Directory Traversal
+324,0,2,16,1,Brute Force
+4070,8,1,1,1,DoS
+169,0,2,0,0,Normal
+132,3,3,1,0,Normal
+415,1,1,16,1,Brute Force
+469,4,1,13,1,Brute Force
+603,15,6,2,1,XSS
+524,2,2,0,0,Normal
+306,4,8,1,1,CSRF
+164,5,2,2,0,Normal
+121,3,5,0,1,CSRF
+624,7,3,1,1,CSRF
+1750,12,3,0,1,SQL Injection
+315,0,1,0,0,Normal
+684,3,1,0,0,Normal
+297,3,1,19,1,Brute Force
+1166,10,3,1,1,SQL Injection
+3645,1,1,0,1,DoS
+153,3,2,24,1,Brute Force
+1838,37,6,0,1,XSS
+4422,8,3,0,1,DoS
+870,18,5,0,1,Command Injection
+324,3,1,14,1,Brute Force
+884,30,7,0,1,XSS
+797,1,3,0,0,Normal
+445,5,2,21,1,Brute Force
+830,3,6,0,1,CSRF
+2736,4,3,0,1,DoS
+217,5,1,13,1,Brute Force
+495,18,4,0,1,Command Injection
+107,3,3,1,0,Normal
+190,5,2,0,0,Normal
+1978,16,4,3,1,SQL Injection
+929,10,5,1,1,CSRF
+419,2,2,0,0,Normal
+4069,7,2,0,1,DoS
+1007,18,4,1,1,Directory Traversal
+1328,41,3,0,1,XSS
+827,15,3,0,1,SQL Injection
+459,4,2,1,0,Normal
+647,10,6,0,1,CSRF
+1396,18,3,2,1,SQL Injection
+368,8,2,2,1,Directory Traversal
+1403,16,5,0,1,Command Injection
+863,16,1,1,1,Directory Traversal
+1473,40,3,3,1,SQL Injection
+367,0,1,20,1,Brute Force
+1882,19,2,2,1,XSS
+664,9,5,0,1,CSRF
+743,26,5,1,1,Command Injection
+669,30,3,3,1,Command Injection
+159,1,2,14,1,Brute Force
+145,1,1,14,1,Brute Force
+2079,22,5,2,1,XSS
+1451,8,3,2,1,Directory Traversal
+1346,18,5,1,1,SQL Injection
+330,10,4,0,1,CSRF
+308,2,2,13,1,Brute Force
+1419,8,3,0,1,Directory Traversal
+147,2,1,2,0,Normal
+1644,33,4,1,1,XSS
+214,4,1,0,0,Normal
+550,16,5,0,1,Command Injection
+4890,6,3,1,1,DoS
+1416,9,3,1,1,DoS
+848,40,5,1,1,XSS
+122,1,1,24,1,Brute Force
+655,6,4,0,1,CSRF
+1151,5,2,0,1,Directory Traversal
+536,11,3,0,1,SQL Injection
+584,0,2,2,0,Normal
+1851,35,8,1,1,XSS
+1482,36,7,1,1,XSS
+1999,12,4,2,1,SQL Injection
+173,9,5,0,1,CSRF
+1465,23,2,2,1,Command Injection
+1938,40,2,2,1,XSS
+287,1,2,18,1,Brute Force
+388,2,2,20,1,Brute Force
+478,2,1,23,1,Brute Force
+586,34,4,1,1,SQL Injection
+300,2,3,0,0,Normal
+1865,37,6,1,1,SQL Injection
+677,2,3,0,0,Normal
+657,1,3,0,0,Normal
+482,0,3,1,0,Normal
+539,3,1,0,0,Normal
+436,0,1,12,1,Brute Force
+365,4,1,2,0,Normal
+1297,33,4,2,1,Command Injection
+281,33,3,1,1,Command Injection
+106,0,2,1,0,Normal
+1771,39,6,3,1,SQL Injection
+459,1,2,2,0,Normal
+230,28,2,2,1,SQL Injection
+529,2,3,2,0,Normal
+434,3,1,16,1,Brute Force
+1057,9,1,0,1,Directory Traversal
+2036,5,2,1,1,DoS
+1721,17,3,2,1,XSS
+1806,34,6,3,1,SQL Injection
+209,5,1,12,1,Brute Force
+284,4,3,1,0,Normal
+216,40,2,2,1,SQL Injection
+567,1,2,0,0,Normal
+471,1,1,1,0,Normal
+443,7,8,1,1,CSRF
+470,3,3,2,0,Normal
+966,20,4,1,1,Directory Traversal
+203,1,2,2,0,Normal
+277,0,1,1,0,Normal
+2596,1,3,0,1,DoS
+703,3,2,2,0,Normal
+363,4,3,2,0,Normal
+506,4,4,0,1,CSRF
+791,1,2,0,0,Normal
+509,2,3,2,0,Normal
+105,0,1,0,0,Normal
+4284,7,1,1,1,DoS
+397,4,1,20,1,Brute Force
+1057,34,2,3,1,Command Injection
+387,1,2,22,1,Brute Force
+789,4,1,1,0,Normal
+1478,31,5,2,1,Command Injection
+2495,38,2,1,1,XSS
+996,7,3,1,1,CSRF
+532,5,2,2,0,Normal
+1441,25,2,0,1,SQL Injection
+446,5,3,1,0,Normal
+442,26,2,1,1,SQL Injection
+355,4,1,12,1,Brute Force
+375,3,3,1,0,Normal
+1666,33,6,1,1,XSS
+1175,11,6,1,1,SQL Injection
+416,5,2,2,0,Normal
+542,9,6,0,1,CSRF
+566,0,3,1,0,Normal
+1461,8,3,1,1,Directory Traversal
+351,2,7,0,1,CSRF
+874,23,8,2,1,XSS
+4280,7,1,0,1,DoS
+763,0,1,2,0,Normal
+1379,18,4,1,1,SQL Injection
+419,10,7,1,1,CSRF
+1232,36,5,0,1,SQL Injection
+289,1,3,1,0,Normal
+123,5,1,15,1,Brute Force
+2956,4,2,0,1,DoS
+817,3,7,1,1,CSRF
+1110,7,2,1,1,Directory Traversal
+411,4,2,24,1,Brute Force
+138,1,1,18,1,Brute Force
+467,5,5,0,1,CSRF
+1570,18,5,1,1,XSS
+232,1,1,18,1,Brute Force
+393,5,3,0,1,Directory Traversal
+721,13,1,2,1,Directory Traversal
+1460,30,5,2,1,SQL Injection
+804,7,4,0,1,CSRF
+245,29,6,1,1,SQL Injection
+126,4,3,1,0,Normal
+353,10,7,1,1,CSRF
+1390,5,3,0,1,Directory Traversal
+226,14,4,0,1,Directory Traversal
+344,4,2,2,0,Normal
+571,5,1,2,0,Normal
+160,2,1,18,1,Brute Force
+360,2,2,15,1,Brute Force
+1878,1,3,1,1,DoS
+1573,28,4,1,1,SQL Injection
+3605,2,2,0,1,DoS
+737,3,1,0,0,Normal
+757,5,5,1,1,CSRF
+418,18,2,0,1,Command Injection
+700,25,2,0,1,XSS
+972,13,4,1,1,Directory Traversal
+241,1,3,2,0,Normal
+1992,1,3,1,1,DoS
+145,2,2,14,1,Brute Force
+115,7,5,1,1,CSRF
+1301,12,2,0,1,Directory Traversal
+952,19,2,2,1,Directory Traversal
+320,1,3,2,0,Normal
+499,2,1,0,0,Normal
+1304,30,4,1,1,XSS
+1771,0,1,1,1,DoS
+1322,25,2,2,1,SQL Injection
+123,4,2,12,1,Brute Force
+734,4,2,1,0,Normal
+322,2,1,0,0,Normal
+282,23,3,3,1,SQL Injection
+582,0,2,2,0,Normal
+258,4,1,0,0,Normal
+564,7,1,2,1,Directory Traversal
+1334,18,2,0,1,SQL Injection
+282,4,2,24,1,Brute Force
+1479,26,3,3,1,SQL Injection
+1108,10,3,2,1,Command Injection
+493,28,6,1,1,XSS
+266,3,3,1,0,Normal
+192,0,2,1,0,Normal
+793,3,3,1,0,Normal
+944,14,4,0,1,Directory Traversal
+659,37,5,3,1,SQL Injection
+268,0,2,0,0,Normal
+3369,0,3,0,1,DoS
+719,4,3,1,0,Normal
+425,0,2,12,1,Brute Force
+748,2,2,2,0,Normal
+561,2,8,1,1,CSRF
+1159,12,1,0,1,Directory Traversal
+828,41,3,0,1,XSS
+1003,36,3,0,1,SQL Injection
+554,3,1,0,0,Normal
+3155,3,3,0,1,DoS
+153,2,2,2,0,Normal
+2621,3,1,0,1,DoS
+630,5,2,1,0,Normal
+1367,39,4,3,1,SQL Injection
+534,5,3,2,0,Normal
+1786,22,4,1,1,SQL Injection
+555,5,2,1,0,Normal
+1451,24,6,1,1,SQL Injection
+432,29,2,0,1,Command Injection
+1410,35,2,0,1,Command Injection
+204,1,1,13,1,Brute Force
+623,5,2,2,1,Directory Traversal
+504,5,1,0,0,Normal
+650,1,3,1,0,Normal
+3538,1,2,0,1,DoS
+1800,12,4,2,1,Command Injection
+308,8,3,0,1,CSRF
+1317,16,4,1,1,Directory Traversal
+1207,14,5,3,1,SQL Injection
+1239,41,5,0,1,XSS
+217,2,3,1,0,Normal
+159,4,3,1,0,Normal
+3520,3,2,1,1,DoS
+1162,31,2,3,1,Command Injection
+937,6,2,0,1,Directory Traversal
+140,5,3,2,0,Normal
+1613,12,4,1,1,Command Injection
+423,4,2,0,0,Normal
+269,1,2,1,0,Normal
+120,5,1,23,1,Brute Force
+1231,15,4,2,1,Command Injection
+963,16,4,2,1,Directory Traversal
+767,4,1,1,0,Normal
+266,3,1,20,1,Brute Force
+186,3,2,0,0,Normal
+572,18,5,0,1,SQL Injection
+272,11,3,1,1,SQL Injection
+957,40,6,0,1,SQL Injection
+2398,30,5,2,1,XSS
+1691,14,2,3,1,Command Injection
+245,4,1,1,0,Normal
+461,4,3,0,0,Normal
+1413,10,4,0,1,SQL Injection
+214,9,7,0,1,CSRF
+1999,28,2,2,1,SQL Injection
+4751,10,1,1,1,DoS
+175,0,2,20,1,Brute Force
+1952,23,2,1,1,XSS
+251,24,6,2,1,SQL Injection
+1360,24,3,2,1,SQL Injection
+3116,9,2,1,1,DoS
+606,2,2,2,0,Normal
+224,31,5,3,1,SQL Injection
+2487,16,4,1,1,XSS
+528,3,2,1,0,Normal
+387,0,1,2,0,Normal
+269,9,5,0,1,CSRF
+123,0,3,2,0,Normal
+777,38,3,2,1,SQL Injection
+375,10,6,1,1,CSRF
+439,1,3,2,0,Normal
+1873,24,6,1,1,SQL Injection
+382,3,3,0,0,Normal
+402,2,1,18,1,Brute Force
+4139,2,2,1,1,DoS
+561,31,2,0,1,SQL Injection
+4056,9,3,0,1,DoS
+411,2,2,18,1,Brute Force
+3830,5,1,0,1,DoS
+243,0,1,15,1,Brute Force
+1951,24,7,2,1,XSS
+1061,11,4,0,1,Directory Traversal
+1400,12,6,3,1,SQL Injection
+394,5,2,2,0,Normal
+1456,9,4,2,1,Directory Traversal
+503,4,1,2,0,Normal
+197,3,1,2,0,Normal
+1646,8,3,0,1,DoS
+1250,18,6,1,1,XSS
+589,1,1,2,0,Normal
+756,3,1,1,0,Normal
+1443,8,1,2,1,Directory Traversal
+184,4,4,0,1,CSRF
+295,5,3,1,0,Normal
+257,2,1,2,0,Normal
+1922,38,2,2,1,SQL Injection
+219,17,1,0,1,Directory Traversal
+116,3,2,0,0,Normal
+428,5,2,21,1,Brute Force
+1036,34,2,3,1,Command Injection
+1848,2,2,0,1,DoS
+753,33,3,2,1,XSS
+167,0,3,1,0,Normal
+573,9,7,0,1,CSRF
+316,3,1,23,1,Brute Force
+728,8,2,1,1,Directory Traversal
+110,3,1,22,1,Brute Force
+780,28,3,0,1,Command Injection
+1481,42,7,1,1,XSS
+1867,25,7,2,1,XSS
+275,0,3,2,0,Normal
+1739,35,3,0,1,SQL Injection
+192,5,5,0,1,CSRF
+452,9,7,1,1,CSRF
+599,30,2,3,1,Command Injection
+1097,30,2,1,1,SQL Injection
+758,0,3,2,0,Normal
+630,2,3,1,0,Normal
+1750,30,3,1,1,SQL Injection
+383,18,2,2,1,Directory Traversal
+2610,2,2,1,1,DoS
+4525,6,3,1,1,DoS
+272,9,4,1,1,CSRF
+795,7,1,2,1,Directory Traversal
+2097,29,5,1,1,XSS
+264,5,2,25,1,Brute Force
+436,4,1,23,1,Brute Force
+439,26,3,0,1,XSS
+124,5,2,1,0,Normal
+773,38,2,0,1,XSS
+502,4,1,0,0,Normal
+2260,17,3,0,1,XSS
+735,34,2,0,1,Command Injection
+166,12,4,0,1,Directory Traversal
+730,2,7,1,1,CSRF
+1197,18,2,2,1,Directory Traversal
+151,2,1,0,0,Normal
+467,5,3,0,0,Normal
+250,5,2,2,0,Normal
+396,10,6,0,1,CSRF
+389,2,3,0,0,Normal
+224,0,2,0,0,Normal
+452,2,1,14,1,Brute Force
+425,4,1,1,0,Normal
+331,2,2,20,1,Brute Force
+856,16,1,2,1,Directory Traversal
+1071,28,5,0,1,Command Injection
+195,16,3,1,1,Directory Traversal
+799,18,7,2,1,XSS
+473,16,2,2,1,SQL Injection
+318,2,1,16,1,Brute Force
+1124,17,3,3,1,SQL Injection
+292,3,3,1,0,Normal
+1681,15,3,3,1,SQL Injection
+127,1,2,24,1,Brute Force
+415,6,4,1,1,CSRF
+170,2,1,21,1,Brute Force
+276,4,1,0,0,Normal
+257,4,1,0,0,Normal
+252,0,2,15,1,Brute Force
+553,39,4,1,1,XSS
+399,4,1,21,1,Brute Force
+569,7,4,1,1,Directory Traversal
+1903,16,3,2,1,XSS
+899,11,3,2,1,Directory Traversal
+770,7,3,0,1,CSRF
+1461,21,5,3,1,Command Injection
+298,2,1,0,0,Normal
+758,5,2,1,0,Normal
+1502,40,4,2,1,XSS
+630,2,1,2,0,Normal
+1623,28,5,3,1,Command Injection
+715,6,4,1,1,Directory Traversal
+777,23,7,0,1,XSS
+169,0,3,0,0,Normal
+611,4,2,1,0,Normal
+211,5,2,19,1,Brute Force
+422,13,5,1,1,Command Injection
+921,4,5,0,1,CSRF
+1148,9,2,1,1,DoS
+910,2,3,0,1,CSRF
+784,3,3,0,1,CSRF
+321,1,2,20,1,Brute Force
+625,18,4,2,1,XSS
+715,2,3,1,0,Normal
+1067,39,4,0,1,XSS
+258,27,5,0,1,Command Injection
+246,17,3,1,1,Directory Traversal
+547,3,4,0,1,CSRF
+477,26,3,2,1,SQL Injection
+243,1,1,2,0,Normal
+118,0,1,13,1,Brute Force
+2861,2,2,1,1,DoS
+1832,1,2,0,1,DoS
+622,1,2,2,0,Normal
+695,4,2,2,0,Normal
+586,5,3,1,0,Normal
+1786,32,2,3,1,SQL Injection
+208,2,2,17,1,Brute Force
+1467,20,5,1,1,Command Injection
+1962,34,2,1,1,XSS
+519,0,2,2,0,Normal
+1150,16,2,2,1,XSS
+573,20,3,1,1,Directory Traversal
+1996,44,5,2,1,XSS
+1103,23,4,1,1,XSS
+1243,31,5,3,1,SQL Injection
+563,5,7,1,1,CSRF
+997,27,2,1,1,SQL Injection
+4355,10,1,0,1,DoS
+1078,20,4,0,1,Command Injection
+346,5,1,2,0,Normal
+582,0,2,2,0,Normal
+2447,4,3,0,1,DoS
+335,1,1,21,1,Brute Force
+784,6,4,0,1,CSRF
+635,10,5,3,1,Command Injection
+538,3,6,0,1,CSRF
+1011,15,4,0,1,Directory Traversal
+620,9,6,1,1,CSRF
+699,1,2,2,0,Normal
+770,5,3,1,0,Normal
+460,2,1,22,1,Brute Force
+1010,11,1,0,1,Directory Traversal
+1717,21,3,2,1,Command Injection
+728,3,1,1,0,Normal
+1365,40,2,0,1,SQL Injection
+266,4,3,2,0,Normal
+651,0,1,1,0,Normal
+674,10,4,0,1,CSRF
+915,5,7,0,1,CSRF
+474,0,1,1,0,Normal
+769,5,2,2,0,Normal
+1056,36,6,3,1,SQL Injection
+295,3,2,0,0,Normal
+1875,17,4,2,1,SQL Injection
+665,5,2,1,0,Normal
+608,6,3,1,1,CSRF
+750,23,3,0,1,SQL Injection
+893,15,2,1,1,Command Injection
+1156,17,4,1,1,Directory Traversal
+469,0,2,1,0,Normal
+419,5,2,1,0,Normal
+1307,19,3,2,1,Directory Traversal
+631,6,2,1,1,Directory Traversal
+793,17,2,3,1,Command Injection
+402,35,4,0,1,XSS
+1640,4,3,1,1,DoS
+436,5,3,1,0,Normal
+546,5,8,0,1,CSRF
+164,5,5,1,1,CSRF
+2688,4,2,1,1,DoS
+115,2,3,2,0,Normal
+199,1,1,2,0,Normal
+274,23,6,2,1,SQL Injection
+112,0,3,1,0,Normal
+4224,10,1,0,1,DoS
+1798,3,1,0,1,DoS
+122,7,3,0,1,CSRF
+687,5,2,1,1,Directory Traversal
+524,6,1,1,1,Directory Traversal
+1010,8,4,1,1,Directory Traversal
+4722,0,3,1,1,DoS
+924,20,5,0,1,XSS
+646,1,3,2,0,Normal
+685,9,3,1,1,Directory Traversal
+814,40,2,0,1,SQL Injection
+782,9,8,0,1,CSRF
+445,4,3,1,0,Normal
+4893,4,2,0,1,DoS
+1406,24,4,2,1,Command Injection
+707,0,2,0,0,Normal
+799,27,3,3,1,Command Injection
+732,15,6,2,1,SQL Injection
+222,0,3,1,0,Normal
+743,29,4,0,1,Command Injection
+573,38,6,2,1,SQL Injection
+122,3,3,0,0,Normal
+382,5,2,10,1,Brute Force
+632,1,1,2,0,Normal
+291,0,2,1,0,Normal
+509,5,4,0,1,CSRF
+1442,43,4,0,1,XSS
+571,32,3,1,1,Command Injection
+1542,9,2,1,1,DoS
+2468,5,1,1,1,DoS
+3925,9,3,1,1,DoS
+1080,24,2,2,1,XSS
+4381,3,2,1,1,DoS
+594,6,4,0,1,Directory Traversal
+1264,20,5,0,1,SQL Injection
+344,35,4,2,1,SQL Injection
+1805,9,3,1,1,DoS
+430,4,2,20,1,Brute Force
+639,5,1,1,0,Normal
+1483,0,1,0,1,DoS
+612,24,2,1,1,SQL Injection
+1298,14,4,1,1,Directory Traversal
+1846,34,3,3,1,SQL Injection
+375,4,1,25,1,Brute Force
+999,13,4,2,1,Directory Traversal
+1436,25,6,3,1,SQL Injection
+464,3,3,1,0,Normal
+332,18,2,2,1,Directory Traversal
+4171,9,3,1,1,DoS
+443,9,7,1,1,CSRF
+729,0,1,0,0,Normal
+109,4,2,20,1,Brute Force
+712,31,5,3,1,Command Injection
+3706,4,1,0,1,DoS
+247,1,1,21,1,Brute Force
+137,7,6,1,1,CSRF
+101,3,3,2,0,Normal
+119,0,1,2,0,Normal
+1514,15,4,1,1,XSS
+242,15,2,1,1,Directory Traversal
+803,5,3,0,1,CSRF
+222,3,1,25,1,Brute Force
+2270,2,2,0,1,DoS
+208,29,6,3,1,SQL Injection
+298,2,2,0,0,Normal
+1380,28,2,2,1,XSS
+2761,4,2,1,1,DoS
+632,7,3,1,1,CSRF
+449,7,7,1,1,CSRF
+770,2,2,2,0,Normal
+2332,16,7,0,1,XSS
+298,16,6,0,1,SQL Injection
+1109,17,3,1,1,SQL Injection
+1239,18,1,0,1,Directory Traversal
+1947,10,3,0,1,DoS
+1047,8,2,0,1,DoS
+1095,35,5,3,1,Command Injection
+189,2,2,1,0,Normal
+542,1,2,0,0,Normal
+765,36,6,0,1,SQL Injection
+420,3,1,1,0,Normal
+371,0,2,0,0,Normal
+1338,0,2,0,1,DoS
+1277,20,3,0,1,SQL Injection
+1660,19,6,0,1,SQL Injection
+1770,10,2,1,1,Command Injection
+571,15,3,0,1,Directory Traversal
+452,3,3,0,0,Normal
+472,0,2,0,0,Normal
+1538,22,4,0,1,Command Injection
+477,12,4,2,1,Command Injection
+1728,8,3,0,1,DoS
+1220,37,7,2,1,XSS
+809,13,2,3,1,SQL Injection
+838,13,1,0,1,Directory Traversal
+696,0,1,2,0,Normal
+3141,7,2,0,1,DoS
+768,7,7,0,1,CSRF
+658,4,3,1,0,Normal
+2097,33,7,0,1,XSS
+1376,14,2,1,1,Directory Traversal
+420,0,3,1,0,Normal
+1688,21,4,3,1,Command Injection
+2444,44,4,0,1,XSS
+507,3,8,0,1,CSRF
+191,1,3,0,0,Normal
+1180,11,3,1,1,SQL Injection
+597,0,2,1,0,Normal
+621,11,4,2,1,Directory Traversal
+1505,0,1,1,1,DoS
+2205,5,3,1,1,DoS
+482,31,3,3,1,SQL Injection
+400,5,4,0,1,Directory Traversal
+189,1,1,0,0,Normal
+545,7,8,1,1,CSRF
+660,0,1,2,0,Normal
+1102,9,1,1,1,Directory Traversal
+326,3,3,1,0,Normal
+921,10,5,3,1,SQL Injection
+554,2,2,2,0,Normal
+912,2,8,0,1,CSRF
+259,5,4,0,1,CSRF
+1093,6,3,0,1,DoS
+1439,35,6,0,1,XSS
+693,5,2,2,0,Normal
+3089,4,1,1,1,DoS
+1593,10,4,3,1,Command Injection
+554,39,2,0,1,SQL Injection
+595,18,2,0,1,Directory Traversal
+470,8,4,1,1,CSRF
+270,4,1,0,0,Normal
+4908,8,3,0,1,DoS
+1126,30,5,2,1,Command Injection
+561,5,2,2,0,Normal
+479,4,8,0,1,CSRF
+676,17,3,2,1,Directory Traversal
+844,5,7,0,1,CSRF
+4707,6,2,0,1,DoS
+293,2,1,16,1,Brute Force
+111,1,1,0,0,Normal
+465,7,8,1,1,CSRF
+297,3,1,12,1,Brute Force
+101,1,2,2,0,Normal
+1374,10,3,0,1,DoS
+259,2,3,1,1,CSRF
+699,6,4,0,1,CSRF
+724,5,3,2,0,Normal
+1134,19,2,2,1,Directory Traversal
+204,1,1,2,0,Normal
+758,8,3,0,1,CSRF
+1092,31,3,0,1,Command Injection
+334,1,3,1,0,Normal
+437,18,2,2,1,Directory Traversal
+653,24,5,0,1,Command Injection
+364,3,1,1,0,Normal
+513,32,3,0,1,XSS
+565,0,2,0,0,Normal
+101,2,2,21,1,Brute Force
+2458,5,2,0,1,DoS
+1567,39,2,1,1,XSS
+1036,31,3,0,1,SQL Injection
+641,22,2,0,1,XSS
+212,2,7,1,1,CSRF
+114,4,3,2,0,Normal
+269,2,1,18,1,Brute Force
+497,33,2,3,1,Command Injection
+508,2,2,2,0,Normal
+527,2,1,1,0,Normal
+1079,37,7,0,1,XSS
+121,3,2,2,0,Normal
+514,15,3,2,1,Command Injection
+1508,25,2,0,1,Command Injection
+1314,29,3,3,1,Command Injection
+147,7,6,1,1,CSRF
+558,4,1,0,0,Normal
+641,1,2,1,0,Normal
+682,28,4,2,1,Command Injection
+682,4,7,0,1,CSRF
+1842,5,2,1,1,DoS
+1510,0,3,1,1,DoS
+299,23,4,1,1,SQL Injection
+703,3,3,1,0,Normal
+318,0,3,0,0,Normal
+1105,17,6,3,1,SQL Injection
+1980,41,4,1,1,XSS
+237,8,5,1,1,CSRF
+376,1,2,18,1,Brute Force
+267,8,6,0,1,CSRF
+1094,24,2,3,1,Command Injection
+940,29,4,0,1,SQL Injection
+579,2,2,0,0,Normal
+215,9,7,0,1,CSRF
+250,3,3,1,0,Normal
+530,1,1,0,0,Normal
+889,19,4,2,1,Command Injection
+1739,27,2,3,1,Command Injection
+976,26,2,2,1,SQL Injection
+4335,4,3,1,1,DoS
+316,5,2,0,0,Normal
+449,3,3,1,0,Normal
+300,5,1,0,0,Normal
+644,9,5,1,1,CSRF
+282,2,1,0,0,Normal
+127,1,3,2,0,Normal
+219,5,2,2,1,Directory Traversal
+300,1,3,0,0,Normal
+752,12,4,2,1,SQL Injection
+601,3,3,2,0,Normal
+435,5,1,2,0,Normal
+919,8,7,1,1,CSRF
+1325,44,5,2,1,XSS
+757,3,1,1,0,Normal
+109,1,1,1,0,Normal
+259,5,3,0,0,Normal
+1388,26,3,3,1,Command Injection
+155,5,2,17,1,Brute Force
+698,17,4,1,1,Command Injection
+331,4,1,0,0,Normal
+2741,6,2,1,1,DoS
+292,3,1,24,1,Brute Force
+1339,5,1,0,1,Directory Traversal
+2357,0,2,0,1,DoS
+324,20,2,2,1,Command Injection
+724,4,2,1,0,Normal
+1762,35,8,2,1,XSS
+913,10,7,1,1,CSRF
+641,3,3,0,0,Normal
+498,0,1,2,0,Normal
+169,1,2,0,0,Normal
+252,10,8,0,1,CSRF
+934,7,4,1,1,CSRF
+130,1,1,0,0,Normal
+379,2,2,21,1,Brute Force
+671,1,3,2,0,Normal
+861,6,4,0,1,CSRF
+419,35,2,2,1,Command Injection
+1363,24,3,1,1,SQL Injection
+1347,0,1,0,1,DoS
+1197,12,3,2,1,Directory Traversal
+412,37,5,2,1,SQL Injection
+823,35,3,0,1,Command Injection
+350,10,3,3,1,Command Injection
+243,5,2,16,1,Brute Force
+381,13,2,3,1,Command Injection
+225,8,8,1,1,CSRF
+2353,23,7,2,1,XSS
+1653,19,6,3,1,SQL Injection
+2427,38,2,2,1,XSS
+658,43,3,1,1,XSS
+991,7,3,0,1,Directory Traversal
+4991,10,3,1,1,DoS
+954,26,2,0,1,Command Injection
+958,2,5,1,1,CSRF
+872,19,1,0,1,Directory Traversal
+943,20,2,3,1,SQL Injection
+1309,27,3,1,1,Command Injection
+150,0,1,21,1,Brute Force
+2475,6,1,1,1,DoS
+1245,37,3,0,1,XSS
+465,0,2,2,0,Normal
+824,30,5,2,1,Command Injection
+495,1,2,24,1,Brute Force
+4997,4,3,0,1,DoS
+450,1,2,18,1,Brute Force
+198,3,1,22,1,Brute Force
+156,1,2,21,1,Brute Force
+187,2,2,13,1,Brute Force
+612,3,1,2,0,Normal
+619,5,3,0,0,Normal
+522,2,3,0,0,Normal
+1746,22,4,2,1,Command Injection
+1117,14,3,2,1,Directory Traversal
+629,15,6,0,1,XSS
+453,9,3,2,1,Directory Traversal
+285,12,4,2,1,Command Injection
+1018,11,1,0,1,Directory Traversal
+248,10,8,0,1,CSRF
+1993,15,3,1,1,XSS
+283,5,1,0,0,Normal
+812,19,5,2,1,Command Injection
+1524,10,4,2,1,SQL Injection
+256,3,4,1,1,CSRF
+1266,9,4,1,1,Directory Traversal
+198,2,2,17,1,Brute Force
+547,29,4,2,1,Command Injection
+2357,43,4,0,1,XSS
+785,12,3,1,1,Command Injection
+263,4,5,1,1,CSRF
+1431,19,3,0,1,Directory Traversal
+1125,16,4,1,1,XSS
+3631,3,3,1,1,DoS
+446,5,1,2,0,Normal
+189,5,2,24,1,Brute Force
+1508,13,2,3,1,Command Injection
+662,3,3,2,0,Normal
+560,9,6,0,1,CSRF
+489,1,2,14,1,Brute Force
+214,3,3,0,0,Normal
+347,4,2,1,0,Normal
+471,2,2,1,0,Normal
+309,17,5,2,1,SQL Injection
+303,4,2,2,0,Normal
+184,5,4,1,1,Directory Traversal
+470,1,3,0,0,Normal
+432,5,2,22,1,Brute Force
+742,27,6,2,1,XSS
+123,3,2,1,0,Normal
+516,11,1,0,1,Directory Traversal
+490,1,3,1,0,Normal
+1659,23,2,0,1,SQL Injection
+162,1,1,10,1,Brute Force
+731,2,3,1,0,Normal
+660,1,2,1,0,Normal
+1338,5,1,0,1,DoS
+652,3,6,1,1,CSRF
+500,2,6,0,1,CSRF
+178,3,1,2,0,Normal
+313,2,3,0,0,Normal
+607,4,3,2,0,Normal
+271,10,3,0,1,Directory Traversal
+149,2,1,0,0,Normal
+339,9,7,0,1,CSRF
+785,5,7,1,1,CSRF
+654,41,7,0,1,XSS
+2642,0,1,0,1,DoS
+1990,23,8,2,1,XSS
+489,2,2,1,0,Normal
+1059,35,4,3,1,SQL Injection
+111,3,1,2,0,Normal
+298,0,2,1,0,Normal
+1296,15,3,3,1,Command Injection
+235,1,1,16,1,Brute Force
+181,5,1,21,1,Brute Force
+275,6,8,0,1,CSRF
+596,28,3,3,1,Command Injection
+1036,19,5,1,1,Command Injection
+865,4,6,1,1,CSRF
+4528,4,1,1,1,DoS
+626,4,8,1,1,CSRF
+1251,34,6,3,1,SQL Injection
+153,5,2,1,0,Normal
+201,5,1,2,0,Normal
+4389,4,1,0,1,DoS
+1853,5,3,0,1,DoS
+4567,3,2,0,1,DoS
+115,4,2,13,1,Brute Force
+244,12,4,0,1,Directory Traversal
+1879,21,5,3,1,SQL Injection
+683,5,3,2,0,Normal
+451,4,1,2,0,Normal
+1775,25,4,1,1,SQL Injection
+1106,3,2,1,1,DoS
+239,4,3,2,0,Normal
+159,2,1,22,1,Brute Force
+1204,39,2,2,1,XSS
+911,21,3,1,1,Command Injection
+3402,0,3,1,1,DoS
+3862,7,2,0,1,DoS
+333,17,5,2,1,SQL Injection
+310,1,2,20,1,Brute Force
+317,2,1,2,0,Normal
+786,2,3,1,0,Normal
+126,3,1,11,1,Brute Force
+155,0,1,2,0,Normal
+284,1,2,16,1,Brute Force
+498,6,2,1,1,Directory Traversal
+705,4,5,1,1,CSRF
+543,2,5,0,1,CSRF
+695,4,1,2,0,Normal
+793,5,2,1,0,Normal
+1784,38,8,2,1,XSS
+707,17,4,0,1,Directory Traversal
+130,4,1,11,1,Brute Force
+408,0,2,19,1,Brute Force
+304,0,2,12,1,Brute Force
+713,5,1,0,0,Normal
+691,3,3,2,0,Normal
+750,3,3,0,1,CSRF
+1519,7,2,1,1,DoS
+154,3,3,2,0,Normal
+943,39,3,1,1,XSS
+4427,6,3,0,1,DoS
+2123,3,2,1,1,DoS
+1081,5,3,1,1,DoS
+1219,17,1,0,1,Directory Traversal
+864,31,4,2,1,XSS
+637,8,5,1,1,CSRF
+336,1,2,1,0,Normal
+142,2,1,0,0,Normal
+128,2,2,0,0,Normal
+675,0,2,1,0,Normal
+324,2,2,17,1,Brute Force
+1911,16,2,1,1,SQL Injection
+421,5,3,1,0,Normal
+392,4,2,2,0,Normal
+275,9,6,0,1,CSRF
+744,0,3,0,0,Normal
+893,30,4,3,1,Command Injection
+739,4,2,0,0,Normal
+321,4,2,2,0,Normal
+569,0,3,1,0,Normal
+2415,39,7,1,1,XSS
+308,0,2,13,1,Brute Force
+602,3,2,2,0,Normal
+281,20,2,0,1,Directory Traversal
+490,2,8,0,1,CSRF
+929,21,3,3,1,SQL Injection
+1850,36,6,2,1,XSS
+846,19,4,2,1,SQL Injection
+4193,0,2,0,1,DoS
+244,4,2,2,0,Normal
+555,4,3,1,0,Normal
+501,32,3,0,1,Command Injection
+1413,15,3,1,1,Command Injection
+218,2,2,1,0,Normal
+327,5,1,2,0,Normal
+721,17,5,0,1,Command Injection
+180,2,1,22,1,Brute Force
+607,0,3,0,0,Normal
+768,2,3,2,0,Normal
+892,8,1,1,1,Directory Traversal
+3973,8,2,1,1,DoS
+745,1,2,1,0,Normal
+243,2,1,1,0,Normal
+1824,45,4,2,1,XSS
+589,4,2,0,0,Normal
+620,20,3,0,1,SQL Injection
+479,3,1,21,1,Brute Force
+1422,22,4,2,1,Command Injection
+745,3,1,0,0,Normal
+645,1,1,1,0,Normal
+477,7,6,0,1,CSRF
+2438,22,3,1,1,XSS
+190,1,2,10,1,Brute Force
+103,1,3,1,0,Normal
+868,25,5,2,1,Command Injection
+160,5,1,0,0,Normal
+687,1,3,2,0,Normal
+3111,5,2,1,1,DoS
+1345,8,1,1,1,Directory Traversal
+4059,8,2,1,1,DoS
+4389,8,3,0,1,DoS
+525,13,4,0,1,Directory Traversal
+387,2,1,1,0,Normal
+3765,7,3,1,1,DoS
+778,17,2,2,1,Directory Traversal
+218,4,2,24,1,Brute Force
+1622,42,3,2,1,XSS
+396,4,1,2,0,Normal
+700,11,4,2,1,Directory Traversal
+345,10,2,1,1,Command Injection
+922,32,5,1,1,Command Injection
+464,4,3,1,0,Normal
+936,42,7,0,1,XSS
+250,3,1,2,0,Normal
+963,5,4,1,1,CSRF
+662,13,1,2,1,Directory Traversal
+1409,23,7,0,1,XSS
+460,8,4,1,1,CSRF
+2609,6,3,1,1,DoS
+2374,28,2,0,1,XSS
+415,0,2,2,0,Normal
+3389,7,2,1,1,DoS
+1945,28,2,0,1,XSS
+194,5,2,12,1,Brute Force
+1627,38,5,0,1,XSS
+211,4,1,21,1,Brute Force
+336,16,4,2,1,XSS
+143,4,1,10,1,Brute Force
+652,3,2,0,0,Normal
+780,4,1,2,0,Normal
+1493,33,4,1,1,Command Injection
+2410,41,8,0,1,XSS
+647,4,1,0,0,Normal
+387,5,3,2,0,Normal
+1549,8,1,0,1,DoS
+1387,14,2,2,1,Directory Traversal
+321,1,1,16,1,Brute Force
+1208,45,3,2,1,XSS
+3953,6,3,0,1,DoS
+282,1,2,13,1,Brute Force
+909,32,4,3,1,Command Injection
+350,0,2,15,1,Brute Force
+574,12,3,2,1,Directory Traversal
+681,20,4,0,1,Command Injection
+1648,43,5,1,1,XSS
+1865,21,4,1,1,XSS
+2474,17,3,1,1,XSS
+574,2,7,0,1,CSRF
+552,0,2,1,0,Normal
+652,2,2,0,0,Normal
+3664,10,2,0,1,DoS
+2395,39,4,1,1,XSS
+725,4,3,0,0,Normal
+1206,12,4,2,1,Command Injection
+3880,10,2,1,1,DoS
+778,1,1,1,0,Normal
+754,4,3,1,0,Normal
+3370,9,3,0,1,DoS
+135,3,2,0,0,Normal
+563,15,3,3,1,Command Injection
+778,2,3,2,0,Normal
+361,16,7,2,1,XSS
+1734,34,5,1,1,XSS
+849,34,5,2,1,Command Injection
+2178,26,7,0,1,XSS
+788,0,1,2,0,Normal
+327,5,2,0,0,Normal
+479,20,7,2,1,XSS
+1986,27,6,0,1,SQL Injection
+327,24,8,0,1,XSS
+369,0,1,16,1,Brute Force
+520,15,5,0,1,SQL Injection
+716,26,4,2,1,SQL Injection
+1341,20,4,0,1,Directory Traversal
+2428,33,8,1,1,XSS
+1471,13,4,0,1,Directory Traversal
+544,33,3,2,1,Command Injection
+489,1,2,2,0,Normal
+4455,7,3,1,1,DoS
+1642,5,2,1,1,DoS
+711,2,2,1,0,Normal
+1779,37,3,2,1,SQL Injection
+712,1,1,1,0,Normal
+684,0,2,2,0,Normal
+527,4,3,2,0,Normal
+756,8,3,0,1,CSRF
+1449,28,3,3,1,Command Injection
+683,0,1,2,0,Normal
+476,5,4,2,1,Directory Traversal
+429,33,3,3,1,SQL Injection
+283,0,3,0,0,Normal
+424,1,3,0,0,Normal
+233,9,3,0,1,CSRF
+607,1,1,1,0,Normal
+2758,9,3,1,1,DoS
+736,32,5,2,1,Command Injection
+682,6,6,0,1,CSRF
+1354,10,1,0,1,Directory Traversal
+563,4,1,0,0,Normal
+595,10,2,1,1,Directory Traversal
+420,5,1,18,1,Brute Force
+1624,22,2,1,1,SQL Injection
+252,3,3,2,0,Normal
+799,2,1,1,0,Normal
+634,34,4,0,1,SQL Injection
+857,6,7,0,1,CSRF
+1146,16,3,2,1,Directory Traversal
+168,2,1,21,1,Brute Force
+339,5,2,1,0,Normal
+752,3,1,1,0,Normal
+739,1,2,2,0,Normal
+203,4,3,1,0,Normal
+188,4,2,2,0,Normal
+439,1,1,23,1,Brute Force
+1403,21,6,3,1,SQL Injection
+600,7,2,1,1,Directory Traversal
+449,5,2,2,0,Normal
+416,0,2,25,1,Brute Force
+206,6,5,0,1,CSRF
+789,1,2,0,0,Normal
+802,27,2,0,1,Command Injection
+1266,20,3,1,1,Directory Traversal
+537,5,3,0,1,CSRF
+784,5,2,0,0,Normal
+451,17,5,2,1,SQL Injection
+390,4,5,1,1,CSRF
+732,8,4,0,1,CSRF
+567,10,3,3,1,SQL Injection
+718,4,2,1,0,Normal
+502,4,1,2,0,Normal
+293,0,2,13,1,Brute Force
+1959,36,4,3,1,SQL Injection
+526,5,7,0,1,CSRF
+3856,8,2,0,1,DoS
+1658,11,6,3,1,SQL Injection
+710,6,5,0,1,CSRF
+381,0,1,20,1,Brute Force
+124,4,1,1,0,Normal
+1450,12,4,2,1,Command Injection
+1647,37,4,0,1,XSS
+283,0,2,2,0,Normal
+574,5,2,1,0,Normal
+619,5,1,1,0,Normal
+884,3,5,1,1,CSRF
+1529,1,2,0,1,DoS
+687,6,1,1,1,Directory Traversal
+1699,33,3,1,1,SQL Injection
+1413,18,3,2,1,Directory Traversal
+515,9,5,1,1,CSRF
+4503,9,3,1,1,DoS
+340,3,2,17,1,Brute Force
+401,0,2,2,0,Normal
+211,5,4,1,1,CSRF
+250,3,2,1,0,Normal
+1837,15,2,0,1,SQL Injection
+2342,30,7,1,1,XSS
+1331,22,2,3,1,Command Injection
+223,5,3,2,0,Normal
+420,1,2,17,1,Brute Force
+1348,19,5,0,1,SQL Injection
+162,5,8,0,1,CSRF
+1783,8,3,0,1,DoS
+762,5,2,2,0,Normal
+860,16,2,0,1,SQL Injection
+627,23,8,2,1,XSS
+691,5,1,2,0,Normal
+1180,18,4,1,1,Directory Traversal
+1699,37,6,2,1,SQL Injection
+1288,19,5,3,1,SQL Injection
+674,2,1,2,0,Normal
+982,11,3,0,1,SQL Injection
+459,20,3,1,1,Directory Traversal
+734,6,4,0,1,Directory Traversal
+912,10,3,0,1,CSRF
+1614,13,6,0,1,SQL Injection
+1080,18,4,1,1,SQL Injection
+357,8,2,1,1,Directory Traversal
+381,10,8,1,1,CSRF
+443,25,6,1,1,SQL Injection
+2839,7,1,1,1,DoS
+249,2,2,0,0,Normal
+956,37,5,2,1,XSS
+1966,8,3,0,1,DoS
+363,3,1,16,1,Brute Force
+1474,34,2,2,1,Command Injection
+479,7,4,1,1,Directory Traversal
+1953,6,1,0,1,DoS
+607,1,1,1,0,Normal
+509,17,4,1,1,SQL Injection
+916,12,3,1,1,Directory Traversal
+709,1,1,0,0,Normal
+239,5,8,0,1,CSRF
+814,22,2,3,1,SQL Injection
+345,3,1,13,1,Brute Force
+923,10,4,2,1,Directory Traversal
+181,3,3,1,0,Normal
+150,3,2,0,0,Normal
+1282,12,3,2,1,Directory Traversal
+529,1,1,2,0,Normal
+492,11,4,1,1,SQL Injection
+1239,5,1,1,1,DoS
+432,5,1,0,0,Normal
+1379,23,4,1,1,Command Injection
+463,4,7,1,1,CSRF
+102,5,2,18,1,Brute Force
+1090,14,6,1,1,SQL Injection
+526,9,8,0,1,CSRF
+1411,9,4,1,1,Directory Traversal
+147,2,2,20,1,Brute Force
+1460,15,2,1,1,Command Injection
+2020,44,2,2,1,XSS
+233,9,2,2,1,Directory Traversal
+703,1,1,0,0,Normal
+2277,25,3,1,1,XSS
+786,40,5,3,1,SQL Injection
+777,1,3,1,0,Normal
+637,0,2,1,0,Normal
+3064,4,2,1,1,DoS
+2171,6,1,0,1,DoS
+1724,43,2,2,1,XSS
+669,0,2,0,0,Normal
+255,29,3,3,1,Command Injection
+243,1,3,2,0,Normal
+2020,39,6,2,1,XSS
+1655,19,4,2,1,XSS
+237,0,2,1,0,Normal
+258,0,2,10,1,Brute Force
+315,0,3,1,0,Normal
+770,21,6,3,1,SQL Injection
+207,0,1,1,0,Normal
+385,2,3,0,1,CSRF
+556,2,3,0,0,Normal
+642,3,2,1,0,Normal
+1378,7,3,1,1,DoS
+3215,2,2,0,1,DoS
+567,21,5,0,1,Command Injection
+849,36,5,2,1,SQL Injection
+211,19,1,2,1,Directory Traversal
+572,31,2,3,1,Command Injection
+474,27,6,1,1,XSS
+1058,12,2,0,1,Directory Traversal
+2879,9,1,0,1,DoS
+449,0,2,0,0,Normal
+437,21,3,0,1,Command Injection
+348,4,3,0,1,CSRF
+1725,34,3,3,1,Command Injection
+468,2,8,1,1,CSRF
+1082,20,2,1,1,Directory Traversal
+1923,23,4,2,1,SQL Injection
+3644,2,3,1,1,DoS
+697,15,4,0,1,XSS
+4900,1,1,0,1,DoS
+578,0,3,1,0,Normal
+637,13,5,0,1,Command Injection
+464,6,8,1,1,CSRF
+1000,3,6,1,1,CSRF
+969,31,5,3,1,Command Injection
+1261,24,7,2,1,XSS
+1492,30,2,2,1,Command Injection
+1285,18,4,0,1,Directory Traversal
+1261,33,5,2,1,XSS
+697,2,3,0,0,Normal
+111,3,1,0,0,Normal
+600,16,5,1,1,SQL Injection
+1238,14,1,0,1,Directory Traversal
+1196,13,2,1,1,Directory Traversal
+3273,6,1,0,1,DoS
+3495,3,1,0,1,DoS
+1615,36,5,0,1,XSS
+750,7,8,0,1,CSRF
+284,3,2,0,0,Normal
+291,1,1,13,1,Brute Force
+431,12,5,3,1,Command Injection
+3427,10,1,0,1,DoS
+783,3,1,0,0,Normal
+862,20,3,0,1,Directory Traversal
+700,5,1,1,0,Normal
+447,7,3,1,1,Directory Traversal
+636,5,1,1,0,Normal
+3143,4,1,0,1,DoS
+743,4,5,0,1,CSRF
+189,4,2,24,1,Brute Force
+435,5,1,21,1,Brute Force
+1542,30,3,3,1,Command Injection
+170,0,3,1,0,Normal
+263,2,2,0,0,Normal
+306,4,2,13,1,Brute Force
+428,2,2,19,1,Brute Force
+926,6,1,0,1,Directory Traversal
+765,7,5,1,1,CSRF
+406,7,2,2,1,Directory Traversal
+771,4,2,2,0,Normal
+563,20,2,2,1,Directory Traversal
+748,12,3,1,1,Directory Traversal
+292,3,2,17,1,Brute Force
+4711,5,3,1,1,DoS
+1214,5,3,2,1,Directory Traversal
+313,2,3,0,0,Normal
+323,3,2,2,0,Normal
+1270,12,2,0,1,Command Injection
+2873,2,2,1,1,DoS
+173,2,2,25,1,Brute Force
+407,1,3,0,0,Normal
+618,21,4,2,1,SQL Injection
+1968,27,2,2,1,XSS
+1064,40,3,0,1,SQL Injection
+643,2,2,0,0,Normal
+168,2,1,24,1,Brute Force
+291,25,6,2,1,SQL Injection
+768,27,4,2,1,Command Injection
+868,9,5,0,1,CSRF
+449,1,3,2,0,Normal
+1389,13,5,3,1,Command Injection
+1933,39,3,1,1,SQL Injection
+405,18,3,2,1,Directory Traversal
+110,0,2,2,0,Normal
+786,5,2,2,0,Normal
+739,34,6,1,1,SQL Injection
+1590,27,4,0,1,Command Injection
+243,2,1,22,1,Brute Force
+526,0,3,2,0,Normal
+1584,20,5,2,1,XSS
+4611,8,2,1,1,DoS
+130,0,1,2,0,Normal
+731,8,4,0,1,CSRF
+4852,3,2,0,1,DoS
+453,4,1,19,1,Brute Force
+343,3,3,2,0,Normal
+3977,10,1,0,1,DoS
+1763,16,3,2,1,Command Injection
+721,11,1,0,1,Directory Traversal
+902,8,6,0,1,CSRF
+511,3,2,2,0,Normal
+2135,44,6,0,1,XSS
+335,9,2,0,1,Directory Traversal
+484,1,1,2,0,Normal
+862,29,2,3,1,Command Injection
+1223,20,2,1,1,Directory Traversal
+1248,5,4,0,1,Directory Traversal
+659,2,5,0,1,CSRF
+664,5,2,2,0,Normal
+366,4,1,1,0,Normal
+1133,34,6,2,1,SQL Injection
+1700,34,3,0,1,Command Injection
+1452,38,4,0,1,XSS
+476,5,1,0,0,Normal
+761,8,6,1,1,CSRF
+256,27,4,3,1,Command Injection
+719,3,1,0,0,Normal
+425,2,2,0,0,Normal
+1115,18,3,0,1,XSS
+452,3,3,0,0,Normal
+455,3,2,17,1,Brute Force
+218,1,3,0,0,Normal
+538,1,2,1,0,Normal
+231,5,2,21,1,Brute Force
+719,1,1,1,0,Normal
+215,13,4,0,1,Directory Traversal
+671,1,3,2,0,Normal
+2120,15,8,2,1,XSS
+2163,0,2,0,1,DoS
+737,19,4,0,1,Directory Traversal
+550,0,3,1,0,Normal
+746,3,1,1,0,Normal
+960,4,3,1,1,CSRF
+578,15,8,1,1,XSS
+330,13,3,0,1,Directory Traversal
+140,5,8,1,1,CSRF
+1417,2,3,0,1,DoS
+229,2,1,0,0,Normal
+774,5,2,0,0,Normal
+1578,32,4,3,1,Command Injection
+2024,9,1,0,1,DoS
+941,24,7,2,1,XSS
+904,43,3,2,1,XSS
+253,2,1,1,0,Normal
+440,0,1,20,1,Brute Force
+252,5,1,1,0,Normal
+718,4,2,2,0,Normal
+449,9,4,2,1,Directory Traversal
+542,6,6,1,1,CSRF
+524,4,3,1,1,CSRF
+891,18,3,1,1,Directory Traversal
+1536,29,3,2,1,XSS
+1223,12,1,1,1,Directory Traversal
+1250,29,2,0,1,XSS
+376,2,1,22,1,Brute Force
+1520,31,4,2,1,Command Injection
+411,0,3,0,0,Normal
+998,33,5,1,1,Command Injection
+1832,5,1,0,1,DoS
+1372,7,1,0,1,DoS
+381,5,1,24,1,Brute Force
+1481,13,4,2,1,Directory Traversal
+760,4,1,2,0,Normal
+197,3,2,25,1,Brute Force
+140,6,3,1,1,CSRF
+775,5,3,0,0,Normal
+2426,10,3,0,1,DoS
+585,9,1,2,1,Directory Traversal
+553,4,3,0,0,Normal
+324,4,1,14,1,Brute Force
+328,1,2,15,1,Brute Force
+1254,27,4,1,1,SQL Injection
+4320,2,3,0,1,DoS
+556,25,2,1,1,Command Injection
+4906,6,1,0,1,DoS
+2280,30,6,2,1,XSS
+753,4,2,0,0,Normal
+3690,6,2,1,1,DoS
+400,3,2,14,1,Brute Force
+101,5,1,24,1,Brute Force
+4784,0,1,0,1,DoS
+1740,13,5,3,1,SQL Injection
+300,7,7,1,1,CSRF
+1132,0,1,0,1,DoS
+1484,17,3,0,1,Directory Traversal
+3486,5,1,1,1,DoS
+414,0,2,2,0,Normal
+639,5,1,1,1,Directory Traversal
+3189,9,3,1,1,DoS
+926,9,4,2,1,Directory Traversal
+821,30,4,1,1,XSS
+309,1,2,14,1,Brute Force
+169,1,1,2,0,Normal
+632,5,3,2,0,Normal
+1796,12,2,3,1,Command Injection
+244,13,1,2,1,Directory Traversal
+1577,12,4,3,1,Command Injection
+981,8,2,1,1,Directory Traversal
+482,3,2,1,0,Normal
+1410,20,3,1,1,Command Injection
+4430,8,1,0,1,DoS
+419,25,5,0,1,Command Injection
+1151,8,4,1,1,Directory Traversal
+887,31,3,3,1,Command Injection
+172,1,2,24,1,Brute Force
+185,2,1,21,1,Brute Force
+337,4,2,1,0,Normal
+499,0,1,18,1,Brute Force
+1041,16,4,1,1,Directory Traversal
+1302,10,3,0,1,Directory Traversal
+478,4,1,2,0,Normal
+581,1,3,0,0,Normal
+284,29,2,3,1,SQL Injection
+640,7,3,1,1,CSRF
+870,15,2,1,1,Directory Traversal
+332,3,2,0,0,Normal
+783,17,4,1,1,Directory Traversal
+2790,2,3,0,1,DoS
+101,5,3,1,0,Normal
+496,33,2,2,1,XSS
+2409,38,2,0,1,XSS
+665,0,2,0,0,Normal
+453,4,1,24,1,Brute Force
+369,2,2,14,1,Brute Force
+555,10,5,1,1,CSRF
+325,30,3,3,1,SQL Injection
+2288,31,4,0,1,XSS
+449,5,5,1,1,CSRF
+808,7,7,1,1,CSRF
+2099,35,6,0,1,XSS
+1790,21,3,0,1,XSS
+761,2,2,0,0,Normal
+888,34,2,2,1,Command Injection
+2275,23,2,0,1,XSS
+647,32,4,0,1,Command Injection
+982,6,4,1,1,CSRF
+950,13,2,1,1,Directory Traversal
+714,29,4,1,1,Command Injection
+850,6,5,0,1,CSRF
+759,40,5,0,1,XSS
+210,5,5,0,1,CSRF
+902,4,4,0,1,CSRF
+1585,25,5,0,1,SQL Injection
+3585,6,1,1,1,DoS
+1173,8,2,0,1,DoS
+640,2,2,2,0,Normal
+1338,14,2,3,1,Command Injection
+422,5,1,10,1,Brute Force
+2166,25,7,2,1,XSS
+1879,15,2,3,1,SQL Injection
+306,21,5,0,1,Command Injection
+899,11,4,0,1,Directory Traversal
+231,38,5,2,1,SQL Injection
+288,4,2,2,0,Normal
+195,12,3,2,1,Directory Traversal
+1763,10,3,3,1,SQL Injection
+1788,36,2,0,1,SQL Injection
+131,2,2,22,1,Brute Force
+325,2,2,23,1,Brute Force
+487,1,3,0,0,Normal
+296,27,6,2,1,SQL Injection
+792,3,3,0,0,Normal
+1686,22,4,2,1,Command Injection
+961,33,5,3,1,Command Injection
+203,4,3,2,0,Normal
+287,0,2,13,1,Brute Force
+593,1,2,2,0,Normal
+670,0,1,2,0,Normal
+601,42,4,1,1,XSS
+689,5,1,2,0,Normal
+185,0,2,0,0,Normal
+642,4,6,1,1,CSRF
+1308,39,4,0,1,XSS
+649,0,2,0,0,Normal
+923,2,7,1,1,CSRF
+4915,1,3,0,1,DoS
+315,27,6,0,1,XSS
+118,3,2,1,0,Normal
+2025,6,3,0,1,DoS
+305,1,1,0,0,Normal
+878,22,3,3,1,Command Injection
+1241,18,8,0,1,XSS
+1347,9,2,0,1,DoS
+341,18,2,1,1,Directory Traversal
+469,2,2,12,1,Brute Force
+599,37,5,0,1,XSS
+1135,15,4,3,1,SQL Injection
+526,7,3,0,1,CSRF
+463,3,2,1,0,Normal
+1214,24,2,0,1,Command Injection
+297,0,2,1,0,Normal
+1045,35,4,2,1,SQL Injection
+564,26,3,2,1,Command Injection
+444,28,3,2,1,XSS
+1288,14,4,2,1,Directory Traversal
+165,5,2,1,0,Normal
+644,1,1,1,0,Normal
+622,0,3,0,0,Normal
+937,2,3,0,1,CSRF
+429,0,2,13,1,Brute Force
+1025,14,3,2,1,Directory Traversal
+1127,19,3,2,1,Command Injection
+442,27,5,0,1,XSS
+543,2,1,0,0,Normal
+1338,30,3,3,1,Command Injection
+699,3,2,0,0,Normal
+2077,7,1,0,1,DoS
+368,1,1,10,1,Brute Force
+941,18,3,0,1,Directory Traversal
+472,5,1,1,0,Normal
+1476,16,1,2,1,Directory Traversal
+280,1,2,23,1,Brute Force
+162,1,2,0,0,Normal
+701,2,3,0,0,Normal
+166,4,2,14,1,Brute Force
+1003,19,2,1,1,Directory Traversal
+625,4,3,0,0,Normal
+546,23,3,3,1,Command Injection
+364,18,5,2,1,Command Injection
+2403,43,2,2,1,XSS
+1733,8,2,1,1,DoS
+1594,17,4,0,1,Command Injection
+1560,22,5,0,1,Command Injection
+1713,22,3,3,1,SQL Injection
+543,28,4,3,1,SQL Injection
+1474,38,6,3,1,SQL Injection
+1009,20,2,3,1,SQL Injection
+104,0,2,1,0,Normal
+223,5,1,2,0,Normal
+406,3,3,0,0,Normal
+164,19,1,0,1,Directory Traversal
+171,1,1,18,1,Brute Force
+315,11,2,1,1,Directory Traversal
+482,2,1,12,1,Brute Force
+302,1,3,0,0,Normal
+1590,29,5,2,1,Command Injection
+775,1,3,0,0,Normal
+153,3,2,0,0,Normal
+2133,22,8,1,1,XSS
+1785,4,3,1,1,DoS
+1548,17,4,0,1,Command Injection
+683,20,3,0,1,Command Injection
+737,8,7,0,1,CSRF
+1787,26,4,1,1,XSS
+113,2,2,0,0,Normal
+685,4,3,0,0,Normal
+516,2,6,1,1,CSRF
+761,20,4,1,1,Directory Traversal
+2926,7,3,1,1,DoS
+843,40,8,1,1,XSS
+885,35,5,2,1,Command Injection
+592,1,3,1,0,Normal
+868,21,2,0,1,Command Injection
+694,9,6,0,1,CSRF
+210,1,2,1,0,Normal
+534,2,2,0,0,Normal
+515,4,2,1,0,Normal
+745,29,2,2,1,Command Injection
+315,6,6,1,1,CSRF
+931,35,3,2,1,Command Injection
+460,0,1,0,0,Normal
+1430,13,3,0,1,Command Injection
+397,0,1,22,1,Brute Force
+581,20,3,1,1,Command Injection
+1023,9,2,0,1,DoS
+117,1,2,2,0,Normal
+1920,24,4,0,1,SQL Injection
+619,4,2,1,0,Normal
+101,5,1,0,0,Normal
+4111,0,3,0,1,DoS
+3704,3,3,1,1,DoS
+1164,39,4,1,1,SQL Injection
+573,0,2,2,0,Normal
+1036,10,2,2,1,Directory Traversal
+584,4,3,2,0,Normal
+3685,2,2,0,1,DoS
+123,9,3,0,1,CSRF
+259,3,7,0,1,CSRF
+1662,22,3,2,1,Command Injection
+2394,36,6,0,1,XSS
+474,22,4,3,1,SQL Injection
+4394,10,1,0,1,DoS
+992,33,2,1,1,SQL Injection
+2069,40,7,1,1,XSS
+1353,32,8,2,1,XSS
+859,19,5,1,1,SQL Injection
+512,4,3,0,1,CSRF
+4109,9,3,1,1,DoS
+757,0,3,2,0,Normal
+800,39,6,2,1,SQL Injection
+785,20,4,1,1,Directory Traversal
+806,6,7,0,1,CSRF
+358,0,2,2,0,Normal
+1925,30,3,0,1,SQL Injection
+393,9,2,0,1,Directory Traversal
+235,5,1,2,0,Normal
+758,44,6,1,1,XSS
+704,0,2,2,0,Normal
+2474,40,3,1,1,XSS
+4605,6,1,1,1,DoS
+709,10,3,1,1,CSRF
+510,26,4,0,1,SQL Injection
+277,40,2,0,1,SQL Injection
+504,5,3,1,0,Normal
+404,3,8,0,1,CSRF
+1574,34,5,0,1,Command Injection
+457,3,2,0,0,Normal
+2190,8,3,0,1,DoS
+198,2,1,13,1,Brute Force
+316,5,1,24,1,Brute Force
+442,4,1,1,0,Normal
+445,1,1,19,1,Brute Force
+178,4,2,1,0,Normal
+453,2,1,18,1,Brute Force
+3396,3,1,1,1,DoS
+839,26,5,1,1,Command Injection
+651,2,3,1,0,Normal
+654,6,7,0,1,CSRF
+715,4,1,0,0,Normal
+1610,14,5,0,1,Command Injection
+438,4,1,19,1,Brute Force
+496,4,2,12,1,Brute Force
+107,2,3,0,0,Normal
+184,4,2,25,1,Brute Force
+608,1,1,2,0,Normal
+456,1,1,12,1,Brute Force
+652,5,2,1,0,Normal
+1152,30,2,2,1,XSS
+278,4,3,1,0,Normal
+298,2,1,2,0,Normal
+312,4,2,16,1,Brute Force
+703,4,3,0,0,Normal
+1430,22,5,3,1,SQL Injection
+414,25,4,0,1,SQL Injection
+856,9,5,1,1,CSRF
+410,29,4,0,1,Command Injection
+1454,7,2,2,1,Directory Traversal
+253,2,2,10,1,Brute Force
+294,2,2,12,1,Brute Force
+1784,2,2,0,1,DoS
+214,0,3,2,0,Normal
+1087,36,2,2,1,SQL Injection
+531,29,6,2,1,SQL Injection
+4264,4,2,1,1,DoS
+1863,8,2,0,1,DoS
+313,4,1,2,0,Normal
+3505,7,2,0,1,DoS
+2476,4,2,1,1,DoS
+4235,6,2,0,1,DoS
+259,2,3,2,0,Normal
+568,5,1,1,0,Normal
+1125,18,2,2,1,Command Injection
+382,16,5,2,1,Command Injection
+3764,7,3,1,1,DoS
+265,3,1,2,0,Normal
+3792,5,1,0,1,DoS
+283,22,4,3,1,Command Injection
+432,0,1,21,1,Brute Force
+1246,8,2,0,1,Directory Traversal
+811,5,1,2,1,Directory Traversal
+1447,27,8,1,1,XSS
+3819,9,3,1,1,DoS
+1689,15,4,3,1,Command Injection
+2309,23,6,2,1,XSS
+308,5,2,10,1,Brute Force
+234,6,4,1,1,Directory Traversal
+725,0,1,2,0,Normal
+1436,29,5,3,1,Command Injection
+2242,10,1,0,1,DoS
+959,25,5,1,1,XSS
+4836,6,3,1,1,DoS
+422,3,2,0,0,Normal
+525,22,4,3,1,Command Injection
+135,4,2,24,1,Brute Force
+2848,5,2,1,1,DoS
+416,13,1,1,1,Directory Traversal
+528,25,2,1,1,Command Injection
+2715,9,2,0,1,DoS
+739,3,2,0,0,Normal
+754,1,1,0,0,Normal
+1476,18,3,0,1,Command Injection
+688,3,5,0,1,CSRF
+633,5,3,1,0,Normal
+835,36,5,0,1,XSS
+1338,34,5,3,1,Command Injection
+108,1,3,2,0,Normal
+534,20,1,0,1,Directory Traversal
+319,6,6,1,1,CSRF
+3578,9,3,0,1,DoS
+257,8,2,0,1,Directory Traversal
+833,7,8,0,1,CSRF
+404,9,4,1,1,Directory Traversal
+901,14,5,0,1,SQL Injection
+566,1,2,1,0,Normal
+465,24,3,1,1,Command Injection
+1063,14,1,1,1,Directory Traversal
+3365,1,2,1,1,DoS
+239,1,3,1,0,Normal
+1119,14,6,3,1,SQL Injection
+924,11,5,3,1,Command Injection
+2448,31,7,1,1,XSS
+498,0,2,19,1,Brute Force
+4684,8,3,0,1,DoS
+850,18,3,2,1,Directory Traversal
+294,3,1,19,1,Brute Force
+230,4,2,1,0,Normal
+246,5,2,11,1,Brute Force
+382,10,4,1,1,Directory Traversal
+730,3,3,0,1,CSRF
+884,34,2,1,1,SQL Injection
+1329,16,2,1,1,Command Injection
+1584,38,5,0,1,XSS
+718,0,2,1,0,Normal
+581,3,3,1,0,Normal
+1080,34,3,2,1,XSS
+637,2,3,2,0,Normal
+590,0,3,1,0,Normal
+824,18,4,0,1,XSS
+1095,9,1,1,1,Directory Traversal
+2318,6,1,0,1,DoS
+335,5,3,0,0,Normal
+111,0,1,12,1,Brute Force
+1603,37,3,0,1,XSS
+665,28,2,2,1,Command Injection
+962,3,6,0,1,CSRF
+528,18,3,1,1,Directory Traversal
+384,2,3,0,0,Normal
+101,2,3,2,0,Normal
+608,17,4,0,1,Command Injection
+697,4,1,2,0,Normal
+430,6,2,1,1,Directory Traversal
+285,26,6,0,1,SQL Injection
+519,4,1,2,0,Normal
+540,30,2,0,1,Command Injection
+991,18,4,1,1,SQL Injection
+2583,4,1,1,1,DoS
+317,2,2,1,0,Normal
+1473,21,4,0,1,Command Injection
+608,30,3,2,1,SQL Injection
+3112,10,2,0,1,DoS
+996,4,5,0,1,CSRF
+969,36,4,1,1,XSS
+1889,6,3,0,1,DoS
+179,3,2,11,1,Brute Force
+763,20,1,0,1,Directory Traversal
+334,3,2,2,0,Normal
+647,1,3,0,0,Normal
+769,2,1,1,0,Normal
+173,4,2,17,1,Brute Force
+609,18,2,3,1,Command Injection
+551,4,1,2,0,Normal
+334,2,3,2,0,Normal
+960,16,3,0,1,Directory Traversal
+376,4,1,1,0,Normal
+1309,34,4,2,1,Command Injection
+1594,28,5,0,1,XSS
+2028,1,2,0,1,DoS
+538,24,3,0,1,Command Injection
+978,7,6,0,1,CSRF
+4173,8,2,0,1,DoS
+373,4,2,1,0,Normal
+3933,6,1,1,1,DoS
+270,5,2,20,1,Brute Force
+339,8,6,0,1,CSRF
+1734,6,2,1,1,DoS
+418,3,3,2,0,Normal
+434,3,1,0,0,Normal
+363,9,8,1,1,CSRF
+2057,37,8,1,1,XSS
+353,2,1,24,1,Brute Force
+761,1,1,0,0,Normal
+204,2,3,0,0,Normal
+619,3,2,1,0,Normal
+1902,10,3,0,1,DoS
+753,4,2,2,0,Normal
+309,10,5,1,1,CSRF
+131,5,1,18,1,Brute Force
+4130,7,3,1,1,DoS
+1408,30,5,1,1,Command Injection
+110,5,3,0,0,Normal
+369,20,6,2,1,XSS
+3208,3,1,0,1,DoS
+152,5,1,12,1,Brute Force
+100,4,3,1,0,Normal
+643,9,5,1,1,CSRF
+3406,10,2,0,1,DoS
+103,0,3,2,0,Normal
+1155,16,4,2,1,Command Injection
+529,10,3,1,1,Directory Traversal
+1507,34,5,0,1,XSS
+395,11,3,0,1,Directory Traversal
+675,5,2,1,0,Normal
+994,19,3,0,1,XSS
+329,1,2,14,1,Brute Force
+395,28,6,3,1,SQL Injection
+760,0,2,2,0,Normal
+268,13,4,0,1,SQL Injection
+423,9,5,0,1,CSRF
+268,4,1,15,1,Brute Force
+558,18,1,2,1,Directory Traversal
+788,4,3,2,0,Normal
+247,2,1,2,0,Normal
+217,4,2,18,1,Brute Force
+805,10,7,1,1,CSRF
+651,2,3,0,0,Normal
+1585,34,4,0,1,Command Injection
+1464,29,6,1,1,SQL Injection
+778,1,2,1,0,Normal
+150,4,1,2,0,Normal
+1596,29,5,1,1,Command Injection
+559,13,2,2,1,Command Injection
+941,37,4,0,1,XSS
+419,7,4,1,1,CSRF
+767,1,3,2,0,Normal
+1544,27,3,1,1,Command Injection
+359,2,7,0,1,CSRF
+397,1,1,2,0,Normal
+643,2,4,1,1,CSRF
+3751,10,3,0,1,DoS
+642,8,3,1,1,Directory Traversal
+678,5,3,1,0,Normal
+1196,31,4,0,1,Command Injection
+1356,11,2,1,1,Directory Traversal
+1660,5,3,0,1,DoS
+204,1,3,0,0,Normal
+1260,3,2,0,1,DoS
+431,5,2,1,0,Normal
+359,3,1,0,0,Normal
+440,2,3,2,0,Normal
+459,3,3,2,0,Normal
+441,4,5,0,1,CSRF
+1768,7,3,0,1,DoS
+336,7,1,1,1,Directory Traversal
+291,3,1,2,0,Normal
+289,2,1,2,0,Normal
+1404,20,5,0,1,Command Injection
+313,5,2,2,0,Normal
+1353,6,1,2,1,Directory Traversal
+421,28,4,3,1,SQL Injection
+287,0,2,0,0,Normal
+175,18,2,0,1,Directory Traversal
+1709,33,3,2,1,XSS
+307,5,2,2,1,Directory Traversal
+145,2,3,2,0,Normal
+1275,20,4,0,1,Directory Traversal
+230,3,1,0,0,Normal
+282,5,2,12,1,Brute Force
+2354,45,7,1,1,XSS
+105,0,1,25,1,Brute Force
+668,2,2,1,0,Normal
+372,3,2,0,0,Normal
+855,39,5,0,1,SQL Injection
+309,1,2,1,0,Normal
+162,2,1,2,0,Normal
+407,2,1,1,0,Normal
+208,1,2,13,1,Brute Force
+672,5,1,0,0,Normal
+1532,35,2,0,1,XSS
+2228,24,5,0,1,XSS
+429,1,1,25,1,Brute Force
+3647,9,2,1,1,DoS
+184,1,2,1,0,Normal
+161,3,3,0,0,Normal
+1700,31,3,1,1,SQL Injection
+2898,2,1,1,1,DoS
+423,5,1,25,1,Brute Force
+732,14,2,1,1,Command Injection
+160,7,7,0,1,CSRF
+373,3,1,2,0,Normal
+1703,12,4,3,1,Command Injection
+258,16,3,1,1,Command Injection
+512,0,2,0,0,Normal
+470,0,2,1,0,Normal
+1334,29,5,2,1,Command Injection
+673,5,2,2,0,Normal
+297,5,1,2,0,Normal
+2442,31,3,0,1,XSS
+311,18,3,1,1,Directory Traversal
+2421,36,2,0,1,XSS
+729,3,2,1,0,Normal
+1193,24,3,1,1,Command Injection
+155,1,2,14,1,Brute Force
+504,10,3,0,1,CSRF
+631,0,1,0,0,Normal
+123,3,3,0,0,Normal
+501,3,2,1,0,Normal
+246,0,1,19,1,Brute Force
+2338,41,3,1,1,XSS
+1371,20,1,1,1,Directory Traversal
+501,5,2,0,0,Normal
+514,0,3,2,0,Normal
+834,9,4,2,1,Directory Traversal
+341,4,2,24,1,Brute Force
+1467,6,3,1,1,Directory Traversal
+512,2,3,2,0,Normal
+995,31,6,1,1,SQL Injection
+293,4,3,0,0,Normal
+163,1,2,21,1,Brute Force
+135,1,1,2,0,Normal
+578,5,2,2,0,Normal
+659,1,3,1,0,Normal
+1358,6,1,0,1,Directory Traversal
+341,3,3,2,0,Normal
+138,4,3,1,0,Normal
+1620,22,2,0,1,XSS
+393,3,2,1,0,Normal
+1253,26,2,0,1,XSS
+508,2,7,1,1,CSRF
+710,7,4,0,1,CSRF
+4663,10,3,0,1,DoS
+363,24,4,2,1,SQL Injection
+757,14,4,0,1,Directory Traversal
+496,4,1,18,1,Brute Force
+727,4,3,0,0,Normal
+145,3,1,1,0,Normal
+1237,12,4,2,1,Directory Traversal
+507,2,3,1,0,Normal
+4411,2,1,0,1,DoS
+957,35,4,1,1,XSS
+982,8,4,1,1,CSRF
+164,2,2,2,0,Normal
+1668,6,1,1,1,DoS
+563,14,5,0,1,Command Injection
+361,3,2,20,1,Brute Force
+810,37,6,3,1,SQL Injection
+1429,16,2,0,1,Directory Traversal
+1414,37,5,2,1,XSS
+466,1,2,12,1,Brute Force
+4510,6,1,1,1,DoS
+1377,7,1,0,1,Directory Traversal
+2073,0,3,0,1,DoS
+1582,5,3,0,1,DoS
+155,2,1,11,1,Brute Force
+349,6,8,0,1,CSRF
+937,22,6,2,1,SQL Injection
+1696,34,5,2,1,XSS
+1067,23,8,0,1,XSS
+141,0,3,2,0,Normal
+339,4,2,15,1,Brute Force
+596,2,7,0,1,CSRF
+139,1,2,2,0,Normal
+199,19,4,0,1,Directory Traversal
+689,0,2,2,0,Normal
+430,11,1,2,1,Directory Traversal
+927,14,3,1,1,SQL Injection
+610,4,1,1,0,Normal
+629,10,3,0,1,CSRF
+441,4,7,1,1,CSRF
+797,3,1,0,0,Normal
+789,2,1,2,0,Normal
+383,22,2,0,1,Command Injection
+374,34,2,0,1,SQL Injection
+1401,8,1,0,1,Directory Traversal
+426,2,2,11,1,Brute Force
+348,7,3,1,1,CSRF
+1805,12,4,0,1,SQL Injection
+3776,5,1,0,1,DoS
+240,5,1,2,0,Normal
+4936,2,2,1,1,DoS
+4619,6,2,0,1,DoS
+301,5,1,17,1,Brute Force
+492,31,3,3,1,Command Injection
+567,18,6,0,1,SQL Injection
+133,1,1,11,1,Brute Force
+463,12,3,0,1,Directory Traversal
+1480,14,4,0,1,Command Injection
+177,5,3,1,0,Normal
+333,4,2,17,1,Brute Force
+703,3,1,1,0,Normal
+459,5,3,1,0,Normal
+749,2,1,0,0,Normal
+802,11,1,0,1,Directory Traversal
+890,25,3,3,1,Command Injection
+279,3,3,1,0,Normal
+417,5,1,25,1,Brute Force
+623,5,2,1,0,Normal
+2321,33,3,0,1,XSS
+218,13,4,0,1,Directory Traversal
+1038,28,5,1,1,Command Injection
+542,9,5,0,1,CSRF
+215,2,2,1,0,Normal
+406,34,5,0,1,SQL Injection
+3425,1,2,1,1,DoS
+143,1,1,1,0,Normal
+1614,3,3,0,1,DoS
+2534,9,1,1,1,DoS
+161,1,2,22,1,Brute Force
+707,11,3,0,1,Command Injection
+740,4,3,1,1,CSRF
+689,21,4,1,1,Command Injection
+375,36,3,3,1,SQL Injection
+1286,18,6,2,1,SQL Injection
+283,2,6,0,1,CSRF
+1698,19,4,1,1,Command Injection
+1013,12,1,1,1,Directory Traversal
+452,34,4,0,1,XSS
+1065,13,6,2,1,SQL Injection
+427,1,2,2,0,Normal
+317,5,1,1,0,Normal
+1081,15,3,2,1,Directory Traversal
+1177,20,4,2,1,Directory Traversal
+1150,13,1,2,1,Directory Traversal
+757,18,4,1,1,Directory Traversal
+1515,20,3,3,1,Command Injection
+1471,43,8,1,1,XSS
+238,0,1,0,0,Normal
+1276,42,8,1,1,XSS
+261,0,1,24,1,Brute Force
+304,1,2,19,1,Brute Force
+163,2,7,0,1,CSRF
+2640,10,1,1,1,DoS
+238,5,1,21,1,Brute Force
+599,24,6,3,1,SQL Injection
+3762,9,1,1,1,DoS
+1046,12,5,0,1,Command Injection
+695,1,3,0,0,Normal
+213,14,3,1,1,Directory Traversal
+158,3,1,1,0,Normal
+597,5,3,1,0,Normal
+203,6,8,1,1,CSRF
+468,35,3,2,1,XSS
+371,4,1,2,0,Normal
+1426,22,7,0,1,XSS
+774,2,2,0,0,Normal
+789,4,1,1,0,Normal
+204,3,3,1,1,CSRF
+272,4,3,0,0,Normal
+879,22,2,1,1,SQL Injection
+569,13,2,0,1,Command Injection
+304,5,3,1,0,Normal
+606,25,3,0,1,SQL Injection
+1119,22,2,1,1,XSS
+361,17,3,1,1,XSS
+1278,12,4,0,1,Directory Traversal
+334,4,1,25,1,Brute Force
+974,18,2,0,1,Directory Traversal
+304,4,1,24,1,Brute Force
+331,3,1,1,0,Normal
+647,12,2,0,1,Directory Traversal
+492,3,3,2,0,Normal
+350,2,1,1,0,Normal
+1030,15,2,2,1,Directory Traversal
+4960,9,1,1,1,DoS
+3038,8,1,0,1,DoS
+256,0,2,0,0,Normal
+416,8,3,0,1,CSRF
+735,2,1,1,0,Normal
+632,45,5,0,1,XSS
+974,15,2,1,1,Directory Traversal
+1739,15,3,0,1,Command Injection
+1276,25,4,0,1,XSS
+257,9,4,1,1,CSRF
+420,0,3,2,0,Normal
+179,5,3,2,0,Normal
+232,4,2,0,0,Normal
+763,38,4,0,1,XSS
+919,5,7,1,1,CSRF
+939,32,5,1,1,SQL Injection
+1114,5,3,2,1,Directory Traversal
+1274,30,2,1,1,SQL Injection
+119,5,3,2,0,Normal
+1047,44,7,1,1,XSS
+764,5,1,0,0,Normal
+713,22,2,1,1,Command Injection
+565,1,1,0,0,Normal
+458,27,2,0,1,SQL Injection
+179,3,8,1,1,CSRF
+334,3,7,0,1,CSRF
+817,18,2,0,1,Directory Traversal
+495,0,2,1,0,Normal
+242,23,4,3,1,SQL Injection
+266,5,2,20,1,Brute Force
+801,15,4,0,1,Directory Traversal
+1684,39,8,1,1,XSS
+953,9,8,0,1,CSRF
+1244,11,3,1,1,Directory Traversal
+225,1,2,16,1,Brute Force
+146,3,2,16,1,Brute Force
+1655,24,2,0,1,Command Injection
+396,4,7,1,1,CSRF
+554,17,1,0,1,Directory Traversal
+623,2,4,0,1,CSRF
+1178,27,2,2,1,SQL Injection
+1541,32,2,0,1,SQL Injection
+665,4,3,1,0,Normal
+1294,15,3,1,1,Command Injection
+601,3,2,2,0,Normal
+838,8,4,1,1,CSRF
+1749,13,2,1,1,SQL Injection
+573,7,8,1,1,CSRF
+215,5,3,1,0,Normal
+428,8,4,0,1,Directory Traversal
+179,3,2,17,1,Brute Force
+762,25,2,0,1,Command Injection
+1422,6,1,2,1,Directory Traversal
+770,29,8,2,1,XSS
+1129,17,3,2,1,Directory Traversal
+790,5,2,1,0,Normal
+1089,13,4,0,1,Directory Traversal
+760,11,4,2,1,SQL Injection
+602,5,3,1,1,CSRF
+1034,1,3,0,1,DoS
+789,1,3,0,0,Normal
+953,40,6,1,1,XSS
+113,0,3,2,0,Normal
+175,4,3,1,0,Normal
+569,5,2,2,0,Normal
+200,12,1,1,1,Directory Traversal
+1356,6,4,1,1,Directory Traversal
+1614,36,7,0,1,XSS
+384,14,1,2,1,Directory Traversal
+184,2,3,1,1,CSRF
+3581,8,1,1,1,DoS
+360,0,1,23,1,Brute Force
+502,1,1,2,0,Normal
+1273,9,3,0,1,DoS
+698,0,2,2,0,Normal
+2390,19,4,1,1,XSS
+3137,5,1,1,1,DoS
+1660,13,3,3,1,Command Injection
+520,4,2,0,0,Normal
+914,5,2,1,1,Directory Traversal
+414,2,2,2,0,Normal
+324,24,5,1,1,SQL Injection
+535,0,3,0,0,Normal
+1200,16,4,1,1,Directory Traversal
+358,0,2,1,0,Normal
+827,41,4,2,1,XSS
+311,2,3,0,0,Normal
+858,33,5,1,1,XSS
+1042,6,3,1,1,Directory Traversal
+433,5,1,2,0,Normal
+998,12,4,1,1,SQL Injection
+583,4,2,2,0,Normal
+762,3,3,2,0,Normal
+1671,38,3,3,1,SQL Injection
+477,4,3,0,0,Normal
+1655,4,1,0,1,DoS
+131,7,8,1,1,CSRF
+768,36,2,0,1,XSS
+1403,13,1,2,1,Directory Traversal
+1379,34,4,1,1,Command Injection
+360,8,8,1,1,CSRF
+2543,4,2,0,1,DoS
+901,4,5,1,1,CSRF
+343,1,2,23,1,Brute Force
+1339,31,4,0,1,Command Injection
+953,3,5,0,1,CSRF
+431,5,5,0,1,CSRF
+2138,19,2,1,1,XSS
+914,29,8,1,1,XSS
+276,4,1,2,0,Normal
+968,15,4,1,1,Directory Traversal
+321,1,2,22,1,Brute Force
+557,26,4,0,1,Command Injection
+1558,22,3,0,1,XSS
+1063,37,4,0,1,SQL Injection
+769,13,4,1,1,Directory Traversal
+503,5,1,2,0,Normal
+426,3,2,13,1,Brute Force
+702,15,3,1,1,Directory Traversal
+583,16,1,2,1,Directory Traversal
+1549,7,1,1,1,DoS
+448,5,1,0,0,Normal
+825,35,2,0,1,SQL Injection
+2401,4,2,0,1,DoS
+301,41,5,2,1,XSS
+205,2,3,1,0,Normal
+2425,16,4,1,1,XSS
+292,0,1,1,0,Normal
+413,3,2,2,0,Normal
+252,1,2,19,1,Brute Force
+281,4,1,2,0,Normal
+580,5,1,2,0,Normal
+664,0,2,2,0,Normal
+1417,21,6,2,1,SQL Injection
+112,0,1,18,1,Brute Force
+657,1,3,1,0,Normal
+365,5,3,0,0,Normal
+1138,39,7,1,1,XSS
+835,3,5,0,1,CSRF
+4540,4,1,1,1,DoS
+352,3,2,1,0,Normal
+2525,0,1,0,1,DoS
+422,2,2,10,1,Brute Force
+1281,7,1,0,1,DoS
+1445,34,6,1,1,XSS
+282,0,2,21,1,Brute Force
+252,11,2,1,1,Directory Traversal
+354,2,2,1,0,Normal
+893,3,8,0,1,CSRF
+752,6,3,0,1,CSRF
+232,0,3,0,0,Normal
+437,0,3,0,0,Normal
+938,15,2,2,1,Directory Traversal
+451,2,1,2,0,Normal
+319,3,2,0,0,Normal
+341,2,2,11,1,Brute Force
+810,5,7,0,1,CSRF
+633,4,3,2,0,Normal
+3561,7,3,1,1,DoS
+494,0,1,2,0,Normal
+937,34,4,1,1,XSS
+567,4,2,0,0,Normal
+366,3,1,16,1,Brute Force
+1773,23,7,1,1,XSS
+451,21,5,2,1,Command Injection
+1010,30,4,3,1,SQL Injection
+4052,1,2,1,1,DoS
+717,1,3,1,0,Normal
+3303,5,3,0,1,DoS
+1259,31,2,1,1,XSS
+1276,7,2,0,1,DoS
+518,2,3,1,0,Normal
+764,8,8,1,1,CSRF
+1665,18,2,3,1,Command Injection
+4270,8,2,0,1,DoS
+406,0,2,2,0,Normal
+1042,6,2,2,1,Directory Traversal
+4374,4,2,0,1,DoS
+1352,31,4,3,1,Command Injection
+4109,6,1,0,1,DoS
+4575,4,3,1,1,DoS
+910,19,1,1,1,Directory Traversal
+1252,30,3,3,1,SQL Injection
+1937,25,2,2,1,SQL Injection
+549,30,2,2,1,Command Injection
+223,7,8,1,1,CSRF
+826,3,4,1,1,CSRF
+520,2,1,2,0,Normal
+653,1,2,1,0,Normal
+382,4,1,1,0,Normal
+462,1,2,11,1,Brute Force
+466,10,5,0,1,CSRF
+1233,27,4,0,1,Command Injection
+690,4,3,1,0,Normal
+565,31,4,2,1,XSS
+1209,17,5,2,1,XSS
+355,3,2,1,0,Normal
+1101,13,2,2,1,SQL Injection
+2968,2,2,1,1,DoS
+837,4,4,1,1,CSRF
+387,4,7,1,1,CSRF
+369,2,3,0,1,CSRF
+778,2,1,0,0,Normal
+422,0,1,1,0,Normal
+4513,9,1,1,1,DoS
+2334,21,4,2,1,XSS
+410,11,5,0,1,Command Injection
+677,2,2,1,0,Normal
+1471,12,4,2,1,Directory Traversal
+1559,35,4,3,1,Command Injection
+1357,11,3,0,1,Directory Traversal
+321,30,4,0,1,Command Injection
+1282,21,4,2,1,Command Injection
+154,3,1,13,1,Brute Force
+4224,4,1,1,1,DoS
+340,6,7,1,1,CSRF
+156,4,1,1,0,Normal
+3080,4,1,1,1,DoS
+380,1,1,0,0,Normal
+568,5,1,2,0,Normal
+467,13,4,3,1,Command Injection
+481,0,1,20,1,Brute Force
+731,2,3,0,1,CSRF
+391,3,3,2,0,Normal
+302,0,1,1,0,Normal
+977,3,5,1,1,CSRF
+1853,34,5,2,1,SQL Injection
+496,0,3,1,0,Normal
+278,1,2,25,1,Brute Force
+670,18,4,2,1,SQL Injection
+101,0,3,0,0,Normal
+1473,31,5,0,1,SQL Injection
+487,2,1,18,1,Brute Force
+1313,13,1,0,1,Directory Traversal
+948,17,4,3,1,Command Injection
+2247,23,6,0,1,XSS
+695,2,5,1,1,CSRF
+649,9,6,0,1,CSRF
+979,8,5,0,1,CSRF
+292,13,5,2,1,Command Injection
+357,4,1,21,1,Brute Force
+606,2,2,1,0,Normal
+549,28,7,2,1,XSS
+459,34,5,2,1,XSS
+392,1,2,1,0,Normal
+399,9,4,2,1,Directory Traversal
+1173,35,3,0,1,XSS
+426,5,2,0,0,Normal
+992,6,5,1,1,CSRF
+233,5,1,1,0,Normal
+785,7,7,0,1,CSRF
+721,2,1,2,0,Normal
+2384,7,2,0,1,DoS
+166,1,2,1,0,Normal
+1154,12,4,1,1,Directory Traversal
+165,4,2,17,1,Brute Force
+180,7,4,1,1,CSRF
+760,0,3,1,0,Normal
+343,5,1,2,0,Normal
+112,2,1,18,1,Brute Force
+563,5,8,1,1,CSRF
+239,9,4,0,1,CSRF
+2006,45,7,1,1,XSS
+931,6,5,1,1,CSRF
+1256,16,3,1,1,Directory Traversal
+456,14,2,2,1,Directory Traversal
+512,3,4,1,1,CSRF
+425,2,3,2,0,Normal
+328,1,2,22,1,Brute Force
+3275,9,1,1,1,DoS
+660,34,2,0,1,Command Injection
+369,0,1,0,0,Normal
+2748,4,3,0,1,DoS
+784,5,2,0,1,Directory Traversal
+748,4,8,0,1,CSRF
+450,1,1,1,0,Normal
+871,19,5,3,1,Command Injection
+1441,20,4,1,1,Command Injection
+654,2,2,0,0,Normal
+516,6,4,0,1,CSRF
+680,14,2,3,1,SQL Injection
+621,0,2,0,0,Normal
+1599,17,6,1,1,SQL Injection
+1187,14,5,2,1,SQL Injection
+3442,8,2,1,1,DoS
+359,2,2,25,1,Brute Force
+152,0,3,1,0,Normal
+579,3,3,1,0,Normal
+685,4,2,1,0,Normal
+672,4,5,0,1,CSRF
+1343,5,3,0,1,Directory Traversal
+394,5,2,14,1,Brute Force
+1234,19,4,2,1,Directory Traversal
+1274,16,4,0,1,Command Injection
+1557,16,4,1,1,SQL Injection
+473,14,3,1,1,Command Injection
+486,1,3,2,0,Normal
+1109,8,1,2,1,Directory Traversal
+142,2,1,0,0,Normal
+295,5,1,2,0,Normal
+349,0,3,1,0,Normal
+544,2,7,0,1,CSRF
+1831,44,3,0,1,XSS
+1275,15,2,1,1,Directory Traversal
+736,1,3,2,0,Normal
+1958,21,4,1,1,XSS
+106,2,2,0,0,Normal
+4796,1,3,0,1,DoS
+700,4,1,2,0,Normal
+892,8,1,1,1,Directory Traversal
+295,3,2,1,0,Normal
+543,19,5,2,1,SQL Injection
+237,38,5,1,1,SQL Injection
+355,4,2,0,0,Normal
+232,0,3,2,0,Normal
+307,3,3,1,1,CSRF
+1127,9,1,1,1,DoS
+105,2,1,2,0,Normal
+414,4,3,2,0,Normal
+340,5,6,1,1,CSRF
+287,1,3,2,0,Normal
+583,0,3,1,0,Normal
+1634,29,6,2,1,XSS
+734,3,3,0,0,Normal
+3212,4,2,1,1,DoS
+650,3,1,2,0,Normal
+345,35,5,2,1,Command Injection
+1318,42,7,1,1,XSS
+1083,14,6,1,1,SQL Injection
+333,1,1,0,0,Normal
+401,26,8,0,1,XSS
+350,1,2,22,1,Brute Force
+910,29,6,0,1,SQL Injection
+1249,35,2,2,1,SQL Injection
+2415,23,7,1,1,XSS
+164,3,3,2,0,Normal
+755,12,4,3,1,Command Injection
+3956,9,2,1,1,DoS
+445,33,3,0,1,Command Injection
+477,14,4,1,1,Directory Traversal
+1612,19,8,1,1,XSS
+1651,13,3,1,1,SQL Injection
+714,16,2,2,1,Command Injection
+449,17,1,2,1,Directory Traversal
+409,3,1,2,0,Normal
+163,4,3,1,1,CSRF
+672,1,3,1,0,Normal
+1241,17,4,3,1,Command Injection
+373,3,8,1,1,CSRF
+228,4,2,1,0,Normal
+372,3,3,0,0,Normal
+1247,19,5,2,1,SQL Injection
+245,2,1,2,0,Normal
+4905,8,1,0,1,DoS
+1418,6,1,1,1,Directory Traversal
+1054,26,5,1,1,SQL Injection
+4815,10,1,0,1,DoS
+633,0,3,0,0,Normal
+1675,2,2,1,1,DoS
+1958,8,2,1,1,DoS
+1253,29,6,3,1,SQL Injection
+1874,18,7,2,1,XSS
+191,5,2,0,0,Normal
+589,5,3,2,0,Normal
+1607,28,3,2,1,Command Injection
+338,0,2,16,1,Brute Force
+2646,9,2,1,1,DoS
+1298,15,3,0,1,Command Injection
+1761,32,5,2,1,Command Injection
+713,8,2,0,1,Directory Traversal
+1355,25,5,0,1,XSS
+479,4,3,1,0,Normal
+642,2,2,0,0,Normal
+1217,20,5,3,1,SQL Injection
+932,13,3,0,1,Directory Traversal
+427,5,1,1,0,Normal
+959,2,3,1,1,CSRF
+188,2,1,1,0,Normal
+568,13,3,0,1,Directory Traversal
+780,4,2,0,0,Normal
+591,5,2,2,0,Normal
+1473,15,3,2,1,SQL Injection
+1485,20,4,3,1,Command Injection
+359,2,2,1,0,Normal
+1664,10,2,3,1,Command Injection
+2620,3,3,1,1,DoS
+226,0,1,21,1,Brute Force
+1840,0,1,0,1,DoS
+944,25,4,1,1,SQL Injection
+893,26,5,3,1,Command Injection
+915,8,8,1,1,CSRF
+175,3,3,0,0,Normal
+488,10,3,0,1,Directory Traversal
+679,45,8,2,1,XSS
+4827,2,1,0,1,DoS
+881,5,4,1,1,CSRF
+315,3,2,2,0,Normal
+272,3,2,2,0,Normal
+170,0,2,14,1,Brute Force
+488,4,2,18,1,Brute Force
+4318,7,1,1,1,DoS
+424,2,3,0,0,Normal
+784,3,5,0,1,CSRF
+1432,19,1,0,1,Directory Traversal
+276,4,2,0,0,Normal
+2086,25,3,1,1,XSS
+576,1,3,0,0,Normal
+276,5,1,19,1,Brute Force
+397,1,1,1,0,Normal
+240,9,8,0,1,CSRF
+1042,24,2,0,1,SQL Injection
+767,0,2,2,0,Normal
+660,6,4,0,1,Directory Traversal
+650,0,3,0,0,Normal
+457,0,2,13,1,Brute Force
+391,7,5,1,1,CSRF
+2017,18,2,2,1,XSS
+334,33,4,0,1,SQL Injection
+576,15,4,1,1,Command Injection
+777,3,3,1,0,Normal
+564,13,1,2,1,Directory Traversal
+330,1,1,20,1,Brute Force
+498,4,8,0,1,CSRF
+1782,20,3,3,1,Command Injection
+2221,16,2,1,1,XSS
+403,0,1,15,1,Brute Force
+3428,4,2,1,1,DoS
+776,3,1,0,0,Normal
+887,33,4,0,1,XSS
+294,2,1,18,1,Brute Force
+1080,28,4,1,1,XSS
+1337,9,2,2,1,Directory Traversal
+668,2,3,2,0,Normal
+2453,20,5,0,1,XSS
+1256,16,4,2,1,Directory Traversal
+708,34,6,3,1,SQL Injection
+658,0,2,1,0,Normal
+639,19,1,1,1,Directory Traversal
+243,4,1,0,0,Normal
+648,9,8,1,1,CSRF
+612,4,3,0,0,Normal
+456,27,2,1,1,Command Injection
+805,31,5,1,1,Command Injection
+2214,25,8,2,1,XSS
+585,20,3,3,1,Command Injection
+968,45,5,0,1,XSS
+548,31,5,3,1,SQL Injection
+568,24,4,0,1,XSS
+728,32,3,2,1,SQL Injection
+736,4,1,0,0,Normal
+398,2,6,0,1,CSRF
+3229,2,2,0,1,DoS
+151,17,4,1,1,Directory Traversal
+3279,0,3,0,1,DoS
+497,4,2,22,1,Brute Force
+130,2,3,2,0,Normal
+503,2,3,1,0,Normal
+1564,8,3,1,1,DoS
+1482,27,5,1,1,Command Injection
+1419,28,3,0,1,XSS
+1949,39,5,0,1,SQL Injection
+490,5,1,0,0,Normal
+270,4,3,2,0,Normal
+673,2,8,0,1,CSRF
+753,5,2,1,0,Normal
+647,16,3,0,1,Directory Traversal
+1868,28,5,3,1,SQL Injection
+2772,6,2,0,1,DoS
+1864,6,3,0,1,DoS
+499,2,2,2,0,Normal
+978,8,5,1,1,CSRF
+2318,10,2,1,1,DoS
+699,0,3,2,0,Normal
+314,35,4,1,1,SQL Injection
+208,2,1,25,1,Brute Force
+736,16,3,1,1,Directory Traversal
+237,1,1,20,1,Brute Force
+888,17,1,1,1,Directory Traversal
+519,45,6,0,1,XSS
+226,0,2,15,1,Brute Force
+543,4,2,0,0,Normal
+747,5,2,2,0,Normal
+1008,3,2,0,1,DoS
+1922,28,4,1,1,SQL Injection
+440,5,3,0,0,Normal
+828,3,4,1,1,CSRF
+196,5,2,19,1,Brute Force
+121,3,1,2,0,Normal
+290,3,2,23,1,Brute Force
+915,6,2,1,1,Directory Traversal
+157,4,2,19,1,Brute Force
+709,1,3,2,0,Normal
+774,4,2,2,0,Normal
+1477,22,4,3,1,Command Injection
+1311,11,4,0,1,Directory Traversal
+594,7,3,1,1,CSRF
+123,3,1,18,1,Brute Force
+1795,24,5,1,1,Command Injection
+319,2,2,2,0,Normal
+164,5,1,2,0,Normal
+1672,20,4,2,1,Command Injection
+389,5,1,0,0,Normal
+2770,4,2,1,1,DoS
+459,31,3,2,1,Command Injection
+939,3,8,1,1,CSRF
+1117,13,4,1,1,Directory Traversal
+1858,12,6,3,1,SQL Injection
+1392,45,2,1,1,XSS
+1448,35,5,2,1,XSS
+600,1,3,2,0,Normal
+349,4,2,2,0,Normal
+435,0,1,2,0,Normal
+1691,41,8,2,1,XSS
+816,10,3,0,1,CSRF
+683,5,1,2,0,Normal
+1815,3,1,0,1,DoS
+1262,12,2,0,1,Directory Traversal
+3025,7,2,1,1,DoS
+185,2,3,1,0,Normal
+2731,1,2,0,1,DoS
+466,4,2,2,0,Normal
+723,16,3,2,1,Command Injection
+975,35,2,0,1,Command Injection
+866,2,4,1,1,CSRF
+244,2,3,2,0,Normal
+1408,8,3,2,1,Directory Traversal
+1318,15,3,0,1,Directory Traversal
+355,2,8,1,1,CSRF
+109,1,1,0,0,Normal
+626,5,1,1,0,Normal
+1453,6,1,2,1,Directory Traversal
+1011,6,2,0,1,Directory Traversal
+600,29,6,0,1,SQL Injection
+1438,10,5,1,1,Command Injection
+435,27,4,3,1,Command Injection
+888,6,5,1,1,CSRF
+492,0,1,16,1,Brute Force
+222,19,4,0,1,Directory Traversal
+1056,16,4,3,1,Command Injection
+323,1,1,1,0,Normal
+816,32,5,0,1,SQL Injection
+1499,30,5,1,1,SQL Injection
+397,27,8,0,1,XSS
+609,38,2,0,1,SQL Injection
+448,5,3,1,0,Normal
+1682,33,3,0,1,XSS
+2384,0,3,1,1,DoS
+2999,10,3,1,1,DoS
+430,3,2,0,0,Normal
+1653,14,4,2,1,Command Injection
+1433,4,3,0,1,DoS
+978,29,3,3,1,Command Injection
+283,4,1,1,0,Normal
+479,20,4,0,1,Directory Traversal
+1652,26,5,2,1,Command Injection
+3591,2,3,0,1,DoS
+1517,25,5,1,1,Command Injection
+300,8,1,1,1,Directory Traversal
+152,5,2,17,1,Brute Force
+489,26,5,0,1,Command Injection
+1817,13,5,2,1,SQL Injection
+441,0,2,25,1,Brute Force
+203,2,2,0,0,Normal
+640,2,3,2,0,Normal
+464,10,4,0,1,CSRF
+694,10,3,2,1,SQL Injection
+597,1,2,1,0,Normal
+1031,22,5,3,1,Command Injection
+262,6,6,0,1,CSRF
+3934,6,2,1,1,DoS
+420,6,2,0,1,Directory Traversal
+2450,10,2,0,1,DoS
+135,2,2,18,1,Brute Force
+473,1,1,0,0,Normal
+1247,16,4,2,1,SQL Injection
+105,1,1,2,0,Normal
+1398,11,4,2,1,Command Injection
+1076,19,5,3,1,Command Injection
+1213,12,4,0,1,Command Injection
+1079,15,4,0,1,Command Injection
+341,3,2,14,1,Brute Force
+1096,20,4,1,1,XSS
+908,7,6,0,1,CSRF
+731,2,4,1,1,CSRF
+687,5,2,0,0,Normal
+763,5,2,2,0,Normal
+524,4,1,1,0,Normal
+132,5,1,0,0,Normal
+549,6,8,1,1,CSRF
+488,20,3,2,1,SQL Injection
+2729,1,3,1,1,DoS
+674,3,2,0,0,Normal
+1110,19,4,1,1,Directory Traversal
+911,21,2,3,1,Command Injection
+1449,5,3,0,1,Directory Traversal
+242,0,2,2,0,Normal
+678,33,3,2,1,XSS
+156,5,1,10,1,Brute Force
+157,8,2,1,1,Directory Traversal
+154,16,3,2,1,Directory Traversal
+2299,1,2,1,1,DoS
+404,3,3,0,1,CSRF
+747,2,1,0,0,Normal
+434,3,3,1,0,Normal
+604,4,3,2,0,Normal
+349,3,2,2,0,Normal
+503,3,3,1,0,Normal
+838,15,3,3,1,Command Injection
+752,2,3,2,0,Normal
+568,1,1,0,0,Normal
+393,33,5,3,1,Command Injection
+545,1,2,1,0,Normal
+113,0,1,1,0,Normal
+1769,32,2,3,1,Command Injection
+204,5,1,15,1,Brute Force
+132,2,3,2,0,Normal
+1407,14,2,1,1,SQL Injection
+821,10,5,1,1,CSRF
+832,9,3,2,1,Directory Traversal
+178,9,5,1,1,CSRF
+114,5,3,2,0,Normal
+224,4,1,20,1,Brute Force
+115,0,1,11,1,Brute Force
+385,9,3,0,1,CSRF
+1787,37,4,3,1,SQL Injection
+716,4,3,2,0,Normal
+342,2,3,1,0,Normal
+746,1,2,1,0,Normal
+403,1,3,1,0,Normal
+996,35,4,2,1,Command Injection
+131,3,2,22,1,Brute Force
+289,2,2,0,0,Normal
+657,2,3,1,0,Normal
+1869,8,1,0,1,DoS
+1096,29,7,0,1,XSS
+312,3,2,2,0,Normal
+440,4,3,1,0,Normal
+1257,17,4,2,1,Command Injection
+428,4,1,18,1,Brute Force
+1247,4,2,1,1,DoS
+708,7,3,2,1,Directory Traversal
+110,2,2,19,1,Brute Force
+476,5,2,2,0,Normal
+1297,11,1,1,1,Directory Traversal
+277,5,1,1,0,Normal
+222,2,5,1,1,CSRF
+1048,21,5,0,1,Command Injection
+463,4,2,0,0,Normal
+175,18,2,0,1,Directory Traversal
+739,6,7,1,1,CSRF
+2852,2,1,0,1,DoS
+236,1,3,0,0,Normal
+649,1,2,1,0,Normal
+1315,16,2,2,1,Directory Traversal
+750,5,3,1,0,Normal
+2855,10,3,0,1,DoS
+735,19,3,2,1,Directory Traversal
+665,3,2,0,0,Normal
+206,7,5,0,1,CSRF
+1164,22,7,2,1,XSS
+676,1,3,1,0,Normal
+224,3,2,1,0,Normal
+1566,26,3,0,1,Command Injection
+542,28,4,0,1,Command Injection
+508,14,5,0,1,SQL Injection
+2445,32,2,0,1,XSS
+456,5,2,1,0,Normal
+634,5,6,1,1,CSRF
+136,5,1,1,0,Normal
+232,10,8,0,1,CSRF
+1771,26,2,2,1,SQL Injection
+695,27,4,2,1,SQL Injection
+374,0,1,1,0,Normal
+261,10,3,1,1,CSRF
+300,2,2,12,1,Brute Force
+1583,44,3,0,1,XSS
+389,0,2,10,1,Brute Force
+582,1,3,0,0,Normal
+607,1,3,0,0,Normal
+1742,24,2,3,1,Command Injection
+343,2,4,1,1,CSRF
+2034,1,2,0,1,DoS
+2747,1,3,0,1,DoS
+309,2,2,18,1,Brute Force
+173,5,3,0,1,CSRF
+779,4,6,0,1,CSRF
+324,12,1,2,1,Directory Traversal
+490,2,2,22,1,Brute Force
+261,0,2,0,0,Normal
+472,3,8,0,1,CSRF
+639,16,4,0,1,SQL Injection
+203,2,4,1,1,CSRF
+391,4,6,1,1,CSRF
+618,3,3,1,0,Normal
+1020,36,5,0,1,SQL Injection
+1047,14,3,1,1,Directory Traversal
+313,4,1,1,0,Normal
+471,9,8,0,1,CSRF
+152,3,2,15,1,Brute Force
+1398,19,5,0,1,SQL Injection
+444,5,3,2,0,Normal
+2033,40,7,0,1,XSS
+647,10,7,0,1,CSRF
+1290,13,2,1,1,Command Injection
+646,5,6,0,1,CSRF
+480,5,1,1,0,Normal
+4787,4,1,0,1,DoS
+577,2,2,2,0,Normal
+457,8,7,1,1,CSRF
+473,1,3,1,0,Normal
+1219,10,3,0,1,DoS
+783,10,4,2,1,Directory Traversal
+321,5,2,10,1,Brute Force
+3055,4,1,1,1,DoS
+680,1,1,0,0,Normal
+2185,3,2,0,1,DoS
+464,5,3,1,0,Normal
+330,15,4,0,1,Directory Traversal
+594,3,1,0,0,Normal
+966,28,2,1,1,Command Injection
+129,2,2,22,1,Brute Force
+1075,1,3,1,1,DoS
+199,4,2,2,0,Normal
+793,1,1,1,0,Normal
+443,11,4,2,1,Command Injection
+1682,12,4,1,1,SQL Injection
+233,0,3,1,0,Normal
+918,6,1,1,1,Directory Traversal
+135,3,2,1,0,Normal
+230,1,2,2,0,Normal
+596,0,3,2,0,Normal
+388,4,2,1,0,Normal
+1417,8,1,0,1,DoS
+1311,12,2,1,1,Directory Traversal
+1387,33,3,2,1,SQL Injection
+246,3,3,2,0,Normal
+755,37,3,3,1,SQL Injection
+764,0,3,1,0,Normal
+386,0,2,2,0,Normal
+1399,17,2,2,1,Directory Traversal
+1696,32,4,2,1,SQL Injection
+748,20,4,1,1,Command Injection
+473,1,1,15,1,Brute Force
+4703,8,2,1,1,DoS
+1485,0,1,1,1,DoS
+2900,10,3,0,1,DoS
+3761,8,3,0,1,DoS
+235,3,1,10,1,Brute Force
+676,2,6,1,1,CSRF
+439,5,1,1,0,Normal
+3491,8,3,1,1,DoS
+148,1,1,15,1,Brute Force
+445,19,3,1,1,Directory Traversal
+611,1,3,0,0,Normal
+282,1,1,1,0,Normal
+388,11,4,1,1,Directory Traversal
+650,3,2,1,0,Normal
+381,3,1,1,0,Normal
+4465,7,3,0,1,DoS
+725,3,1,0,0,Normal
+531,5,5,0,1,CSRF
+364,4,3,0,0,Normal
+709,12,1,2,1,Directory Traversal
+227,6,3,1,1,Directory Traversal
+686,0,2,2,0,Normal
+338,3,2,22,1,Brute Force
+1406,14,1,2,1,Directory Traversal
+358,4,2,23,1,Brute Force
+1012,40,5,1,1,XSS
+1652,29,7,0,1,XSS
+1578,26,3,1,1,Command Injection
+682,4,1,0,0,Normal
+1641,32,5,1,1,Command Injection
+408,4,3,0,0,Normal
+147,0,2,2,0,Normal
+380,23,5,1,1,Command Injection
+523,4,1,2,0,Normal
+425,10,2,2,1,Directory Traversal
+1654,34,2,3,1,Command Injection
+357,2,1,19,1,Brute Force
+440,4,1,2,0,Normal
+1877,12,6,0,1,SQL Injection
+612,21,5,2,1,Command Injection
+1610,23,3,1,1,XSS
+1755,34,2,2,1,SQL Injection
+392,42,4,1,1,XSS
+2056,40,3,0,1,XSS
+463,2,2,2,0,Normal
+1113,11,3,2,1,Directory Traversal
+402,3,3,0,0,Normal
+361,0,2,1,0,Normal
+1294,16,8,1,1,XSS
+1158,13,2,2,1,Command Injection
+865,32,2,2,1,SQL Injection
+560,4,1,2,0,Normal
+770,2,1,1,0,Normal
+397,5,1,10,1,Brute Force
+770,2,1,2,0,Normal
+1016,18,3,3,1,SQL Injection
+654,14,5,0,1,SQL Injection
+376,3,2,0,0,Normal
+106,1,1,18,1,Brute Force
+406,0,3,2,0,Normal
+232,5,2,11,1,Brute Force
+2602,4,2,1,1,DoS
+1165,17,2,0,1,XSS
+128,0,2,2,0,Normal
+1362,30,2,3,1,Command Injection
+335,7,3,2,1,Directory Traversal
+1013,7,4,0,1,Directory Traversal
+1137,13,3,0,1,Directory Traversal
+488,5,2,1,0,Normal
+600,3,3,2,0,Normal
+509,15,5,2,1,SQL Injection
+736,24,3,3,1,Command Injection
+1677,33,2,0,1,XSS
+666,23,3,3,1,Command Injection
+689,3,3,0,0,Normal
+542,18,2,1,1,XSS
+4046,3,3,0,1,DoS
+4812,6,3,1,1,DoS
+142,3,1,0,0,Normal
+299,0,3,2,0,Normal
+644,15,3,2,1,XSS
+643,28,4,0,1,XSS
+200,3,1,1,0,Normal
+1226,12,3,1,1,Directory Traversal
+894,36,2,2,1,SQL Injection
+283,23,3,3,1,SQL Injection
+784,10,4,0,1,SQL Injection
+1932,0,1,0,1,DoS
+1277,15,4,2,1,XSS
+686,4,1,1,0,Normal
+691,24,4,1,1,Command Injection
+296,4,3,2,0,Normal
+187,2,2,12,1,Brute Force
+781,0,3,2,0,Normal
+638,10,3,1,1,Directory Traversal
+209,0,2,0,0,Normal
+1408,18,5,1,1,SQL Injection
+1923,34,2,0,1,SQL Injection
+1058,39,3,3,1,SQL Injection
+3131,4,1,0,1,DoS
+1216,11,3,3,1,Command Injection
+939,37,6,3,1,SQL Injection
+2391,5,3,0,1,DoS
+1665,43,8,0,1,XSS
+192,5,3,1,0,Normal
+697,11,5,3,1,Command Injection
+554,26,8,1,1,XSS
+511,0,2,2,0,Normal
+1875,2,3,0,1,DoS
+238,2,1,19,1,Brute Force
+823,6,8,0,1,CSRF
+1134,24,4,1,1,Command Injection
+340,5,1,1,0,Normal
+591,11,5,3,1,SQL Injection
+854,33,3,1,1,SQL Injection
+1434,8,2,1,1,Directory Traversal
+836,9,3,0,1,CSRF
+121,1,2,20,1,Brute Force
+4776,9,3,0,1,DoS
+501,3,3,2,0,Normal
+968,12,2,2,1,Directory Traversal
+609,1,1,1,0,Normal
+1186,15,5,1,1,Command Injection
+252,9,6,1,1,CSRF
+1305,34,4,3,1,Command Injection
+697,0,3,2,0,Normal
+531,5,7,0,1,CSRF
+752,5,6,1,1,CSRF
+1028,24,6,1,1,XSS
+698,2,3,0,0,Normal
+471,5,2,18,1,Brute Force
+1224,15,6,1,1,SQL Injection
+711,10,2,2,1,Directory Traversal
+433,3,8,0,1,CSRF
+613,4,3,0,0,Normal
+514,1,1,0,0,Normal
+272,0,2,12,1,Brute Force
+2943,10,1,1,1,DoS
+427,2,1,21,1,Brute Force
+932,37,2,0,1,SQL Injection
+339,3,2,2,0,Normal
+756,17,4,2,1,Command Injection
+871,28,4,1,1,SQL Injection
+1022,11,3,1,1,Directory Traversal
+184,1,2,11,1,Brute Force
+533,4,1,2,0,Normal
+259,2,3,2,0,Normal
+472,4,2,2,0,Normal
+735,1,1,1,0,Normal
+224,18,3,0,1,Directory Traversal
+1495,35,6,1,1,XSS
+356,3,3,1,0,Normal
+735,3,1,2,0,Normal
+870,33,3,0,1,XSS
+378,16,8,0,1,XSS
+2082,5,1,1,1,DoS
+325,0,3,1,0,Normal
+1243,10,3,2,1,Directory Traversal
+229,1,2,15,1,Brute Force
+183,4,1,2,0,Normal
+158,5,4,1,1,CSRF
+1307,39,8,0,1,XSS
+261,33,6,1,1,SQL Injection
+634,26,2,1,1,SQL Injection
+778,33,5,1,1,XSS
+881,18,4,0,1,Directory Traversal
+4923,0,2,0,1,DoS
+568,1,3,0,0,Normal
+161,4,2,16,1,Brute Force
+466,15,5,0,1,XSS
+1793,32,4,2,1,XSS
+3584,1,2,1,1,DoS
+1431,13,4,0,1,Directory Traversal
+834,10,5,0,1,CSRF
+192,4,1,1,0,Normal
+181,0,2,1,0,Normal
+428,3,3,2,0,Normal
+411,0,2,11,1,Brute Force
+1841,37,4,0,1,SQL Injection
+1506,30,2,1,1,Command Injection
+385,2,3,2,0,Normal
+957,36,2,1,1,SQL Injection
+816,12,3,3,1,Command Injection
+437,0,3,1,0,Normal
+311,2,2,0,0,Normal
+2214,39,4,1,1,XSS
+2392,7,2,1,1,DoS
+1567,31,4,2,1,Command Injection
+804,18,1,1,1,Directory Traversal
+4578,5,1,1,1,DoS
+608,4,1,1,0,Normal
+1155,5,3,2,1,Directory Traversal
+292,2,1,2,0,Normal
+347,4,1,24,1,Brute Force
+214,5,2,23,1,Brute Force
+1546,23,3,0,1,Command Injection
+631,1,3,2,0,Normal
+481,8,7,0,1,CSRF
+250,5,3,0,0,Normal
+954,29,3,1,1,SQL Injection
+1013,5,3,0,1,Directory Traversal
+2538,4,2,1,1,DoS
+549,1,1,2,0,Normal
+475,1,2,2,0,Normal
+531,4,1,0,0,Normal
+352,4,2,11,1,Brute Force
+1223,13,4,2,1,Directory Traversal
+232,4,1,0,0,Normal
+1348,10,2,2,1,Directory Traversal
+168,2,2,2,0,Normal
+157,4,2,0,0,Normal
+473,3,2,1,0,Normal
+1940,3,3,0,1,DoS
+400,4,3,2,0,Normal
+439,0,1,0,0,Normal
+411,3,2,10,1,Brute Force
+782,2,4,1,1,CSRF
+702,2,1,2,0,Normal
+720,0,2,0,0,Normal
+360,13,3,2,1,Directory Traversal
+669,2,1,0,0,Normal
+651,0,3,1,0,Normal
+979,12,4,1,1,Directory Traversal
+732,2,3,2,0,Normal
+781,7,6,1,1,CSRF
+568,6,8,0,1,CSRF
+754,28,4,3,1,SQL Injection
+710,5,2,1,0,Normal
+403,3,4,1,1,CSRF
+323,3,3,0,0,Normal
+1118,20,4,1,1,SQL Injection
+796,35,3,0,1,XSS
+282,37,4,2,1,SQL Injection
+1514,23,3,3,1,Command Injection
+833,6,3,1,1,Directory Traversal
+4095,10,3,0,1,DoS
+582,9,7,1,1,CSRF
+789,4,2,2,0,Normal
+1188,18,4,1,1,Command Injection
+567,5,1,1,0,Normal
+2347,45,5,1,1,XSS
+686,10,1,0,1,Directory Traversal
+1286,20,4,0,1,Directory Traversal
+319,7,5,0,1,CSRF
+3722,3,1,0,1,DoS
+1398,14,3,1,1,Directory Traversal
+940,39,6,1,1,XSS
+1045,17,4,0,1,Command Injection
+628,3,3,1,0,Normal
+478,1,3,1,0,Normal
+2305,45,7,1,1,XSS
+1287,19,3,2,1,Directory Traversal
+896,22,3,0,1,Command Injection
+249,2,2,0,0,Normal
+1761,40,8,2,1,XSS
+1733,25,5,1,1,Command Injection
+1291,6,1,0,1,Directory Traversal
+226,4,3,2,0,Normal
+884,31,5,1,1,XSS
+189,2,1,12,1,Brute Force
+509,0,1,1,0,Normal
+111,4,4,0,1,CSRF
+136,1,1,2,0,Normal
+939,9,3,1,1,Directory Traversal
+800,20,4,0,1,XSS
+543,15,1,1,1,Directory Traversal
+322,1,2,0,0,Normal
+4415,1,2,0,1,DoS
+434,15,4,1,1,SQL Injection
+288,1,2,2,0,Normal
+1637,23,3,0,1,SQL Injection
+1088,45,3,0,1,XSS
+1836,36,6,0,1,SQL Injection
+3565,10,3,1,1,DoS
+3000,4,3,1,1,DoS
+403,44,2,0,1,XSS
+4569,3,2,0,1,DoS
+505,3,7,0,1,CSRF
+210,4,2,2,0,Normal
+567,14,4,1,1,Directory Traversal
+2298,37,6,2,1,XSS
+382,1,2,1,0,Normal
+444,8,5,0,1,CSRF
+385,7,2,1,1,Directory Traversal
+1242,42,3,1,1,XSS
+1513,18,2,1,1,Command Injection
+361,7,7,1,1,CSRF
+1646,38,5,2,1,SQL Injection
+147,2,1,2,0,Normal
+3473,8,3,1,1,DoS
+568,8,5,0,1,CSRF
+247,0,2,1,0,Normal
+356,6,7,1,1,CSRF
+190,5,1,13,1,Brute Force
+656,3,3,1,0,Normal
+232,1,1,22,1,Brute Force
+182,0,1,1,0,Normal
+403,25,5,2,1,Command Injection
+643,12,2,3,1,SQL Injection
+1101,19,4,1,1,SQL Injection
+908,4,3,0,1,CSRF
+417,3,2,15,1,Brute Force
+500,4,3,1,0,Normal
+123,4,3,1,0,Normal
+1176,27,4,1,1,XSS
+672,3,3,1,0,Normal
+323,2,3,1,0,Normal
+1070,36,6,2,1,XSS
+1026,27,2,1,1,SQL Injection
+116,4,2,12,1,Brute Force
+575,4,3,0,0,Normal
+619,2,2,0,0,Normal
+1057,24,3,0,1,SQL Injection
+347,1,3,1,0,Normal
+141,1,2,20,1,Brute Force
+120,1,3,0,0,Normal
+403,5,2,1,0,Normal
+307,2,1,1,0,Normal
+427,9,4,2,1,Directory Traversal
+411,2,3,2,0,Normal
+113,2,1,1,0,Normal
+1276,20,4,1,1,Directory Traversal
+1251,32,8,0,1,XSS
+1810,28,6,1,1,SQL Injection
+1436,18,4,2,1,Directory Traversal
+722,13,2,2,1,Directory Traversal
+115,9,3,0,1,CSRF
+2441,45,6,1,1,XSS
+598,6,4,0,1,CSRF
+4351,9,2,1,1,DoS
+1371,2,2,1,1,DoS
+1111,32,5,2,1,SQL Injection
+1953,17,3,2,1,SQL Injection
+980,2,6,0,1,CSRF
+285,5,1,2,0,Normal
+161,3,1,1,0,Normal
+481,25,5,0,1,SQL Injection
+221,0,3,0,0,Normal
+565,31,4,3,1,SQL Injection
+139,5,3,2,0,Normal
+756,22,4,2,1,SQL Injection
+633,4,1,2,0,Normal
+1897,28,2,0,1,SQL Injection
+546,4,2,2,0,Normal
+248,36,5,1,1,SQL Injection
+609,11,5,1,1,SQL Injection
+542,13,3,1,1,Directory Traversal
+233,2,3,2,0,Normal
+1952,4,3,0,1,DoS
+1544,17,4,3,1,SQL Injection
+1293,25,2,2,1,XSS
+3793,1,1,1,1,DoS
+447,11,3,1,1,Command Injection
+3323,2,1,0,1,DoS
+424,4,1,0,0,Normal
+237,5,2,23,1,Brute Force
+4944,6,3,1,1,DoS
+1446,22,6,2,1,XSS
+768,4,2,2,0,Normal
+938,2,6,1,1,CSRF
+594,5,5,0,1,CSRF
+1186,23,2,0,1,SQL Injection
+1336,32,5,1,1,SQL Injection
+283,5,3,0,0,Normal
+458,2,1,1,0,Normal
+4963,1,2,0,1,DoS
+1317,10,1,2,1,Directory Traversal
+712,19,2,3,1,Command Injection
+1079,34,2,1,1,Command Injection
+978,8,3,1,1,CSRF
+1240,14,3,1,1,Directory Traversal
+244,2,2,13,1,Brute Force
+864,15,2,2,1,Command Injection
+973,10,4,0,1,Directory Traversal
+1189,13,1,2,1,Directory Traversal
+1482,12,1,0,1,Directory Traversal
+1311,27,5,0,1,Command Injection
+685,26,2,3,1,Command Injection
+266,2,2,16,1,Brute Force
+453,5,3,0,0,Normal
+1949,40,4,2,1,XSS
+697,1,1,0,0,Normal
+640,31,4,2,1,Command Injection
+565,2,3,0,0,Normal
+309,3,2,16,1,Brute Force
+514,1,1,0,0,Normal
+1723,10,2,1,1,DoS
+316,2,1,0,0,Normal
+660,2,4,0,1,CSRF
+280,5,3,1,0,Normal
+528,3,3,1,0,Normal
+726,17,5,0,1,SQL Injection
+923,7,5,0,1,CSRF
+296,2,1,24,1,Brute Force
+287,0,1,14,1,Brute Force
+271,2,3,0,0,Normal
+421,4,2,2,0,Normal
+419,1,2,20,1,Brute Force
+728,12,5,1,1,SQL Injection
+233,1,3,2,0,Normal
+793,3,1,1,0,Normal
+175,3,1,0,0,Normal
+204,5,1,12,1,Brute Force
+1248,31,2,2,1,SQL Injection
+4650,1,3,0,1,DoS
+216,3,2,1,0,Normal
+408,5,1,25,1,Brute Force
+169,5,3,2,0,Normal
+599,4,6,0,1,CSRF
+353,0,1,18,1,Brute Force
+102,5,1,2,0,Normal
+1913,31,3,3,1,SQL Injection
+1899,36,6,1,1,SQL Injection
+1694,13,5,2,1,SQL Injection
+344,1,1,2,0,Normal
+573,21,5,1,1,XSS
+255,3,2,1,0,Normal
+665,13,1,0,1,Directory Traversal
+489,1,2,1,0,Normal
+932,12,6,0,1,SQL Injection
+1585,21,5,2,1,Command Injection
+445,3,1,24,1,Brute Force
+460,5,2,2,0,Normal
+2430,5,3,1,1,DoS
+202,5,2,0,0,Normal
+527,9,1,0,1,Directory Traversal
+156,0,2,10,1,Brute Force
+3596,6,2,0,1,DoS
+263,7,8,1,1,CSRF
+2436,8,1,1,1,DoS
+1316,20,2,0,1,Command Injection
+3740,0,3,1,1,DoS
+404,5,2,2,0,Normal
+455,8,8,1,1,CSRF
+560,15,2,0,1,Directory Traversal
+567,0,1,0,0,Normal
+292,3,5,0,1,CSRF
+4786,1,3,1,1,DoS
+289,3,2,1,0,Normal
+685,3,1,2,0,Normal
+587,2,2,2,0,Normal
+4052,1,2,1,1,DoS
+146,7,7,1,1,CSRF
+2009,35,4,1,1,XSS
+685,5,1,1,0,Normal
+476,3,1,0,0,Normal
+2251,16,7,1,1,XSS
+285,3,3,1,0,Normal
+835,37,3,0,1,SQL Injection
+110,2,1,19,1,Brute Force
+657,0,1,1,0,Normal
+644,2,6,1,1,CSRF
+169,5,5,0,1,CSRF
+138,2,2,19,1,Brute Force
+234,3,2,11,1,Brute Force
+3697,6,2,1,1,DoS
+1270,29,4,0,1,Command Injection
+553,3,3,0,0,Normal
+418,3,2,1,0,Normal
+4503,1,1,1,1,DoS
+214,4,2,1,0,Normal
+581,5,3,0,0,Normal
+173,2,2,0,0,Normal
+979,4,7,0,1,CSRF
+692,20,6,2,1,XSS
+1376,30,2,2,1,XSS
+820,34,4,2,1,Command Injection
+320,3,1,12,1,Brute Force
+776,6,2,2,1,Directory Traversal
+590,7,3,0,1,CSRF
+1482,19,4,2,1,Directory Traversal
+310,5,2,20,1,Brute Force
+1753,12,3,0,1,SQL Injection
+404,4,1,1,0,Normal
+4253,6,3,1,1,DoS
+246,5,2,11,1,Brute Force
+347,0,1,0,0,Normal
+393,2,2,1,0,Normal
+1467,21,2,0,1,SQL Injection
+132,1,3,2,0,Normal
+263,0,1,23,1,Brute Force
+363,5,2,1,0,Normal
+2122,36,3,2,1,XSS
+870,14,1,2,1,Directory Traversal
+1201,26,3,1,1,SQL Injection
+156,13,3,1,1,Directory Traversal
+117,1,1,14,1,Brute Force
+1010,39,6,3,1,SQL Injection
+517,2,1,1,0,Normal
+484,1,2,1,0,Normal
+580,0,3,1,0,Normal
+794,13,5,2,1,SQL Injection
+451,3,1,15,1,Brute Force
+166,5,1,1,0,Normal
+1332,24,5,2,1,Command Injection
+165,4,3,2,0,Normal
+170,2,1,11,1,Brute Force
+1244,20,4,3,1,SQL Injection
+1795,16,3,2,1,SQL Injection
+233,4,1,2,0,Normal
+302,8,8,1,1,CSRF
+2496,17,2,0,1,XSS
+420,9,6,0,1,CSRF
+1985,25,5,2,1,XSS
+165,5,2,2,0,Normal
+969,18,3,1,1,SQL Injection
+1589,8,3,1,1,DoS
+132,2,3,0,0,Normal
+1038,20,7,1,1,XSS
+368,1,3,0,0,Normal
+107,1,1,0,0,Normal
+1424,20,4,1,1,SQL Injection
+4469,6,3,0,1,DoS
+463,3,1,19,1,Brute Force
+320,5,1,0,0,Normal
+1283,40,3,0,1,SQL Injection
+1136,16,3,1,1,Directory Traversal
+950,13,3,2,1,Directory Traversal
+1149,5,4,1,1,Directory Traversal
+181,2,2,2,0,Normal
+436,5,2,20,1,Brute Force
+1100,15,6,2,1,XSS
+206,0,3,0,0,Normal
+1730,19,3,2,1,XSS
+508,1,1,1,0,Normal
+1096,20,2,0,1,Command Injection
+164,12,1,1,1,Directory Traversal
+660,2,7,0,1,CSRF
+1468,30,3,0,1,Command Injection
+522,27,5,1,1,Command Injection
+2551,7,2,1,1,DoS
+1360,25,6,0,1,SQL Injection
+1876,38,4,1,1,XSS
+301,8,2,0,1,Directory Traversal
+1441,28,2,3,1,Command Injection
+293,2,1,1,0,Normal
+1433,5,1,1,1,DoS
+1747,35,4,0,1,SQL Injection
+1346,15,2,1,1,Directory Traversal
+1261,32,4,2,1,SQL Injection
+1393,26,5,1,1,Command Injection
+1357,18,1,0,1,Directory Traversal
+488,10,3,0,1,CSRF
+615,2,2,2,0,Normal
+231,5,1,2,0,Normal
+743,1,2,2,0,Normal
+709,0,2,2,0,Normal
+751,1,1,1,0,Normal
+647,28,2,3,1,Command Injection
+952,8,3,1,1,CSRF
+1626,19,2,2,1,Command Injection
+428,1,2,13,1,Brute Force
+676,31,5,0,1,SQL Injection
+596,5,1,0,0,Normal
+565,2,3,0,0,Normal
+930,10,5,1,1,CSRF
+696,24,3,3,1,Command Injection
+155,3,1,1,0,Normal
+212,1,2,13,1,Brute Force
+1514,19,4,0,1,SQL Injection
+642,0,2,1,0,Normal
+548,4,2,0,0,Normal
+1005,5,1,0,1,DoS
+499,3,3,1,0,Normal
+579,19,5,2,1,SQL Injection
+387,8,5,1,1,CSRF
+1238,6,2,0,1,DoS
+1771,42,3,0,1,XSS
+289,24,6,2,1,SQL Injection
+973,10,5,1,1,CSRF
+516,5,2,0,0,Normal
+181,3,3,2,0,Normal
+802,16,2,0,1,SQL Injection
+1529,33,6,3,1,SQL Injection
+775,4,1,1,0,Normal
+900,2,7,0,1,CSRF
+296,4,2,0,0,Normal
+378,2,3,0,0,Normal
+212,5,2,2,0,Normal
+3713,2,1,0,1,DoS
+505,3,1,1,0,Normal
+1290,33,8,1,1,XSS
+765,15,3,0,1,Directory Traversal
+741,5,8,1,1,CSRF
+644,10,6,1,1,CSRF
+510,9,2,0,1,Directory Traversal
+2602,8,2,0,1,DoS
+429,4,1,25,1,Brute Force
+829,14,2,2,1,SQL Injection
+3331,1,3,0,1,DoS
+889,15,3,2,1,Directory Traversal
+767,4,1,2,0,Normal
+487,4,3,0,0,Normal
+1039,15,3,2,1,Directory Traversal
+395,5,2,0,0,Normal
+781,7,7,0,1,CSRF
+928,22,3,0,1,XSS
+629,13,4,2,1,Directory Traversal
+778,0,3,2,0,Normal
+428,21,7,1,1,XSS
+754,0,2,0,0,Normal
+1417,11,5,2,1,SQL Injection
+495,17,8,1,1,XSS
+636,0,2,2,0,Normal
+136,0,1,0,0,Normal
+1139,7,1,0,1,DoS
+1544,15,8,2,1,XSS
+1796,21,2,1,1,Command Injection
+413,3,1,24,1,Brute Force
+748,5,1,0,0,Normal
+646,4,2,1,0,Normal
+219,19,3,0,1,SQL Injection
+1224,28,5,2,1,SQL Injection
+2352,5,2,1,1,DoS
+457,2,2,13,1,Brute Force
+426,28,2,1,1,Command Injection
+460,0,2,16,1,Brute Force
+137,4,2,2,0,Normal
+882,20,4,1,1,Command Injection
+224,4,7,1,1,CSRF
+1481,33,6,3,1,SQL Injection
+1621,27,3,1,1,Command Injection
+3091,2,3,1,1,DoS
+939,9,8,0,1,CSRF
+582,3,3,0,0,Normal
+1477,13,2,2,1,Directory Traversal
+460,5,2,0,0,Normal
+327,1,1,1,0,Normal
+742,31,4,2,1,SQL Injection
+463,1,1,0,0,Normal
+2122,37,6,1,1,XSS
+1153,14,5,0,1,SQL Injection
+161,3,1,1,0,Normal
+1945,37,6,0,1,XSS
+1226,22,4,1,1,Command Injection
+493,7,7,0,1,CSRF
+1710,22,3,2,1,XSS
+1674,18,3,0,1,Command Injection
+213,6,6,0,1,CSRF
+1339,2,3,0,1,DoS
+3441,1,3,0,1,DoS
+145,5,2,12,1,Brute Force
+393,5,1,12,1,Brute Force
+580,10,4,1,1,Directory Traversal
+396,4,1,25,1,Brute Force
+730,17,6,0,1,SQL Injection
+444,0,1,0,0,Normal
+237,0,1,1,0,Normal
+1009,35,2,2,1,Command Injection
+1444,35,6,1,1,SQL Injection
+550,2,3,0,0,Normal
+2762,7,3,1,1,DoS
+266,1,2,2,0,Normal
+822,20,2,0,1,Command Injection
+363,33,4,2,1,SQL Injection
+316,0,2,1,0,Normal
+424,0,1,20,1,Brute Force
+868,10,3,0,1,CSRF
+356,25,4,0,1,SQL Injection
+363,4,1,2,0,Normal
+1769,28,8,1,1,XSS
+405,1,2,10,1,Brute Force
+2094,25,3,2,1,XSS
+1177,12,5,1,1,SQL Injection
+938,8,5,0,1,CSRF
+1224,8,1,2,1,Directory Traversal
+895,25,2,0,1,XSS
+630,0,3,1,0,Normal
+1398,14,1,1,1,Directory Traversal
+266,9,3,0,1,Directory Traversal
+665,4,3,0,0,Normal
+1380,19,2,1,1,Directory Traversal
+491,0,2,18,1,Brute Force
+509,4,3,2,0,Normal
+658,2,1,2,0,Normal
+201,4,1,1,0,Normal
+372,2,2,0,0,Normal
+362,4,1,24,1,Brute Force
+522,1,3,0,0,Normal
+538,4,2,1,0,Normal
+610,9,2,2,1,Directory Traversal
+464,5,2,21,1,Brute Force
+358,5,2,1,0,Normal
+721,13,3,2,1,Directory Traversal
+710,8,5,1,1,CSRF
+1394,11,4,3,1,Command Injection
+499,5,2,1,0,Normal
+344,2,1,1,0,Normal
+1512,27,4,3,1,SQL Injection
+631,14,3,1,1,Directory Traversal
+132,3,7,1,1,CSRF
+734,27,4,2,1,SQL Injection
+497,0,1,2,0,Normal
+820,4,5,0,1,CSRF
+370,6,1,1,1,Directory Traversal
+661,0,2,0,0,Normal
+770,1,3,1,0,Normal
+2251,2,2,1,1,DoS
+730,31,4,2,1,SQL Injection
+2314,18,5,1,1,XSS
+251,4,1,18,1,Brute Force
+1633,0,2,0,1,DoS
+186,3,2,0,0,Normal
+1473,13,4,1,1,Directory Traversal
+1339,29,3,2,1,Command Injection
+1049,14,4,2,1,Command Injection
+4141,0,2,0,1,DoS
+364,12,2,0,1,Command Injection
+418,3,5,1,1,CSRF
+309,4,1,10,1,Brute Force
+144,2,2,0,0,Normal
+1278,11,3,2,1,Directory Traversal
+361,5,3,1,0,Normal
+1935,2,3,0,1,DoS
+652,3,1,2,0,Normal
+1242,28,4,1,1,XSS
+3842,3,1,1,1,DoS
+913,25,6,0,1,SQL Injection
+908,38,3,2,1,XSS
+1870,24,5,0,1,SQL Injection
+2415,2,1,1,1,DoS
+193,4,3,2,0,Normal
+743,44,2,1,1,XSS
+478,1,2,1,0,Normal
+216,3,7,0,1,CSRF
+375,4,2,0,0,Normal
+757,1,3,1,0,Normal
+192,9,3,1,1,CSRF
+660,5,8,0,1,CSRF
+426,2,2,2,0,Normal
+1512,27,8,2,1,XSS
+274,20,4,1,1,Command Injection
+437,1,1,2,0,Normal
+1446,26,3,2,1,Command Injection
+165,2,3,0,0,Normal
+570,2,4,1,1,CSRF
+219,2,1,0,0,Normal
+621,2,2,2,0,Normal
+196,2,1,1,0,Normal
+1764,10,5,2,1,SQL Injection
+471,4,1,16,1,Brute Force
+349,1,3,1,0,Normal
+310,5,1,25,1,Brute Force
+699,37,5,2,1,XSS
+634,7,6,1,1,CSRF
+567,18,4,2,1,SQL Injection
+524,17,3,1,1,Directory Traversal
+697,3,1,0,0,Normal
+633,8,7,0,1,CSRF
+1839,4,2,1,1,DoS
+256,5,2,12,1,Brute Force
+517,19,2,0,1,XSS
+171,10,7,1,1,CSRF
+1006,21,3,3,1,Command Injection
+716,0,2,2,0,Normal
+2225,10,2,1,1,DoS
+707,0,2,0,0,Normal
+391,13,4,3,1,Command Injection
+1009,14,3,0,1,SQL Injection
+716,2,2,2,0,Normal
+1173,21,4,1,1,Command Injection
+4117,9,2,0,1,DoS
+2588,0,3,1,1,DoS
+409,0,3,1,0,Normal
+2470,35,3,0,1,XSS
+1395,29,2,0,1,SQL Injection
+2851,7,2,0,1,DoS
+2069,40,8,0,1,XSS
+355,28,3,3,1,Command Injection
+161,1,2,19,1,Brute Force
+1414,27,5,0,1,SQL Injection
+153,1,1,15,1,Brute Force
+2211,20,7,0,1,XSS
+800,16,4,0,1,Directory Traversal
+2274,9,3,1,1,DoS
+265,0,2,22,1,Brute Force
+1213,13,4,1,1,SQL Injection
+485,19,5,0,1,Command Injection
+1727,7,3,0,1,DoS
+1968,0,3,0,1,DoS
+473,10,8,0,1,CSRF
+796,25,2,3,1,SQL Injection
+256,3,1,22,1,Brute Force
+502,1,1,2,0,Normal
+478,3,3,2,0,Normal
+1988,17,2,0,1,XSS
+4369,4,2,0,1,DoS
+351,3,8,0,1,CSRF
+575,8,7,0,1,CSRF
+1407,10,1,0,1,DoS
+583,2,2,0,0,Normal
+1884,5,2,1,1,DoS
+475,28,4,0,1,SQL Injection
+1408,17,2,0,1,Directory Traversal
+1251,5,3,1,1,Directory Traversal
+730,2,2,1,0,Normal
+4770,8,3,0,1,DoS
+362,2,1,17,1,Brute Force
+833,18,4,1,1,Directory Traversal
+3775,5,1,1,1,DoS
+4072,6,2,0,1,DoS
+848,27,5,3,1,Command Injection
+1523,37,4,2,1,XSS
+280,5,2,14,1,Brute Force
+591,12,2,3,1,SQL Injection
+116,0,3,0,0,Normal
+329,0,1,2,0,Normal
+118,5,3,0,0,Normal
+1257,34,7,0,1,XSS
+4880,3,3,1,1,DoS
+2166,8,1,1,1,DoS
+2293,0,3,0,1,DoS
+750,4,1,1,0,Normal
+307,1,2,1,0,Normal
+322,0,1,11,1,Brute Force
+1719,28,5,0,1,Command Injection
+1833,33,2,1,1,XSS
+374,3,1,1,0,Normal
+1544,13,3,1,1,SQL Injection
+3445,10,3,1,1,DoS
+3137,9,2,1,1,DoS
+657,10,3,1,1,CSRF
+1235,12,4,3,1,Command Injection
+413,2,3,0,1,CSRF
+551,19,4,1,1,XSS
+1088,17,1,2,1,Directory Traversal
+2343,4,1,0,1,DoS
+305,15,6,1,1,SQL Injection
+602,39,4,2,1,SQL Injection
+188,1,2,0,0,Normal
+1366,26,5,2,1,XSS
+512,10,1,2,1,Directory Traversal
+1319,20,1,2,1,Directory Traversal
+425,3,2,2,0,Normal
+277,3,8,1,1,CSRF
+664,4,2,1,0,Normal
+131,1,2,1,0,Normal
+1937,5,2,1,1,DoS
+915,10,4,1,1,CSRF
+3737,5,2,0,1,DoS
+515,32,7,0,1,XSS
+726,4,1,2,0,Normal
+1594,31,6,1,1,SQL Injection
+252,0,2,14,1,Brute Force
+569,25,4,0,1,XSS
+428,3,2,1,0,Normal
+857,17,5,0,1,Command Injection
+521,3,7,1,1,CSRF
+444,29,6,3,1,SQL Injection
+1576,14,4,1,1,SQL Injection
+2404,32,2,1,1,XSS
+294,1,1,2,0,Normal
+1992,16,5,1,1,SQL Injection
+1646,33,2,1,1,SQL Injection
+662,4,1,1,0,Normal
+1434,10,2,0,1,DoS
+560,2,3,0,0,Normal
+534,2,2,1,0,Normal
+356,3,2,25,1,Brute Force
+2485,9,2,0,1,DoS
+307,0,2,17,1,Brute Force
+738,0,3,2,0,Normal
+573,0,3,0,0,Normal
+760,1,3,1,0,Normal
+308,32,3,2,1,Command Injection
+290,16,4,0,1,Command Injection
+220,2,1,14,1,Brute Force
+480,16,2,0,1,Directory Traversal
+158,0,3,2,0,Normal
+737,8,3,2,1,Directory Traversal
+670,4,1,0,0,Normal
+2015,42,2,2,1,XSS
+4175,1,1,1,1,DoS
+745,4,3,0,0,Normal
+922,40,6,2,1,XSS
+1144,11,3,0,1,Directory Traversal
+279,0,3,0,0,Normal
+267,4,2,22,1,Brute Force
+223,4,2,17,1,Brute Force
+4081,0,1,1,1,DoS
+249,2,2,1,0,Normal
+194,3,1,14,1,Brute Force
+529,2,1,0,0,Normal
+2272,1,1,1,1,DoS
+1739,21,3,0,1,Command Injection
+369,3,2,0,0,Normal
+1434,1,2,0,1,DoS
+1887,24,5,1,1,XSS
+1109,1,1,0,1,DoS
+253,3,1,0,0,Normal
+947,10,4,2,1,Directory Traversal
+268,0,1,2,0,Normal
+1618,13,5,2,1,Command Injection
+252,2,2,12,1,Brute Force
+1785,28,5,2,1,Command Injection
+596,25,2,1,1,SQL Injection
+357,5,2,0,0,Normal
+211,2,1,15,1,Brute Force
+125,0,1,0,0,Normal
+1894,31,5,3,1,SQL Injection
+180,2,2,2,0,Normal
+965,5,8,1,1,CSRF
+309,5,3,0,1,CSRF
+804,21,5,1,1,XSS
+758,2,1,0,0,Normal
+847,31,4,1,1,Command Injection
+749,9,1,2,1,Directory Traversal
+246,1,2,1,0,Normal
+676,3,2,1,0,Normal
+1660,20,3,1,1,Command Injection
+185,5,3,1,0,Normal
+470,0,2,13,1,Brute Force
+1223,12,5,3,1,SQL Injection
+110,0,1,2,0,Normal
+277,3,2,2,0,Normal
+2698,4,1,0,1,DoS
+907,7,4,1,1,CSRF
+244,9,4,1,1,CSRF
+103,1,3,0,0,Normal
+2099,28,2,2,1,XSS
+616,4,2,0,0,Normal
+1452,40,6,3,1,SQL Injection
+185,4,3,0,0,Normal
+442,3,3,0,1,CSRF
+583,26,4,0,1,SQL Injection
+683,0,1,1,0,Normal
+2161,29,6,2,1,XSS
+619,35,5,1,1,SQL Injection
+1916,2,3,1,1,DoS
+874,24,6,0,1,XSS
+1289,16,2,1,1,Command Injection
+522,8,4,0,1,Directory Traversal
+699,3,3,2,0,Normal
+118,4,2,1,0,Normal
+1085,39,6,0,1,SQL Injection
+337,21,4,0,1,SQL Injection
+666,5,7,1,1,CSRF
+1419,11,1,0,1,Directory Traversal
+1760,40,5,0,1,SQL Injection
+749,3,2,2,0,Normal
+176,8,4,0,1,Directory Traversal
+445,18,3,1,1,Directory Traversal
+1028,30,6,2,1,XSS
+1349,6,4,2,1,Directory Traversal
+950,22,5,3,1,Command Injection
+552,0,3,1,0,Normal
+1835,29,5,2,1,SQL Injection
+477,0,2,2,0,Normal
+1171,6,2,1,1,DoS
+388,8,5,0,1,CSRF
+1682,29,5,2,1,Command Injection
+1294,27,5,0,1,Command Injection
+584,0,2,1,0,Normal
+436,1,3,0,0,Normal
+732,20,5,0,1,XSS
+367,2,4,0,1,CSRF
+259,4,2,2,0,Normal
+300,22,5,0,1,Command Injection
+171,5,2,17,1,Brute Force
+1259,27,3,1,1,XSS
+414,4,1,11,1,Brute Force
+2502,1,3,0,1,DoS
+500,31,6,1,1,XSS
+1957,19,3,3,1,SQL Injection
+2807,5,1,1,1,DoS
+355,33,2,0,1,Command Injection
+1097,24,8,2,1,XSS
+152,10,5,1,1,CSRF
+457,4,3,0,0,Normal
+449,4,2,2,0,Normal
+286,1,3,0,0,Normal
+1486,39,6,3,1,SQL Injection
+288,1,1,21,1,Brute Force
+523,18,5,2,1,SQL Injection
+172,0,1,2,0,Normal
+1892,35,6,2,1,SQL Injection
+581,45,7,0,1,XSS
+1768,20,5,1,1,Command Injection
+2619,9,1,1,1,DoS
+277,2,2,1,0,Normal
+739,34,6,0,1,XSS
+553,2,1,2,0,Normal
+352,21,5,2,1,XSS
+2679,9,1,1,1,DoS
+2393,33,2,0,1,XSS
+1045,43,8,2,1,XSS
+378,24,4,2,1,SQL Injection
+162,2,2,13,1,Brute Force
+2816,6,3,1,1,DoS
+799,39,4,1,1,XSS
+491,20,2,2,1,SQL Injection
+898,25,2,0,1,Command Injection
+1530,5,3,0,1,DoS
+138,4,3,0,0,Normal
+4870,3,2,1,1,DoS
+593,5,3,0,0,Normal
+324,0,3,1,0,Normal
+239,10,4,1,1,CSRF
+535,14,4,2,1,Directory Traversal
+541,2,3,1,0,Normal
+366,5,1,1,0,Normal
+253,2,1,1,0,Normal
+980,35,7,2,1,XSS
+1192,35,2,1,1,SQL Injection
+177,1,1,25,1,Brute Force
+493,1,2,1,0,Normal
+266,10,4,0,1,Directory Traversal
+363,0,3,1,0,Normal
+144,0,1,19,1,Brute Force
+570,0,2,1,0,Normal
+624,3,3,0,0,Normal
+703,5,2,1,0,Normal
+527,4,1,0,0,Normal
+1871,9,1,0,1,DoS
+735,7,4,0,1,CSRF
+181,2,3,1,0,Normal
+290,22,2,1,1,SQL Injection
+413,17,1,0,1,Directory Traversal
+492,2,7,1,1,CSRF
+341,0,3,0,0,Normal
+331,0,1,2,0,Normal
+356,0,3,0,0,Normal
+809,31,5,2,1,Command Injection
+542,23,4,0,1,Command Injection
+546,4,3,0,0,Normal
+505,2,3,0,0,Normal
+337,19,2,2,1,SQL Injection
+1427,42,7,2,1,XSS
+847,10,3,1,1,CSRF
+3434,0,1,1,1,DoS
+667,1,2,1,0,Normal
+738,23,3,0,1,Command Injection
+636,7,3,0,1,CSRF
+178,5,2,1,0,Normal
+1368,7,3,1,1,Directory Traversal
+676,1,2,0,0,Normal
+819,14,1,2,1,Directory Traversal
+673,0,1,0,0,Normal
+761,12,4,1,1,SQL Injection
+1179,32,5,0,1,Command Injection
+1239,32,4,0,1,SQL Injection
+317,1,2,0,0,Normal
+384,3,1,0,0,Normal
+595,4,3,1,1,CSRF
+2172,7,3,1,1,DoS
+4267,2,2,0,1,DoS
+377,16,2,2,1,Directory Traversal
+207,4,2,1,0,Normal
+607,1,2,1,0,Normal
+314,3,3,0,0,Normal
+665,10,3,1,1,CSRF
+1477,32,3,0,1,Command Injection
+189,10,3,0,1,Directory Traversal
+976,3,3,0,1,CSRF
+3191,0,3,1,1,DoS
+297,4,6,0,1,CSRF
+882,10,4,1,1,CSRF
+539,7,3,0,1,CSRF
+1868,9,3,0,1,DoS
+1033,20,3,0,1,Command Injection
+533,5,2,2,0,Normal
+522,37,4,0,1,SQL Injection
+386,16,5,3,1,SQL Injection
+941,34,4,2,1,Command Injection
+272,0,2,2,0,Normal
+535,1,3,1,0,Normal
+276,5,1,1,0,Normal
+378,5,1,0,0,Normal
+1473,11,2,0,1,Directory Traversal
+708,36,3,2,1,XSS
+306,2,3,0,1,CSRF
+2748,3,1,1,1,DoS
+1861,35,4,0,1,SQL Injection
+1979,17,5,2,1,SQL Injection
+1100,5,3,0,1,Directory Traversal
+569,0,1,1,0,Normal
+1856,1,3,1,1,DoS
+758,4,1,2,0,Normal
+1397,13,1,0,1,Directory Traversal
+1911,39,6,3,1,SQL Injection
+308,7,4,1,1,CSRF
+596,14,2,0,1,Directory Traversal
+546,0,1,0,0,Normal
+711,2,3,0,0,Normal
+760,4,2,2,0,Normal
+1618,25,2,0,1,SQL Injection
+636,1,3,1,0,Normal
+457,10,5,0,1,CSRF
+257,7,7,1,1,CSRF
+657,20,1,0,1,Directory Traversal
+120,5,2,15,1,Brute Force
+949,10,4,1,1,CSRF
+521,25,3,1,1,Command Injection
+645,1,3,1,0,Normal
+957,36,2,2,1,XSS
+1445,25,5,1,1,XSS
+271,5,1,22,1,Brute Force
+483,7,8,0,1,CSRF
+1914,45,5,1,1,XSS
+360,2,7,0,1,CSRF
+366,2,2,22,1,Brute Force
+787,9,3,1,1,CSRF
+2557,5,2,0,1,DoS
+106,0,1,2,0,Normal
+358,32,3,1,1,SQL Injection
+113,4,2,1,0,Normal
+1209,15,4,2,1,Command Injection
+235,2,3,2,0,Normal
+257,5,1,1,0,Normal
+1115,14,2,2,1,Directory Traversal
+696,2,3,0,0,Normal
+1946,20,8,2,1,XSS
+776,6,3,0,1,CSRF
+3854,0,2,0,1,DoS
+723,4,3,1,0,Normal
+715,1,2,1,0,Normal
+731,0,2,1,0,Normal
+615,4,2,1,0,Normal
+1417,6,4,0,1,Directory Traversal
+570,1,3,1,0,Normal
+1404,11,2,2,1,Command Injection
+825,7,7,1,1,CSRF
+711,2,2,2,0,Normal
+349,5,1,15,1,Brute Force
+1638,11,4,2,1,Command Injection
+1389,18,3,1,1,Command Injection
+777,0,2,0,0,Normal
+201,4,2,2,0,Normal
+441,8,6,1,1,CSRF
+4969,8,1,1,1,DoS
+1247,0,3,1,1,DoS
+1300,10,3,0,1,DoS
+712,0,3,1,0,Normal
+407,3,1,19,1,Brute Force
+408,4,1,21,1,Brute Force
+206,1,2,0,0,Normal
+452,4,1,14,1,Brute Force
+705,10,3,0,1,CSRF
+691,1,2,2,0,Normal
+1582,39,4,0,1,XSS
+2704,5,3,1,1,DoS
+2976,2,2,0,1,DoS
+588,17,3,1,1,Directory Traversal
+321,4,3,0,1,CSRF
+280,24,2,1,1,SQL Injection
+1321,9,2,1,1,Directory Traversal
+505,0,2,1,0,Normal
+757,5,1,1,0,Normal
+499,1,1,1,0,Normal
+342,14,5,2,1,Command Injection
+334,3,1,22,1,Brute Force
+454,2,2,2,0,Normal
+514,2,3,1,0,Normal
+156,1,1,2,0,Normal
+440,18,3,0,1,Directory Traversal
+192,4,3,0,0,Normal
+467,3,2,1,0,Normal
+1261,19,4,2,1,XSS
+126,1,2,0,0,Normal
+287,3,1,1,0,Normal
+348,1,2,21,1,Brute Force
+2933,5,1,1,1,DoS
+1966,40,6,0,1,XSS
+894,5,3,0,1,Directory Traversal
+284,4,1,0,0,Normal
+1685,30,3,0,1,XSS
+363,35,2,0,1,Command Injection
+953,21,6,2,1,SQL Injection
+2629,2,3,1,1,DoS
+1933,4,2,0,1,DoS
+870,23,6,3,1,SQL Injection
+416,2,2,23,1,Brute Force
+322,11,3,3,1,Command Injection
+920,24,6,3,1,SQL Injection
+1027,17,3,2,1,SQL Injection
+751,8,5,0,1,CSRF
+1255,16,4,2,1,Directory Traversal
+727,2,2,2,0,Normal
+633,2,2,2,0,Normal
+333,1,1,15,1,Brute Force
+283,4,3,1,0,Normal
+276,17,3,1,1,Directory Traversal
+717,13,3,1,1,Directory Traversal
+770,34,3,1,1,SQL Injection
+414,3,1,2,0,Normal
+1295,5,1,1,1,Directory Traversal
+539,13,4,0,1,Command Injection
+1727,30,5,1,1,Command Injection
+979,6,4,0,1,CSRF
+311,2,3,2,0,Normal
+1706,26,6,1,1,XSS
+1002,7,2,1,1,DoS
+1216,5,2,0,1,DoS
+953,8,5,0,1,CSRF
+774,3,3,1,0,Normal
+537,5,2,2,0,Normal
+170,1,1,2,0,Normal
+1242,12,4,3,1,Command Injection
+268,14,3,0,1,Command Injection
+218,4,4,1,1,CSRF
+689,5,2,2,0,Normal
+223,8,8,0,1,CSRF
+1296,20,2,2,1,Directory Traversal
+393,3,2,10,1,Brute Force
+251,20,3,1,1,Directory Traversal
+368,7,3,1,1,CSRF
+702,33,3,2,1,Command Injection
+710,10,6,1,1,CSRF
+761,45,8,1,1,XSS
+2290,32,5,2,1,XSS
+3635,2,3,0,1,DoS
+1448,12,5,3,1,SQL Injection
+283,2,3,0,0,Normal
+616,11,2,3,1,Command Injection
+1156,6,3,0,1,DoS
+586,2,1,2,0,Normal
+442,2,3,2,0,Normal
+488,1,2,1,0,Normal
+814,4,5,1,1,CSRF
+2078,25,6,0,1,XSS
+521,5,1,1,0,Normal
+657,35,5,0,1,SQL Injection
+645,5,1,0,1,Directory Traversal
+154,0,3,0,0,Normal
+1700,15,3,2,1,XSS
+480,2,3,1,0,Normal
+612,1,3,1,0,Normal
+661,11,2,1,1,SQL Injection
+113,8,4,1,1,CSRF
+869,35,4,1,1,SQL Injection
+570,14,3,0,1,SQL Injection
+1410,14,4,1,1,Command Injection
+427,0,1,23,1,Brute Force
+1444,26,7,0,1,XSS
+615,3,1,2,0,Normal
+762,14,2,1,1,Directory Traversal
+790,30,3,3,1,SQL Injection
+351,11,3,2,1,Directory Traversal
+369,14,4,0,1,Command Injection
+436,4,3,1,0,Normal
+348,2,3,2,0,Normal
+647,5,2,0,0,Normal
+459,2,3,0,0,Normal
+535,5,2,2,0,Normal
+682,35,5,2,1,Command Injection
+340,2,2,2,0,Normal
+649,3,3,1,0,Normal
+134,0,2,1,0,Normal
+1340,22,2,2,1,Command Injection
+2332,39,6,0,1,XSS
+1603,36,4,2,1,SQL Injection
+961,7,4,1,1,CSRF
+1365,15,3,2,1,Directory Traversal
+596,10,8,1,1,CSRF
+683,6,4,0,1,CSRF
+1065,10,5,2,1,Command Injection
+675,31,4,0,1,Command Injection
+236,5,1,24,1,Brute Force
+1450,17,5,0,1,SQL Injection
+4997,7,2,0,1,DoS
+192,7,4,1,1,CSRF
+287,2,2,2,0,Normal
+691,2,1,0,0,Normal
+741,4,2,2,0,Normal
+230,4,1,1,0,Normal
+663,5,3,0,0,Normal
+1241,9,1,0,1,DoS
+692,4,1,2,0,Normal
+245,3,2,1,0,Normal
+812,8,4,0,1,CSRF
+125,5,1,0,0,Normal
+475,5,2,17,1,Brute Force
+781,0,1,2,0,Normal
+380,10,5,3,1,Command Injection
+1471,37,5,0,1,XSS
+333,2,2,24,1,Brute Force
+1767,13,4,2,1,Command Injection
+1112,16,3,1,1,Command Injection
+1035,10,4,2,1,Directory Traversal
+3041,1,1,1,1,DoS
+693,40,7,1,1,XSS
+201,4,2,10,1,Brute Force
+1011,16,4,0,1,Command Injection
+231,3,3,1,0,Normal
+702,4,1,0,0,Normal
+752,17,2,2,1,Directory Traversal
+358,1,2,0,0,Normal
+1522,26,4,3,1,SQL Injection
+316,5,4,1,1,CSRF
+301,3,2,0,0,Normal
+186,2,1,14,1,Brute Force
+837,25,5,0,1,Command Injection
+224,5,2,2,0,Normal
+509,19,4,2,1,Directory Traversal
+333,3,1,0,0,Normal
+395,8,4,0,1,CSRF
+1592,21,4,0,1,Command Injection
+450,19,2,2,1,Directory Traversal
+2236,45,2,0,1,XSS
+444,0,1,14,1,Brute Force
+296,5,1,0,0,Normal
+3067,5,3,0,1,DoS
+743,3,2,1,0,Normal
+425,4,1,1,0,Normal
+769,17,5,3,1,Command Injection
+775,4,8,1,1,CSRF
+1330,9,3,1,1,Directory Traversal
+252,3,1,21,1,Brute Force
+522,12,1,1,1,Directory Traversal
+918,9,7,0,1,CSRF
+1260,20,1,2,1,Directory Traversal
+1262,31,3,2,1,Command Injection
+1019,38,6,2,1,SQL Injection
+1612,27,6,3,1,SQL Injection
+2452,28,4,2,1,XSS
+208,34,2,3,1,SQL Injection
+452,2,1,13,1,Brute Force
+1600,16,3,3,1,SQL Injection
+160,3,1,17,1,Brute Force
+4049,0,3,0,1,DoS
+1863,26,6,0,1,XSS
+210,3,8,1,1,CSRF
+4598,9,1,0,1,DoS
+1145,30,3,1,1,Command Injection
+417,18,4,3,1,SQL Injection
+701,0,1,2,0,Normal
+254,1,1,0,0,Normal
+738,2,7,1,1,CSRF
+707,5,4,0,1,CSRF
+704,6,5,0,1,CSRF
+2012,4,3,1,1,DoS
+1523,21,5,1,1,SQL Injection
+2135,37,4,1,1,XSS
+636,3,3,1,1,CSRF
+1006,3,2,1,1,DoS
+440,5,1,0,0,Normal
+856,12,3,1,1,Command Injection
+2060,35,6,1,1,XSS
+1133,32,5,1,1,SQL Injection
+723,41,6,0,1,XSS
+197,2,3,0,1,CSRF
+616,10,6,0,1,CSRF
+412,0,2,2,0,Normal
+825,34,5,2,1,SQL Injection
+297,5,2,0,0,Normal
+378,2,3,0,0,Normal
+1567,21,5,2,1,Command Injection
+332,0,3,0,0,Normal
+1310,31,2,2,1,Command Injection
+446,5,3,1,0,Normal
+459,1,1,25,1,Brute Force
+1453,36,5,3,1,SQL Injection
+1684,5,1,1,1,DoS
+637,1,1,1,0,Normal
+3837,4,1,0,1,DoS
+303,5,1,24,1,Brute Force
+1701,35,6,1,1,XSS
+682,4,2,2,0,Normal
+1111,37,2,2,1,SQL Injection
+697,17,2,3,1,Command Injection
+292,20,4,0,1,Directory Traversal
+871,5,2,2,1,Directory Traversal
+1290,7,2,2,1,Directory Traversal
+758,2,3,2,0,Normal
+1170,11,2,1,1,Command Injection
+752,13,4,3,1,Command Injection
+2420,33,4,0,1,XSS
+724,2,3,2,0,Normal
+329,5,4,0,1,Directory Traversal
+1219,15,5,2,1,Command Injection
+1527,32,3,2,1,Command Injection
+748,14,4,2,1,SQL Injection
+377,1,3,0,0,Normal
+338,4,3,0,0,Normal
+464,3,1,14,1,Brute Force
+396,2,1,1,0,Normal
+1318,16,7,1,1,XSS
+626,3,1,1,0,Normal
+990,4,8,1,1,CSRF
+4860,9,2,0,1,DoS
+525,3,2,1,0,Normal
+220,6,4,1,1,Directory Traversal
+1370,27,5,3,1,Command Injection
+556,4,2,1,0,Normal
+160,1,3,2,0,Normal
+708,3,2,1,0,Normal
+1622,1,2,0,1,DoS
+1303,5,3,1,1,Directory Traversal
+1341,19,3,2,1,Directory Traversal
+268,19,3,0,1,Command Injection
+675,17,3,2,1,Command Injection
+267,3,1,0,0,Normal
+334,5,2,11,1,Brute Force
+797,2,3,0,0,Normal
+750,5,1,0,0,Normal
+379,2,2,0,0,Normal
+326,33,5,1,1,Command Injection
+426,15,5,1,1,Command Injection
+231,0,2,0,0,Normal
+1702,41,2,0,1,XSS
+535,3,2,0,0,Normal
+1239,32,3,3,1,Command Injection
+482,10,3,0,1,Directory Traversal
+409,6,6,0,1,CSRF
+2273,4,1,0,1,DoS
+412,1,1,12,1,Brute Force
+1604,15,8,1,1,XSS
+698,9,4,1,1,CSRF
+100,3,1,18,1,Brute Force
+712,39,2,0,1,SQL Injection
+1658,37,5,0,1,XSS
+1602,0,3,1,1,DoS
+496,17,4,1,1,XSS
+288,0,2,0,0,Normal
+736,2,1,2,0,Normal
+1654,20,2,2,1,SQL Injection
+413,0,2,18,1,Brute Force
+328,3,3,1,0,Normal
+1439,30,8,0,1,XSS
+1729,34,5,2,1,Command Injection
+201,0,1,2,0,Normal
+772,7,5,0,1,CSRF
+691,39,7,2,1,XSS
+1308,9,3,1,1,DoS
+228,1,1,21,1,Brute Force
+603,21,3,2,1,Command Injection
+896,25,8,2,1,XSS
+548,0,3,1,0,Normal
+1911,25,6,2,1,SQL Injection
+647,19,2,0,1,Directory Traversal
+1138,7,2,1,1,Directory Traversal
+682,10,4,1,1,CSRF
+784,34,4,2,1,XSS
+1871,29,5,0,1,SQL Injection
+894,38,5,1,1,XSS
+2537,2,1,0,1,DoS
+399,1,1,23,1,Brute Force
+663,42,6,1,1,XSS
+381,4,2,18,1,Brute Force
+337,3,8,1,1,CSRF
+327,3,1,17,1,Brute Force
+702,10,6,0,1,CSRF
+1932,25,3,0,1,XSS
+548,20,6,2,1,SQL Injection
+126,2,2,1,0,Normal
+734,2,1,2,0,Normal
+306,1,2,1,0,Normal
+628,0,2,1,0,Normal
+1404,34,2,2,1,Command Injection
+438,2,2,15,1,Brute Force
+187,0,2,21,1,Brute Force
+2246,8,3,1,1,DoS
+336,0,2,1,0,Normal
+217,5,1,25,1,Brute Force
+481,1,3,1,0,Normal
+1223,16,5,0,1,SQL Injection
+653,5,2,1,0,Normal
+1761,17,3,0,1,Command Injection
+206,1,2,1,0,Normal
+791,18,3,1,1,Directory Traversal
+441,5,2,0,0,Normal
+799,33,2,0,1,Command Injection
+505,7,5,0,1,CSRF
+4825,8,3,1,1,DoS
+732,1,3,0,0,Normal
+732,5,2,1,0,Normal
+339,1,2,19,1,Brute Force
+2869,7,3,1,1,DoS
+277,1,3,2,0,Normal
+985,32,5,2,1,SQL Injection
+729,32,2,0,1,Command Injection
+1690,45,4,0,1,XSS
+315,3,1,1,0,Normal
+195,1,2,2,0,Normal
+353,4,2,14,1,Brute Force
+1351,33,7,2,1,XSS
+398,9,4,0,1,Directory Traversal
+366,10,1,2,1,Directory Traversal
+226,18,2,1,1,Directory Traversal
+331,5,2,24,1,Brute Force
+724,1,3,1,0,Normal
+1806,19,6,2,1,SQL Injection
+875,4,4,1,1,CSRF
+232,24,3,0,1,SQL Injection
+1318,8,1,2,1,Directory Traversal
+596,3,1,0,0,Normal
+1400,8,4,2,1,Directory Traversal
+1660,9,2,1,1,DoS
+1258,11,1,2,1,Directory Traversal
+241,5,3,0,0,Normal
+692,3,1,2,0,Normal
+113,1,2,24,1,Brute Force
+656,12,4,1,1,Directory Traversal
+842,17,2,1,1,Command Injection
+704,0,3,0,0,Normal
+856,25,7,2,1,XSS
+1139,15,4,3,1,Command Injection
+347,1,1,0,0,Normal
+1696,27,3,1,1,Command Injection
+1467,19,3,2,1,Directory Traversal
+237,2,1,24,1,Brute Force
+182,4,2,17,1,Brute Force
+1137,11,3,1,1,Command Injection
+515,8,2,2,1,Directory Traversal
+1154,18,2,1,1,Command Injection
+1054,24,4,0,1,Command Injection
+458,21,4,1,1,XSS
+566,6,2,1,1,Directory Traversal
+358,4,1,1,0,Normal
+1533,25,4,2,1,XSS
+1077,28,5,2,1,Command Injection
+1376,7,3,1,1,DoS
+162,5,2,25,1,Brute Force
+1630,11,3,1,1,Command Injection
+698,4,1,1,0,Normal
+161,2,1,0,0,Normal
+172,4,3,2,0,Normal
+343,14,4,0,1,Command Injection
+1227,26,5,3,1,Command Injection
+267,5,3,2,0,Normal
+349,22,4,0,1,SQL Injection
+728,17,3,2,1,Directory Traversal
+549,1,2,1,0,Normal
+1105,7,4,2,1,Directory Traversal
+890,16,3,3,1,Command Injection
+550,0,3,0,0,Normal
+228,2,2,0,0,Normal
+655,13,2,0,1,Command Injection
+1550,44,5,0,1,XSS
+169,4,2,17,1,Brute Force
+2430,21,6,1,1,XSS
+3222,8,2,0,1,DoS
+323,4,3,1,0,Normal
+2038,4,2,1,1,DoS
+249,2,8,1,1,CSRF
+1210,9,1,0,1,Directory Traversal
+701,5,1,2,0,Normal
+606,0,2,2,0,Normal
+221,3,2,2,0,Normal
+375,5,1,21,1,Brute Force
+992,10,8,0,1,CSRF
+405,4,3,1,0,Normal
+229,8,8,1,1,CSRF
+3347,7,1,1,1,DoS
+590,4,3,1,0,Normal
+554,1,3,2,0,Normal
+1143,6,1,1,1,Directory Traversal
+1158,13,4,0,1,Directory Traversal
+380,0,1,1,0,Normal
+405,39,2,2,1,SQL Injection
+157,4,1,21,1,Brute Force
+768,9,4,0,1,Directory Traversal
+349,22,2,0,1,SQL Injection
+263,3,5,1,1,CSRF
+109,0,1,12,1,Brute Force
+1016,22,6,0,1,SQL Injection
+908,17,2,0,1,Directory Traversal
+689,1,3,1,0,Normal
+1136,11,2,3,1,SQL Injection
+1466,13,2,2,1,Command Injection
+587,14,5,3,1,Command Injection
+554,3,2,2,0,Normal
+737,4,3,1,0,Normal
+263,21,5,3,1,Command Injection
+309,9,5,0,1,CSRF
+412,5,2,17,1,Brute Force
+1505,10,4,1,1,Command Injection
+1987,32,6,2,1,SQL Injection
+1591,30,3,3,1,Command Injection
+1081,36,7,2,1,XSS
+513,5,3,1,0,Normal
+729,1,1,0,0,Normal
+419,3,2,13,1,Brute Force
+329,5,2,0,0,Normal
+1961,15,6,1,1,SQL Injection
+1086,4,2,1,1,DoS
+145,5,3,0,0,Normal
+2405,7,2,0,1,DoS
+1819,30,4,0,1,SQL Injection
+487,2,7,1,1,CSRF
+1734,21,3,3,1,SQL Injection
+500,8,6,1,1,CSRF
+329,0,1,25,1,Brute Force
+461,5,1,15,1,Brute Force
+1441,17,4,0,1,XSS
+510,28,6,0,1,SQL Injection
+703,0,3,2,0,Normal
+1496,19,6,3,1,SQL Injection
+2122,7,2,1,1,DoS
+523,3,2,1,0,Normal
+642,32,2,1,1,SQL Injection
+185,1,2,0,0,Normal
+605,1,1,1,0,Normal
+4616,3,2,1,1,DoS
+678,39,2,1,1,SQL Injection
+727,3,2,2,0,Normal
+621,1,1,0,0,Normal
+984,29,2,0,1,Command Injection
+572,4,1,0,0,Normal
+768,3,2,2,0,Normal
+814,18,3,3,1,Command Injection
+902,6,5,0,1,CSRF
+1015,0,1,1,1,DoS
+641,10,7,1,1,CSRF
+300,16,2,1,1,Command Injection
+582,37,5,1,1,XSS
+601,3,3,0,0,Normal
+427,0,1,2,0,Normal
+734,5,3,1,0,Normal
+1510,34,2,3,1,Command Injection
+742,17,5,0,1,SQL Injection
+531,4,2,0,0,Normal
+1432,15,2,2,1,XSS
+545,33,5,0,1,Command Injection
+976,27,2,1,1,Command Injection
+649,3,6,0,1,CSRF
+2229,25,8,1,1,XSS
+546,5,4,1,1,CSRF
+671,4,3,0,0,Normal
+412,6,8,0,1,CSRF
+303,6,8,1,1,CSRF
+258,17,1,0,1,Directory Traversal
+3563,9,2,1,1,DoS
+270,4,1,0,0,Normal
+1471,21,6,1,1,XSS
+205,5,2,2,0,Normal
+948,38,8,2,1,XSS
+245,0,2,0,0,Normal
+2378,8,2,0,1,DoS
+1965,5,3,1,1,DoS
+165,1,2,10,1,Brute Force
+3186,1,3,0,1,DoS
+1166,11,2,2,1,Directory Traversal
+1446,0,2,0,1,DoS
+2375,26,6,0,1,XSS
+744,1,1,2,0,Normal
+1702,30,6,0,1,SQL Injection
+638,3,3,1,0,Normal
+399,19,3,1,1,Directory Traversal
+684,4,1,2,0,Normal
+411,9,6,1,1,CSRF
+1516,10,3,1,1,Command Injection
+1487,19,3,3,1,Command Injection
+261,18,2,1,1,Directory Traversal
+902,3,6,1,1,CSRF
+932,11,4,0,1,Directory Traversal
+366,3,1,0,0,Normal
+594,2,4,1,1,CSRF
+176,4,3,2,0,Normal
+664,19,6,3,1,SQL Injection
+1735,23,5,0,1,SQL Injection
+677,30,4,1,1,SQL Injection
+700,35,7,0,1,XSS
+324,5,1,24,1,Brute Force
+442,1,2,2,0,Normal
+4460,6,3,1,1,DoS
+1266,17,3,1,1,Directory Traversal
+355,4,2,12,1,Brute Force
+248,2,2,2,0,Normal
+4398,9,1,1,1,DoS
+430,4,5,1,1,CSRF
+1217,13,4,2,1,Command Injection
+670,8,5,1,1,CSRF
+1262,14,1,2,1,Directory Traversal
+328,9,8,0,1,CSRF
+329,8,4,1,1,CSRF
+802,15,2,0,1,Directory Traversal
+2259,10,3,0,1,DoS
+1195,26,5,2,1,Command Injection
+415,1,2,1,0,Normal
+317,1,1,10,1,Brute Force
+410,36,5,2,1,XSS
+322,4,4,1,1,CSRF
+290,3,3,1,0,Normal
+493,0,2,16,1,Brute Force
+622,17,1,2,1,Directory Traversal
+498,4,3,0,0,Normal
+141,3,1,0,0,Normal
+404,2,1,0,0,Normal
+285,5,4,1,1,CSRF
+1381,18,2,0,1,Directory Traversal
+1920,35,7,0,1,XSS
+490,0,2,12,1,Brute Force
+140,1,2,1,0,Normal
+701,18,2,1,1,Directory Traversal
+434,0,1,1,0,Normal
+795,34,3,0,1,SQL Injection
+483,2,2,0,0,Normal
+884,17,3,1,1,Directory Traversal
+296,1,2,0,0,Normal
+158,0,3,0,0,Normal
+416,13,3,0,1,Directory Traversal
+3746,4,3,0,1,DoS
+4051,4,3,0,1,DoS
+389,4,1,15,1,Brute Force
+676,4,2,0,0,Normal
+301,5,2,2,0,Normal
+485,5,4,1,1,CSRF
+235,5,1,22,1,Brute Force
+3924,8,3,1,1,DoS
+123,8,8,1,1,CSRF
+465,38,4,3,1,SQL Injection
+1276,11,2,2,1,Directory Traversal
+372,0,2,11,1,Brute Force
+2649,9,3,0,1,DoS
+119,3,1,13,1,Brute Force
+326,1,1,0,0,Normal
+3945,3,1,0,1,DoS
+3312,8,3,0,1,DoS
+1227,15,2,2,1,Command Injection
+2741,2,1,0,1,DoS
+530,3,3,1,0,Normal
+635,22,3,2,1,Command Injection
+1250,44,4,2,1,XSS
+718,34,4,0,1,XSS
+376,5,1,20,1,Brute Force
+681,4,3,0,0,Normal

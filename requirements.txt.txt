@@ -1,0 +1,12 @@
+E-commerce page:
+
+step1-> install node.js (latest version)
+step2-> next npm install (library installed)
+step3-> npm run dev (running command)
+
+copy run port then paste web browser
+
+
+Backend:
+
+Step1-> python installed

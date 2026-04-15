@@ -1,0 +1,6 @@
+Patches applied to App.jsx:
+- Removed axios import and interceptor
+- Replaced axios health check with fetch
+- Using api.checkIpStatus()
+
+If issues persist, run `npm install axios` in Threat_attack or revert to axios-based approach.

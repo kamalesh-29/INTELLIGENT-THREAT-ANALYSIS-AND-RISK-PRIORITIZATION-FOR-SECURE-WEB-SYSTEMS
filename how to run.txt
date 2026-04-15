@@ -1,0 +1,13 @@
+treminal 1: frontend ecommerce
+cd "C:\Users\kamal\Downloads\Intelligence Attack\WEB 1\ecommerce-frontend"
+npm install
+npm run dev
+
+terminal 2: backend
+cd "C:\Users\kamal\Downloads\Intelligence Attack\WEB 1\backend"
+python app.python
+
+terminal 3: fronted threat analysis
+cd "C:\Users\kamal\Downloads\Intelligence Attack\Threat_attack"
+npm install
+npm run dev
